@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T03:34:05.229131+00:00",
+  "generatedAt": "2026-11-28T12:15:49.829189+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,28 +35,252 @@
   ],
   "items": [
     {
-      "title": "Julius Baer: Out Of The Penalty Box And Flush With Capital (Upgrade)",
+      "title": "MNTN: Too Many Unknowns To Upgrade",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4972681-julius-baer-out-of-the-penalty-box-and-flush-with-capital-upgrade?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4972745-mntn-too-many-unknowns-to-upgrade?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-11-28T03:22:03+00:00",
+      "pubDate": "2026-11-28T12:00:00+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Nu Holdings: Why Brazil's Banking License Is A Game Changer",
+      "title": "+157%: Our AI-picked stocks for December will be out SOON - Now for 60% off",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4972680-nu-holdings-why-brazils-banking-license-is-a-game-changer-rating-upgrade?source=feed_all_articles",
+      "link": "https://www.investing.com/news/stock-market-news/157-our-aipicked-stocks-for-december-will-be-out-soon--now-for-60-off-5054307",
+      "image": "https://content-media.investing.com/news/LYNXNPEC0K08U_M.jpg",
+      "pubDate": "2026-11-28T11:53:08+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Touchstone High Yield Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972759-touchstone-high-yield-fund-q3-2026-commentary?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-11-28T03:17:12+00:00",
+      "pubDate": "2026-11-28T11:50:00+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Aimco: The Liquidation Discount Comes With A Moving Finish Line",
+      "title": "What Moved Markets This Week",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4972679-aimco-the-liquidation-discount-comes-with-a-moving-finish-line?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4972757-what-moved-markets-this-week?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-11-28T03:13:12+00:00",
+      "pubDate": "2026-11-28T11:41:25+00:00",
       "source": "Seeking Alpha"
+    },
+    {
+      "title": "Calamos U.S. Convertible Strategy Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972756-calamos-us-convertible-strategy-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T11:35:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Ryman Hospitality Properties: Another Buy After Q3 Results Proved Resilience In The Hotel Sector",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972744-ryman-hospitality-properties-another-buy-after-q3-results-proved-resilience-in-hotel-sector?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T11:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "TPG Mortgage Investment Trust: Holding On As Key Risks Overshadow Q3 Growth Signals",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972754-tpg-mortgage-investment-trust-holding-on-as-key-risks-overshadow-q3-growth-signals?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T11:29:54+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Precigen: An Undervalued Path Dependency Argument",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972753-precigen-an-undervalued-path-dependency-argument?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T11:21:59+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "JPMorgan: A Sector Sell-Off Left It Priced At The Floor",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972741-jpmorgan-a-sector-sell-off-left-it-priced-at-the-floor?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T11:16:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Agora: Short-Term Setbacks Do Not Detract From The Longer-Term Trend",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972737-agora-short-term-setbacks-do-not-detract-from-the-longer-term-trend?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:56:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ORR: Uncorrelated, Outperforming, Still A Buy",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972752-orr-uncorrelated-outperforming-still-a-buy?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:53:12+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "CMB.TECH: The Bulkers Can't Bail Out A Weak 2028",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972751-the-bulkers-cant-bail-out-a-weak-2028?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:45:24+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Vestas: Better Margins At A Lower Price, Upgrade To Buy",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972735-vestas-better-margins-at-a-lower-price-upgrade-to-buy?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:44:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Korsana Biosciences: Alzheimer's Candidate Too Early Stage To Merit Current Valuation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972750-korsana-biosciences-alzheimers-candidate-too-early-stage-to-merit-current-valuation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:41:55+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "SpaceX: Increasing Revenue Far From Justifying Its Excessive Valuation (Maintaining Sell)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972748-spacex-increasing-revenue-far-from-justifying-its-excessive-valuation-maintaining-sell?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:25:45+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Oklo: More Balanced Risk/Reward, I've Closed My Short Position (Rating Upgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972731-oklo-more-balanced-riskreward-ive-closed-my-short-position-upgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:24:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Voyager Technologies: The Growth Is Real, But We Need To See Profitability",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972743-voyager-technologies-growth-is-real-but-need-to-see-profitability?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:13:25+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Canadian Solar: The Business May Recover, Shareholders May Not (Rating Downgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972742-canadian-solar-business-may-recover-shareholders-may-not-rating-downgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:12:21+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "AbbVie: Strong Core Growth, Long-Term Plan Tracks Well Into 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972740-abbvie-strong-core-growth-long-term-plan-tracks-well-into-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T10:09:36+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "McDonald's: Not As Affordable For Customers, Not Good Value For Investors",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972739-mcdonalds-not-as-affordable-for-customers-not-good-value-for-investors?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:59:28+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "IFRA: The AI Sell-Off Hit The Picks And Shovels, But The $920B Capex Pipeline Didn't Change",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972736-ifra-the-ai-sell-off-hit-the-picks-and-shovels-but-the-920b-capex-pipeline-didnt-change?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:51:33+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Coca-Cola: The Safe Haven For Dividends Now Trades At A Premium",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972734-coca-cola-the-safe-haven-for-dividends-now-trades-at-a-premium?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:43:21+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "The 1-Minute Market Report, November 28, 2026",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972733-the-1-minute-market-report-november-28-2026?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:35:23+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Superior Group of Companies Is Still A Good Fit After Its Run Higher",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972732-superior-group-of-companies-is-still-a-good-fit-after-its-run-higher?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:31:28+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMAR04U_L.jpg",
+      "pubDate": "2026-11-28T09:24:21+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Julius Baer: Recovering From Credit Setbacks, Yet Still Tied To Market Direction",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972730-julius-baer-recovering-from-credit-setbacks-yet-still-tied-to-market-direction?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:23:53+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Liftoff Mobile: Exceptional Growth At A Reasonable Price",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4972729-liftoff-mobile-exceptional-growth-at-a-reasonable-price?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-11-28T09:18:47+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "CYBER MONDAY IS LIVE: Everything you can get with InvestingPro under $7.50/month",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/cyber-monday-is-live-everything-you-can-get-with-investingpro-under-750month-5053718",
+      "image": "https://content-media.investing.com/news/HappyTrader_800x533_L_1661164904.jpg",
+      "pubDate": "2026-11-28T08:48:08+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "desc": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+      "image": null,
+      "pubDate": "2026-11-28T06:00:01+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+      "desc": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
+      "link": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "image": null,
+      "pubDate": "2026-11-28T06:00:01+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Missed Black Friday? Here’s one FINAL chance to lock in InvestingPro for 60% off",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/missed-black-friday-heres-one-final-chance-to-lock-in-investingpro-for-60-off-5053598",
+      "image": "https://content-media.investing.com/news/LYNXMPEM5F17R_1200_L.jpg",
+      "pubDate": "2026-11-28T05:53:19+00:00",
+      "source": "Investing.com"
     },
     {
       "title": "Are recent outages bad for software?",
@@ -65,46 +289,6 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEHB80JO_L.jpg",
       "pubDate": "2026-11-28T03:09:47+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "Rheinmetall AG (RHM:CA) Analyst/Investor Day Transcript",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972620-rheinmetall-ag-rhm-ca-analyst-investor-day-transcript?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T03:01:25+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Viper Energy: Acquisitions Boost Oil Production To Over 70,000 Barrels Per Day",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972675-viper-energy-acquisitions-boost-oil-production-to-over-70000-barrels-per-day?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:54:47+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Dividend Champion, Contender, And Challenger Highlights: Week November 29",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972674-dividend-champion-contender-and-challenger-highlights-week-november-29?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:52:19+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tracking David Tepper's Appaloosa Management Portfolio - Q3 2026 Update",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972673-tracking-david-teppers-appaloosa-management-portfolio-q3-2026-update?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:51:07+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Amplitude: Upward Re-Rating Will Continue On Strong Demand",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972672-amplitude-upward-re-rating-will-continue-on-strong-demand?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:47:47+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Glass Lewis backs Vail Resorts board in proxy fight with activist Oasis",
@@ -123,14 +307,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Rheinmetall AG (RHM:CA) Analyst/Investor Day - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972683-rheinmetall-ag-rhm-ca-analyst-investor-day-slideshow?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:32:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "American Airlines jets clip wings on taxiway at Reagan National Airport",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/american-airlines-jets-clip-wings-on-taxiway-at-reagan-national-airport-5054097",
@@ -147,91 +323,11 @@
       "source": "Investing.com"
     },
     {
-      "title": "The Big Four Recession Indicators: Real Personal Income",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972678-big-four-recession-indicators-real-personal-income?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:15:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "An Inside Look At The Q3 2026 GDP Second Estimate",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972676-an-inside-look-at-q3-2026-gdp-second-estimate?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T02:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Real Disposable Income Per Capita Jumps 0.5% In October",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972671-real-disposable-income-per-capita-jumps-0-5-percent-in-october?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T01:50:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "ECB officials signal further rate hikes as inflation remains elevated",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/ecb-officials-signal-further-rate-hikes-as-inflation-remains-elevated-5054086",
       "image": "https://content-media.investing.com/news/LYNXMPED3R0M8_M.jpg",
       "pubDate": "2026-11-28T01:40:11+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Two Measures Of Inflation: October 2026",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972670-two-measures-of-inflation-october-2026?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T01:40:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "China’s premium puffer jacket push meets consumer resistance",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-premium-puffer-jacketpush-meets-consumer-resistance-5054071",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMAR01N_L.jpg",
-      "pubDate": "2026-11-28T01:18:16+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-set-to-exceed-13-billion-adobe-predicts-5054063",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHAQ0BJ_L.jpg",
-      "pubDate": "2026-11-28T00:56:46+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Marvell's ASIC Boom Stalled, Yet Lumentum Changes The Game",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972668-marvell-technology-stock-asic-boom-stalled-yet-lumentum-changes-game?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T00:54:41+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Big Tech Turns Down The Volume On 'AI'",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972669-big-tech-turns-down-volume-on-ai?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-28T00:50:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "US Black Friday online sales to cross $13 billion, Adobe says",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMAR006_L.jpg",
-      "pubDate": "2026-11-28T00:18:41+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US shoppers confront uphill battle in Black Friday discount quest",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-shoppers-confront-uphill-battle-in-black-friday-discount-quest-5054041",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMAQ171_L.jpg",
-      "pubDate": "2026-11-28T00:18:23+00:00",
       "source": "Investing.com"
     },
     {
@@ -243,14 +339,6 @@
       "source": "MarketWatch"
     },
     {
-      "title": "AEVEX: A 70% Drawdown Doesn't Necessarily Make It Cheap",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972653-aevex-a-70-percent-drawdown-doesnt-necessarily-make-it-cheap?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:47:01+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
       "desc": "Doing nothing and maintaining an even temperament is often the work of gods.",
       "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
@@ -259,84 +347,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "TCC Group Holdings Co., Ltd. 2026 Q3 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972665-tcc-group-holdings-co-ltd-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:19:43+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Cogent Biosciences, Inc. (COGT) Discusses FDA Approval and Launch Strategy for EKITNA in Advanced GIST - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972664-cogent-biosciences-inc-cogt-discusses-fda-approval-and-launch-strategy-for-ekitna-in-advanced?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:19:08+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Hannover Rück SE (HVRRY) Analyst/Investor Day - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972663-hannover-ruck-se-hvrry-analyst-investor-day-slideshow?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:18:45+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "MPC Container Ships ASA 2026 Q3 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972662-mpc-container-ships-asa-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:16:28+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tuya Inc. 2026 Q3 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972661-tuya-inc-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:15:57+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tongcheng Travel Holdings Limited 2026 Q3 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972660-tongcheng-travel-holdings-limited-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:15:38+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
       "desc": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
       "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-71398430",
       "pubDate": "2026-11-27T23:15:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Rémy Cointreau SA 2027 Q2 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972659-remy-cointreau-sa-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:14:39+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Ituran Location and Control Ltd. 2026 Q3 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972658-ituran-location-and-control-ltd-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:13:32+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Pepkor Holdings Limited 2026 Q4 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4972657-pepkor-holdings-limited-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-11-27T23:13:07+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
@@ -656,22 +672,6 @@
       "link": "https://www.cnbc.com/make-it/2026/11/26/travel-fatigue-holiday-tips.html",
       "image": null,
       "pubDate": "2026-11-26T13:00:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Switzerland’s biggest bank set for showdown with lawmakers as capital fight intensifies amid crisis planning",
-      "desc": "Swiss regulator FINMA said UBS can execute its preferred crisis-resolution strategy, even as the bank faces a separate parliamentary fight over tougher capital requirements.",
-      "link": "https://www.cnbc.com/2026/11/26/ubs-swiss-capital-rules-finma-crisis-plan.html",
-      "image": null,
-      "pubDate": "2026-11-26T11:17:39+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Judge blocks FCC early-renewal process for Disney-owned ABC stations, for now",
-      "desc": "A judge has blocked the FCC's early license renewal process for Disney-owned ABC stations in 'important victory for the First Amendment'",
-      "link": "https://www.cnbc.com/2026/11/26/fcc-disney-abc-stations-judge-block.html",
-      "image": null,
-      "pubDate": "2026-11-26T04:00:15+00:00",
       "source": "CNBC Markets"
     }
   ]
