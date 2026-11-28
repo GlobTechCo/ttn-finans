@@ -1061,3 +1061,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['sap-10000-job-cuts-ai-restructuring-2026'] = ['tech-ai-dell-ai-server-backlog-132-billion-q3-2026', 'ai-boom-capital-financing-2026', 'ai-chips-bottlenecks-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('fidelity-chainlink-spot-etf-filing-2026')
 RELATED['fidelity-chainlink-spot-etf-filing-2026'] = ['bitcoin-etf-institutional-adoption', 'crypto-bitcoin-etf-outflows-record-november-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('deutsche-borse-eu-clearance-allfunds-5-35-billion-2026')
+RELATED['deutsche-borse-eu-clearance-allfunds-5-35-billion-2026'] = ['free-cash-flow-explained', 'entain-australia-austrac-185-million-aml-settlement-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('google-halts-belgian-data-center-work-permit-limits-2026')
+RELATED['google-halts-belgian-data-center-work-permit-limits-2026'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'ai-inference-unit-economics-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-preliminary-bhutan-approval-asia-regulatory-hub-2026')
+RELATED['binance-preliminary-bhutan-approval-asia-regulatory-hub-2026'] = ['stablecoins-explained-depeg-risk', 'bitcoin-etf-institutional-adoption', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
