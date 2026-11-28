@@ -66,7 +66,9 @@ jobs:
                 .github/workflows/publish-approved-zip.yml|scripts/import_publication_zip.py|scripts/normalize_gemini_publication_zip.py)
                   # Recovery: process the newest explicitly uploaded FINAL package when the
                   # workflow/importer is repaired; retain the existing Nov. 26 fallback.
-                  if [[ -f "TTN_Finance_Three_Articles_2026-11-27_FINAL.zip" ]]; then
+                  if [[ -f "TTN_Finance_Three_Articles_2026-11-28_FINAL.zip" ]]; then
+                    archives+=("TTN_Finance_Three_Articles_2026-11-28_FINAL.zip")
+                  elif [[ -f "TTN_Finance_Three_Articles_2026-11-27_FINAL.zip" ]]; then
                     archives+=("TTN_Finance_Three_Articles_2026-11-27_FINAL.zip")
                   else
                     archive="TTN_Finance_Three_Articles_2026-11-26_FINAL.zip"
@@ -75,6 +77,7 @@ jobs:
                   ;;
               esac
             done < <(git diff-tree --no-commit-id --name-only -r "$GITHUB_SHA")
+            mapfile -t archives < <(printf '%s\n' "${archives[@]}" | sort -u)
           else
             file="$REQUESTED_ARCHIVE"
             case "$file" in

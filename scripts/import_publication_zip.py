@@ -90,8 +90,12 @@ def publish(archive):
                 if href in {"assets/styles.css", "assets/style.css", "styles.css"}:
                     stylesheet.set("href", "style.css")
             for anchor_node in doc.xpath("//a[@href]"):
-                if (anchor_node.get("href") or "").strip() == "market-analysis.html":
+                href = (anchor_node.get("href") or "").strip()
+                if href == "market-analysis.html":
                     anchor_node.set("href", "analysis.html")
+                elif href == "etf-creation-redemption-explained.html":
+                    # Correct a legacy Gemini slug to the existing canonical TTN explainer.
+                    anchor_node.set("href", "etf-creation-redemption-mechanism.html")
             for dek_node in doc.xpath("//p[contains(concat(' ',normalize-space(@class),' '),' article-dek ')]"):
                 dek_node.text = m["dek"]
                 for child in list(dek_node):
