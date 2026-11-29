@@ -1069,3 +1069,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['google-halts-belgian-data-center-work-permit-limits-2026'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'ai-inference-unit-economics-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-preliminary-bhutan-approval-asia-regulatory-hub-2026')
 RELATED['binance-preliminary-bhutan-approval-asia-regulatory-hub-2026'] = ['stablecoins-explained-depeg-risk', 'bitcoin-etf-institutional-adoption', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('opec-plus-oil-output-2027-iran-war-supply-policy')
+RELATED['opec-plus-oil-output-2027-iran-war-supply-policy'] = ['oil-shock-market-ripple', 'central-bank-policy-divergence-explained', 'global-stocks-ai-selloff-9-trillion-november-21-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('hyundai-ai-factory-20000-gpu-south-korea-funding')
+RELATED['hyundai-ai-factory-20000-gpu-south-korea-funding'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'tech-ai-dell-ai-server-backlog-132-billion-q3-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-ethereum-etf-outflows-november-2026')
+RELATED['bitcoin-ethereum-etf-outflows-november-2026'] = ['crypto-bitcoin-etf-outflows-record-november-2026', 'bitcoin-etf-institutional-adoption', 'fidelity-chainlink-spot-etf-filing-2026']

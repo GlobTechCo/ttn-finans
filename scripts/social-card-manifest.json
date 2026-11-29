@@ -837,6 +837,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/bitcoin-ether-selloff-liquidations-october-15-2026.html"
     },
     {
+      "page": "bitcoin-ethereum-etf-outflows-november-2026.html",
+      "source": "assets/editorial/bitcoin-ethereum-etf-outflows-november-2026-cover.webp",
+      "image": "assets/social/bitcoin-ethereum-etf-outflows-november-2026-cover-ca8cde61b6ca.webp",
+      "sha256": "ca8cde61b6ca95a2203e8bbf71e84b07c8e8d05e62d08f8fda9f16735c6f6be3",
+      "width": 1024,
+      "height": 572,
+      "bytes": 123524,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bitcoin-ethereum-etf-outflows-november-2026.html"
+    },
+    {
       "page": "bitcoin-fifth-losing-week-weekly-close-november-8.html",
       "source": "assets/editorial/bitcoin-fifth-losing-week-weekly-close-november-8-cover-v1.webp",
       "image": "assets/social/bitcoin-fifth-losing-week-weekly-close-november-8-cover-v1-a06cea04cc83.webp",
@@ -2850,6 +2861,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/hugging-face-carbon-x-dna-model-october-2026.html"
     },
     {
+      "page": "hyundai-ai-factory-20000-gpu-south-korea-funding.html",
+      "source": "assets/editorial/hyundai-ai-factory-20000-gpu-south-korea-funding-cover.webp",
+      "image": "assets/social/hyundai-ai-factory-20000-gpu-south-korea-funding-cover-e539091e7552.webp",
+      "sha256": "e539091e7552b6663972a32cd40d379c0bb0113f2e7e07b6ecc0dd49e98134d9",
+      "width": 1024,
+      "height": 572,
+      "bytes": 235334,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/hyundai-ai-factory-20000-gpu-south-korea-funding.html"
+    },
+    {
       "page": "iag-q3-2026-profit-fuel-costs-capacity-outlook.html",
       "source": "assets/editorial/iag-q3-2026-profit-fuel-costs-capacity-outlook-cover-v1.webp",
       "image": "assets/social/iag-q3-2026-profit-fuel-costs-capacity-outlook-cover-v1-2a3fe308b088.webp",
@@ -3783,6 +3805,17 @@
       "bytes": 310850,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/opec-plus-december-oil-output-targets-unchanged-november-2026.html"
+    },
+    {
+      "page": "opec-plus-oil-output-2027-iran-war-supply-policy.html",
+      "source": "assets/editorial/opec-plus-oil-output-2027-iran-war-supply-policy-cover.webp",
+      "image": "assets/social/opec-plus-oil-output-2027-iran-war-supply-policy-cover-9b2cf8543df4.webp",
+      "sha256": "9b2cf8543df4f2b22eadd4ce8d64dec787b0aba7b44b904cdf5056957c208f47",
+      "width": 1024,
+      "height": 572,
+      "bytes": 152366,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/opec-plus-oil-output-2027-iran-war-supply-policy.html"
     },
     {
       "page": "openai-adnoc-g42-energy-ai-agreement-2026.html",
