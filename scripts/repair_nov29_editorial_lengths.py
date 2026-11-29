@@ -185,9 +185,55 @@ def repair(slug, rows):
     path.write_text(html.tostring(doc, encoding="unicode", method="html", doctype="<!DOCTYPE html>"), encoding="utf-8")
     print(f"REPAIRED {slug}: {count} body words; internal links={len(internal)}")
 
+def repair_crypto_publication_time():
+    slug = "bitcoin-ethereum-etf-outflows-november-2026"
+    published = "2026-11-29T10:27:14-05:00"
+    display = "Nov 29, 2026 · 10:27 AM EST"
+    path = ROOT / (slug + ".html")
+    if not path.is_file():
+        raise FileNotFoundError(path)
+    doc = html.parse(str(path))
+    for node in doc.xpath("//p[contains(concat(' ',normalize-space(@class),' '),' editorial-meta ')]//time"):
+        node.set("datetime", published)
+        node.text = display
+    for meta in doc.xpath("//meta[@property='article:published_time' or @property='article:modified_time']"):
+        meta.set("content", published)
+    for node in doc.xpath("//script[translate(@type,'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz')='application/ld+json']"):
+        try:
+            data = json.loads(node.text or "{}")
+        except json.JSONDecodeError:
+            continue
+        items = data if isinstance(data, list) else [data]
+        changed = False
+        for item in items:
+            if isinstance(item, dict) and item.get("@type") in ("Article", "NewsArticle"):
+                item["datePublished"] = published
+                item["dateModified"] = published
+                changed = True
+        if changed:
+            node.text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    path.write_text(html.tostring(doc, encoding="unicode", method="html", doctype="<!DOCTYPE html>"), encoding="utf-8")
+
+    catalog_path = ROOT / "articles.js"
+    catalog_text = catalog_path.read_text(encoding="utf-8")
+    prefix = "const TTN_ARTICLES = "
+    if not catalog_text.startswith(prefix):
+        raise ValueError("Unexpected articles.js format")
+    catalog = json.loads(catalog_text[len(prefix):].strip().removesuffix(";"))
+    matches = [article for article in catalog if article.get("id") == slug]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one catalog entry for {slug}, found {len(matches)}")
+    matches[0]["date"] = published
+    catalog_path.write_text(
+        prefix + json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + ";\\n",
+        encoding="utf-8"
+    )
+    print(f"REPAIRED {slug}: New York publication time {published}")
+
 def main():
     for slug, rows in ARTICLES.items():
         repair(slug, rows)
+    repair_crypto_publication_time()
 
 if __name__ == "__main__":
     main()
