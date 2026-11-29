@@ -225,7 +225,7 @@ def repair_crypto_publication_time():
         raise ValueError(f"Expected one catalog entry for {slug}, found {len(matches)}")
     matches[0]["date"] = published
     catalog_path.write_text(
-        prefix + json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + ";\\n",
+        prefix + json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + ";\n",
         encoding="utf-8"
     )
     print(f"REPAIRED {slug}: New York publication time {published}")
