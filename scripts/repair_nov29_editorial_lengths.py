@@ -58,7 +58,7 @@ ARTICLES = {
         ("The financing is an important milestone, but it is not evidence that the facility is already operational. Hyundai must still procure GPUs, establish the site and build systems to manage computing capacity. Power availability, cooling, construction schedules and utilization will affect the economics.", None),
         ("GPU depreciation is another risk. Equipment is expensive and can lose competitiveness as new processors arrive. A facility with low utilization could struggle to earn an attractive return.", None),
         ("For investors, useful indicators will include procurement announcements, construction progress, computing utilization and evidence that AI investment improves Hyundai's industrial operations. The commercial case will depend on whether the infrastructure supports measurable gains rather than simply adding capacity.", [
-            ("South Korea's AI data-centre expansion", "samsung-ai-data-center-infrastructure-expansion-november-2026.html")
+            ("AI investment", "samsung-ai-data-center-infrastructure-expansion-november-2026.html")
         ]),
         ("Hyundai's AI factory is part of a wider shift in automaker competition, with software, automation, computing and robotics becoming more important alongside conventional vehicle production. The Saemangeum project gives the group a way to connect those activities through dedicated computing resources.", None),
         ("The financing decision illustrates how industrial policy can influence where capital flows in the technology sector. Hyundai has secured a major funding commitment, but its long-term value will depend on execution, utilization and the commercial performance of the AI applications it supports.", None),
