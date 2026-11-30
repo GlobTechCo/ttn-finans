@@ -1077,3 +1077,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['hyundai-ai-factory-20000-gpu-south-korea-funding'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'tech-ai-dell-ai-server-backlog-132-billion-q3-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-ethereum-etf-outflows-november-2026')
 RELATED['bitcoin-ethereum-etf-outflows-november-2026'] = ['crypto-bitcoin-etf-outflows-record-november-2026', 'bitcoin-etf-institutional-adoption', 'fidelity-chainlink-spot-etf-filing-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('iraq-weighs-opec-suspension-oil-quota-dispute-2026')
+RELATED['iraq-weighs-opec-suspension-oil-quota-dispute-2026'] = ['opec-plus-oil-output-2027-iran-war-supply-policy', 'oil-shock-market-ripple', 'central-bank-policy-divergence-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026')
+RELATED['gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026'] = ['ai-chips-bottlenecks-2026', 'ai-data-center-electricity-demand-2026', 'tech-ai-dell-ai-server-backlog-132-billion-q3-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('kucoin-delists-monero-privacy-coins-trading-venue-2026')
+RELATED['kucoin-delists-monero-privacy-coins-trading-venue-2026'] = ['stablecoins-explained-depeg-risk', 'defi-basics-explained', 'crypto-liquidation-leverage-explained']
