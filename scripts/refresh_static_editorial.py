@@ -34,7 +34,32 @@ def marked(text,key,content):
     return re.sub(pattern,lambda m:block,text,flags=re.S) if re.search(pattern,text,re.S) else None
 
 def refresh():
-    articles=json.loads((ROOT/'articles.js').read_text().split('=',1)[1].strip().removesuffix(';'))
+    # Keep the canonical article catalogue, generated cards and static category
+    # archives aligned with the approved Nov. 30 decks (15-18 words each).
+    catalog_path = ROOT / 'articles.js'
+    catalog_text = catalog_path.read_text(encoding='utf-8')
+    separator = catalog_text.index('=')
+    catalog_prefix = catalog_text[:separator + 1]
+    articles = json.loads(catalog_text[separator + 1:].strip().removesuffix(';'))
+    approved_decks = {
+        'iraq-weighs-opec-suspension-oil-quota-dispute-2026':
+            'Iraq’s quota dispute with OPEC has escalated, putting the group’s production coordination and 2027 supply talks at risk.',
+        'gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026':
+            'Gigabyte says Nvidia AI servers found in China originated from a Malaysian shipment, raising fresh export-control questions.',
+        'kucoin-delists-monero-privacy-coins-trading-venue-2026':
+            'KuCoin’s Monero delisting removes another major trading venue as privacy-focused cryptocurrencies face mounting exchange restrictions.',
+    }
+    catalogue_changed = False
+    for article in articles:
+        approved_deck = approved_decks.get(article.get('id'))
+        if approved_deck and article.get('dek') != approved_deck:
+            article['dek'] = approved_deck
+            catalogue_changed = True
+    if catalogue_changed:
+        catalog_path.write_text(
+            catalog_prefix + json.dumps(articles, ensure_ascii=False, separators=(',', ':')) + ';\\n',
+            encoding='utf-8'
+        )
     byid={a['id']:a for a in articles}
     # Sync approved recent editorial leads to standalone article pages.
     # The article database is canonical; cards and HTML must agree.
