@@ -57,7 +57,7 @@ def refresh():
             catalogue_changed = True
     if catalogue_changed:
         catalog_path.write_text(
-            catalog_prefix + json.dumps(articles, ensure_ascii=False, separators=(',', ':')) + ';\n',
+            catalog_prefix + ' ' + json.dumps(articles, ensure_ascii=False, separators=(',', ':')) + ';\n',
             encoding='utf-8'
         )
     byid={a['id']:a for a in articles}
