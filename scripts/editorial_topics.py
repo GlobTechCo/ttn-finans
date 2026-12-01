@@ -1101,3 +1101,11 @@ if 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026' not in G
 RELATED['dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026'] = ['fed-policy-2026', 'dxy-dollar-index-explained', 'market-analysis-asian-stocks-us-tariff-threats-november-25-2026']
 RELATED['microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026'] = ['ai-data-center-boom-power-delivery-debt-2026', 'ai-chips-bottlenecks-2026', 'ai-investment-central-banks-interest-rates-2026']
 RELATED['netmarble-kakao-gaming-payments-korean-won-stablecoin-2026'] = ['stablecoins-explained-depeg-risk', 'circle-usdc-revenue-sharing-stablecoin-competition-2026', 'polygon-solana-stablecoin-bank-payments-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026')
+RELATED['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026'] = ['iraq-weighs-opec-suspension-oil-quota-dispute-2026', 'opec-plus-oil-output-2027-iran-war-supply-policy', 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026')
+RELATED['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026'] = ['microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026', 'gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'ai-chips-bottlenecks-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('cosmos-hub-restarts-emergency-security-halt-disclosure-2026')
+RELATED['cosmos-hub-restarts-emergency-security-halt-disclosure-2026'] = ['kucoin-delists-monero-privacy-coins-trading-venue-2026', 'defi-basics-explained', 'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026']
