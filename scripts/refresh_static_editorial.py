@@ -61,6 +61,26 @@ def refresh():
             encoding='utf-8'
         )
     byid={a['id']:a for a in articles}
+    # Keep corrected cover URLs versioned in every generated archive and homepage card.
+    cover_cache_versions = {
+        'oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026': '20261201-tanker-coverfix',
+        'cosmos-hub-restarts-emergency-security-halt-disclosure-2026': '20261201-atom-coverfix',
+    }
+    for article in articles:
+        version = cover_cache_versions.get(article.get('id'))
+        if not version:
+            continue
+        for key in ('image', 'imageSmall', 'imageMedium'):
+            value = article.get(key)
+            if value and '?v=' not in value:
+                article[key] = value + '?v=' + version
+        srcset = article.get('imageSrcset')
+        if srcset:
+            article['imageSrcset'] = re.sub(
+                r'((?:\\.webp|\\.png|\\.jpg))(\\s+\\d+w)',
+                lambda match: match.group(1) + '?v=' + version + match.group(2),
+                srcset
+            )
     # Sync approved recent editorial leads to standalone article pages.
     # The article database is canonical; cards and HTML must agree.
     for article in articles:
