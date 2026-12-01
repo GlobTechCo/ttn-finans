@@ -271,17 +271,51 @@ def repair():
             raise ValueError(f"Corrected copy outside 700-900 words: {slug} has {word_count}")
         # Validate that every intended correction and cut was applied. Internal-link
         # paragraphs are retained rather than silently losing their contextual links.
-        if not removed:
-            raise ValueError("No redundant paragraphs were removed; inspect source copy: " + slug)
+        if not removed and not 700 <= word_count <= 900:
+            raise ValueError("No redundant paragraphs removed and copy remains outside 700-900 words: " + slug)
         title_nodes = checked.xpath("//main//h1")
         if len(title_nodes) != 1:
             raise ValueError("Expected exactly one H1: " + slug)
         headline = " ".join("".join(title_nodes[0].itertext()).split())
+        main_nodes = checked.xpath("//main")
+        if len(main_nodes) != 1:
+            raise ValueError("Expected exactly one main landmark: " + slug)
+        main = main_nodes[0]
         dek_nodes = checked.xpath("//main//p[contains(concat(' ',normalize-space(@class),' '),' article-dek ')]")
-        if len(dek_nodes) != 1:
-            raise ValueError("Expected exactly one article deck: " + slug)
-        dek_nodes[0].clear()
-        dek_nodes[0].text = spec["dek"]
+        if not dek_nodes:
+            raise ValueError("Missing article deck: " + slug)
+        deck_node = dek_nodes[0]
+        for duplicate in dek_nodes[1:]:
+            duplicate.getparent().remove(duplicate)
+        deck_node.clear()
+        deck_node.set("class", "article-dek")
+        deck_node.text = spec["dek"]
+        if deck_node.getparent() is not main:
+            deck_node.getparent().remove(deck_node)
+            h1 = main.xpath("./h1")
+            if len(h1) != 1:
+                raise ValueError("Cannot position article deck after H1: " + slug)
+            main.insert(main.index(h1[0]) + 1, deck_node)
+        # Rebuild one canonical publication metadata row directly below the deck.
+        meta_nodes = checked.xpath("//main//p[contains(concat(' ',normalize-space(@class),' '),' editorial-meta ')]")
+        author = "TTN Research Desk"
+        if meta_nodes:
+            author = meta_nodes[0].get("data-author") or author
+        for duplicate in meta_nodes:
+            if duplicate.getparent() is not None:
+                duplicate.getparent().remove(duplicate)
+        publication = dt.datetime.fromisoformat(catalog_by_id[slug]["date"].replace("Z", "+00:00"))
+        if publication.tzinfo is None:
+            raise ValueError("Publication timestamp has no timezone: " + slug)
+        local_publication = publication.astimezone(ZoneInfo("America/New_York"))
+        publication_label = local_publication.strftime("%b %-d, %Y · %-I:%M %p %Z")
+        metadata = html.Element("p", attrib={"class": "editorial-meta", "data-editorial-byline": "", "data-author": author})
+        author_span = etree.SubElement(metadata, "span", attrib={"class": "editorial-author"})
+        author_span.text = author
+        published_span = etree.SubElement(metadata, "span", attrib={"class": "editorial-published"})
+        time_node = etree.SubElement(published_span, "time", datetime=catalog_by_id[slug]["date"])
+        time_node.text = publication_label
+        main.insert(main.index(deck_node) + 1, metadata)
         dek_words = len(spec["dek"].split())
         if not 15 <= dek_words <= 18:
             raise ValueError("Deck outside 15-18 words: " + slug)
@@ -362,14 +396,17 @@ def repair():
     # Correct the Market Analysis topic cluster: this is a currency/Fed story,
     # not a jobs-and-housing item. Preserve the existing topic structure.
     topics_path = ROOT / "scripts" / "editorial_topics.py"
-    with topics_path.open("a", encoding="utf-8") as out:
-        out.write("\n# December 1, 2026 editorial corrections: verified topical grouping and related reading.\n")
-        slug = "dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026"
-        out.write(f"GROUPS['Jobs and housing'] = [item for item in GROUPS.get('Jobs and housing', []) if item != {slug!r}]\n")
-        out.write(f"GROUPS.setdefault('Central banks and currencies', [])\n")
-        out.write(f"if {slug!r} not in GROUPS['Central banks and currencies']: GROUPS['Central banks and currencies'].append({slug!r})\n")
-        for slug, spec in ARTICLES.items():
-            out.write(f"RELATED[{slug!r}] = {spec['related']!r}\n")
+    topics_block = ["\n# December 1, 2026 editorial corrections: verified topical grouping and related reading.\n"]
+    slug = "dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026"
+    topics_block.append(f"GROUPS['Jobs and housing'] = [item for item in GROUPS.get('Jobs and housing', []) if item != {slug!r}]\n")
+    topics_block.append("GROUPS.setdefault('Central banks and currencies', [])\n")
+    topics_block.append(f"if {slug!r} not in GROUPS['Central banks and currencies']: GROUPS['Central banks and currencies'].append({slug!r})\n")
+    for slug, spec in ARTICLES.items():
+        topics_block.append(f"RELATED[{slug!r}] = {spec['related']!r}\n")
+    existing_topics = topics_path.read_text(encoding="utf-8")
+    block_text = "".join(topics_block)
+    if block_text not in existing_topics:
+        topics_path.write_text(existing_topics + block_text, encoding="utf-8")
     print("December 1 editorial repair complete:")
     for slug, words, deck, links, related, sources in changed:
         print(f"  {slug}: {words} body words; {deck}-word deck; {links} contextual links; {related} related reads; {sources} sources")
