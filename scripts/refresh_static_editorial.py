@@ -77,7 +77,7 @@ def refresh():
         srcset = article.get('imageSrcset')
         if srcset:
             article['imageSrcset'] = re.sub(
-                r'((?:\\.webp|\\.png|\\.jpg))(\\s+\\d+w)',
+                r'((?:\.webp|\.png|\.jpg))(\s+\d+w)',
                 lambda match: match.group(1) + '?v=' + version + match.group(2),
                 srcset
             )
