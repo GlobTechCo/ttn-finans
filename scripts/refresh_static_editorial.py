@@ -114,7 +114,7 @@ def refresh():
         srcset = card.get('imageSrcset')
         if srcset:
             card['imageSrcset'] = re.sub(
-                r'((?:\\.webp|\\.png|\\.jpg))(\\s+\\d+w)',
+                r'((?:\.webp|\.png|\.jpg))(\s+\d+w)',
                 lambda match: match.group(1) + '?v=' + version + match.group(2),
                 srcset
             )
