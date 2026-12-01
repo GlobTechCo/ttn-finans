@@ -159,6 +159,7 @@ jobs:
                   print(f"{path}: {len(manifest)} articles, {len(archive.namelist())} archive entries")
                   for item in manifest:
                       print(f"  {item['section']}: {item['slug']}")
+                      print("    related:", json.dumps(item.get("related"), ensure_ascii=False))
           PY
       - name: Install dependencies
         if: steps.select.outputs.skip != 'true'
