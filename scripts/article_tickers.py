@@ -119,6 +119,7 @@ INSTRUMENTS = {
     'BTC': ('BINANCE:BTCUSDT', 'Bitcoin / Tether · Binance'),
     'ETH': ('BINANCE:ETHUSDT', 'Ethereum / Tether · Binance'),
     'INIT': ('BINANCE:INITUSDT', 'Initia / Tether · Binance'),
+    'ATOM': ('BINANCE:ATOMUSDT', 'Cosmos ATOM / Tether · Binance'),
     'SOL': ('COINBASE:SOLUSD', 'Solana / USD · Coinbase'),
     'XRP': ('BITSTAMP:XRPUSD', 'XRP / USD · Bitstamp'),
     'GOLD': ('TVC:GOLD', 'Gold · TVC'),
@@ -132,7 +133,7 @@ ALIASES = {'EURUSD':'EUR/USD', 'GBPUSD':'GBP/USD', 'NYSE:PLTR':'PLTR', 'TADAWUL:
 ALIASES.update({
     'NASDAQ:NVDA':'NVDA','NASDAQ:AMD':'AMD','NASDAQ:COIN':'COIN','NASDAQ:GOOGL':'GOOGL',
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
-    'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP',
+    'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP','CRYPTO:ATOMUSD':'ATOM',
     'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
     'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD',
 })
