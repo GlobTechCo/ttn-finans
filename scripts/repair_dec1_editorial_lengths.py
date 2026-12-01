@@ -141,7 +141,7 @@ ARTICLES = {
             ("The proposed framework envisages an issuance structure",
              "Under the proposal, issuers would operate through consortia in which banks collectively hold more than 50% of the ownership, although a fintech or technology company could remain the largest individual shareholder, CoinDesk reported."),
             ("It also includes requirements concerning full reserves",
-             "Reporting on the proposal says issuers would need reserves covering all tokens in circulation, redemption on request and no interest payments to holders. CoinDesk also reported a proposed minimum capital requirement of 5 billion won and monthly reserve audits."),
+             "The proposal calls for full reserve backing, redemption at par and no interest payments to holders. CoinDesk also reported a proposed minimum capital requirement of 5 billion won and monthly reserve audits."),
             ("The draft legislation still requires further consideration",
              "The framework remains a proposal, not an enacted law. Lawmakers still need to consider the legislation, and its final provisions may change before any stablecoin issuer can rely on it."),
         ],
@@ -242,6 +242,14 @@ def repair():
         section = sections[0]
         article_bodies = section.xpath(".//*[contains(concat(' ',normalize-space(@class),' '),' article-body ')]")
         target = article_bodies[-1] if article_bodies else section
+        for duplicate_related in target.xpath(".//aside[contains(concat(' ',normalize-space(@class),' '),' related-reading ')]"):
+            duplicate_related.getparent().remove(duplicate_related)
+        if slug == "netmarble-kakao-gaming-payments-korean-won-stablecoin-2026":
+            for anchor in target.xpath(".//a[@href='defi-basics-explained.html' or @href='stablecoins-explained-depeg-risk.html']"):
+                previous = anchor.getprevious()
+                if previous is not None and previous.tag == "span" and "Related context:" in " ".join("".join(previous.itertext()).split()):
+                    previous.getparent().remove(previous)
+                anchor.getparent().remove(anchor)
         for paragraph in list(target.xpath(".//p")):
             if paragraph.xpath("ancestor-or-self::*[contains(concat(' ',normalize-space(@class),' '),' editorial-sources ') or contains(concat(' ',normalize-space(@class),' '),' editorial-related ')]"):
                 continue
@@ -264,6 +272,19 @@ def repair():
                 if parent is not None:
                     parent.remove(paragraph)
                     removed.add(text[:80])
+        if slug == "netmarble-kakao-gaming-payments-korean-won-stablecoin-2026":
+            inline_specs = [
+                ("A stablecoin-based system could potentially allow players", "polygon-solana-stablecoin-bank-payments-2026"),
+                ("Users need confidence that a token can be redeemed", "stablecoins-explained-depeg-risk"),
+            ]
+            for prefix, related_slug in inline_specs:
+                matches = [p for p in target.xpath(".//p") if " ".join("".join(p.itertext()).split()).startswith(prefix)]
+                if len(matches) != 1:
+                    raise ValueError("Could not place contextual Crypto link: " + related_slug)
+                span = etree.SubElement(matches[0], "span")
+                span.text = " Related context: "
+                anchor = etree.SubElement(matches[0], "a", href=related_slug + ".html")
+                anchor.text = catalog_by_id[related_slug]["title"]
         page_html = html.tostring(doc, encoding="unicode", method="html", doctype="<!DOCTYPE html>")
         paragraphs, checked = extract_article_text(page_html, slug)
         word_count = sum(len(p.split()) for p in paragraphs)
@@ -342,9 +363,7 @@ def repair():
         hero_src = hero[0].get("src")
         hero_alt = hero[0].get("alt") or headline
         image_url = BASE + hero_src
-        replace_meta(checked, "property", "og:image", image_url)
         replace_meta(checked, "property", "og:image:alt", hero_alt)
-        replace_meta(checked, "name", "twitter:image", image_url)
         replace_meta(checked, "name", "twitter:image:alt", hero_alt)
         replace_meta(checked, "property", "article:modified_time", NOW)
         published_nodes = checked.xpath("//meta[@property='article:published_time']/@content")
