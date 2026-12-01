@@ -216,6 +216,17 @@ jobs:
           python scripts/refresh_static_editorial.py
           python scripts/refresh_seo_metadata.py
           python scripts/refresh_social_cards.py
+      - name: Reassert December 1 article metadata after shared refresh
+        if: steps.select.outputs.skip != 'true'
+        shell: bash
+        env:
+          ARCHIVES: ${{ steps.select.outputs.archives }}
+        run: |
+          set -euo pipefail
+          if grep -Fxq "TTN_Finance_Three_Articles_2026-12-01_FINAL.zip" <<< "$ARCHIVES"; then
+            python -m py_compile scripts/repair_dec1_editorial_lengths.py
+            python scripts/repair_dec1_editorial_lengths.py
+          fi
       - name: Verify articles and static site
         if: steps.select.outputs.skip != 'true'
         run: |
