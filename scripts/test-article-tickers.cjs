@@ -76,6 +76,12 @@ const cases = [
   ['micron-taichung-union-agreement-october-2026', 'NASDAQ:MU'],
   ['ai-stocks-oil-110-premarket-october-20-2026', 'FX:UKOIL'],
   ['bitcoin-rebound-etf-outflows-october-19-2026', 'BINANCE:BTCUSDT'],
+  ['cosmos-hub-restarts-emergency-security-halt-disclosure-2026', 'BINANCE:ATOMUSDT'],
+  ['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'NASDAQ:MSFT'],
+  ['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'NASDAQ:NVDA'],
+  ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'FX:UKOIL'],
+  ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'TVC:USOIL'],
+  ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'TVC:UKOIL'],
 ];
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -99,6 +105,9 @@ const cases = [
         'entain-australia-austrac-185-million-aml-settlement-2026',
         'sap-10000-job-cuts-ai-restructuring-2026',
         'fidelity-chainlink-spot-etf-filing-2026',
+        'oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026',
+        'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026',
+        'cosmos-hub-restarts-emergency-security-halt-disclosure-2026',
       ]);
       // Exercise the full legacy ticker catalogue once on desktop/light, and
       // recheck the three latest articles in every desktop/mobile theme.
