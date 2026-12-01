@@ -261,3 +261,9 @@ html[data-theme="dark"] .static-page .editorial-body > .article-body > p{
   display: block;
   grid-template-columns: minmax(0, 1fr);
 }
+
+
+/* Article pages must use a single-column reading flow, not the site-wide two-column grid. */
+.container.static-page{display:block;grid-template-columns:minmax(0,1fr)}
+.container.static-page>.ttn-editorial-figure{width:100%;max-width:100%}
+.container.static-page>.ttn-editorial-figure img{display:block;width:100%;height:auto}
