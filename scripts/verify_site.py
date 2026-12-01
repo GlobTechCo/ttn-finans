@@ -78,7 +78,7 @@ def verify():
         for image in doc.xpath('//img[@srcset]'):
             for item in image.get('srcset').split(','):
                 source=item.strip().split()[0]
-                if not urlparse(source).scheme:assert (ROOT/source).is_file(),(name,'srcset',source)
+                if not urlparse(source).scheme:assert (ROOT/unquote(urlparse(source).path)).is_file(),(name,'srcset',source)
     assert not broken,broken
     for a in articles:
         doc=docs[a['id']+'.html']
