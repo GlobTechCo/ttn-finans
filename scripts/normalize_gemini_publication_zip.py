@@ -19,6 +19,45 @@ with zipfile.ZipFile(archive_path, "r") as canonical_zip:
         canonical_manifest = json.loads(canonical_zip.read("publication-manifest.json"))
         if not isinstance(canonical_manifest, list) or not 1 <= len(canonical_manifest) <= 12:
             raise SystemExit("Invalid canonical publication manifest: expected 1 to 12 article records.")
+        # Gemini sometimes writes related-reading references as page filenames
+        # (slug.html), while the TTN importer schema requires bare slugs.
+        # Normalize only this manifest field; approved article HTML and image
+        # payloads remain byte-for-byte unchanged.
+        related_changed = False
+        for item in canonical_manifest:
+            related = item.get("related", [])
+            if isinstance(related, list):
+                normalized_related = [
+                    value[:-5] if isinstance(value, str) and value.endswith(".html") else value
+                    for value in related
+                ]
+                if normalized_related != related:
+                    item["related"] = normalized_related
+                    related_changed = True
+        if related_changed:
+            import os
+            import tempfile
+            fd, temporary_name = tempfile.mkstemp(
+                prefix=archive_path.stem + "-normalized-",
+                suffix=".zip",
+                dir=str(archive_path.parent),
+            )
+            os.close(fd)
+            temporary_path = Path(temporary_name)
+            try:
+                with zipfile.ZipFile(archive_path, "r") as source_zip, zipfile.ZipFile(temporary_path, "w") as target_zip:
+                    for entry in source_zip.infolist():
+                        payload = (
+                            json.dumps(canonical_manifest, ensure_ascii=False, indent=2).encode("utf-8")
+                            if entry.filename == "publication-manifest.json"
+                            else source_zip.read(entry.filename)
+                        )
+                        target_zip.writestr(entry, payload)
+                os.replace(temporary_path, archive_path)
+            finally:
+                if temporary_path.exists():
+                    temporary_path.unlink()
+            print("Normalized related-reading references in manifest; article HTML and cover bytes preserved.")
         for item in canonical_manifest:
             slug = item.get("slug", "")
             if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
