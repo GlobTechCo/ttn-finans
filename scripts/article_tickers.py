@@ -104,6 +104,11 @@ INSTRUMENTS = {
     'BTGO': ('NYSE:BTGO', 'BitGo Holdings · NYSE'),
     'SNPS': ('NASDAQ:SNPS', 'Synopsys · Nasdaq'),
     'RAND': ('EURONEXT:RAND', 'Randstad · Euronext Amsterdam'),
+    'MCHP': ('NASDAQ:MCHP', 'Microchip Technology · Nasdaq'),
+    'Netmarble': ('KRX:251270', 'Netmarble · Korea Exchange'),
+    'Kakao': ('KRX:035720', 'Kakao Corp. · Korea Exchange'),
+    'KakaoBank': ('KRX:323410', 'KakaoBank · Korea Exchange'),
+    'Kakao Pay': ('KRX:377300', 'Kakao Pay · Korea Exchange'),
     **{s: (f'NASDAQ:{s}', s) for s in ['DASH','CART','AMD','TEM','SPCX','SOFI','HON','COIN','AAPL','NVDA','INTC','CRWV','AMZN','MSFT','GOOGL','AVGO','TSLA','META','MU','BRZE','ASML']},
     **{s: (f'NYSE:{s}', s) for s in ['EQT','RRC','UBS','SLB','BMY','AXP','CCI','MA','HSBC','UBER','V','LMT','SPOT','LEN','DHI','ORCL','TSM','CRM','BABA','MMM']},
     'S&P 500': ('FOREXCOM:SPXUSD', 'S&P 500 CFD · FOREX.com'),
@@ -127,7 +132,8 @@ ALIASES = {'EURUSD':'EUR/USD', 'GBPUSD':'GBP/USD', 'NYSE:PLTR':'PLTR', 'TADAWUL:
 ALIASES.update({
     'NASDAQ:NVDA':'NVDA','NASDAQ:AMD':'AMD','NASDAQ:COIN':'COIN','NASDAQ:GOOGL':'GOOGL',
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
-    'NASDAQ:HOOD':'HOOD',
+    'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP',
+    'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
     'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD',
 })
 INSTRUMENTS.update({
@@ -222,6 +228,8 @@ SUBJECT_TICKERS = {
     'entain-australia-austrac-185-million-aml-settlement-2026': ['ENT'],
     'sap-10000-job-cuts-ai-restructuring-2026': ['SAP'],
     'fidelity-chainlink-spot-etf-filing-2026': ['LINK'],
+    'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026': ['MCHP'],
+    'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026': ['Netmarble', 'Kakao', 'KakaoBank', 'Kakao Pay'],
 }
 
 def expected_tickers(article, doc):
