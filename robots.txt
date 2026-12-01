@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://globtechco.github.io/ttn-finans/sitemap.xml
