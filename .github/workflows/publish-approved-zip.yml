@@ -1,7 +1,7 @@
 name: Publish approved article ZIP
 # Re-run the November 20 package after editorial-length audit diagnostics were improved.
 # Re-run against the latest main revision; serialize publication after concurrent maintenance commits.
-# Recovery selector also retries the exact Nov. 26 archive after importer and site-QA fixes.
+# Recovery selector retries the exact December 1 package after editorial and ticker QA fixes.
 on:
   push:
     branches: [main]
@@ -28,6 +28,7 @@ on:
       - 'scripts/article_tickers.py'
       - 'scripts/repair_nov29_editorial_lengths.py'
       - 'scripts/repair_nov30_editorial_lengths.py'
+      - 'scripts/repair_dec1_editorial_lengths.py'
   workflow_dispatch:
     inputs:
       archive:
@@ -65,10 +66,12 @@ jobs:
                 publish-queue/*.zip|ttn-finance-november-17-2026.zip|ttn-finance-publication-2026-11-21-updated.zip|ttn-finance-publication-2026-11-21-package2-v2.zip|ttn-finance-three-articles-2026-11-14.zip|TTN_Finance_*_AutoPublish_*.zip|TTN_Finance_*_FINAL.zip|TTN_Finance_3_Articles_2026-11-14_Evening.zip|TTN_Finance_3_Approved_Articles_2026-11-13_READY.zip|TTN_Finance_Three_Articles_2026-11-15.zip|TTN_Finance_Publication_Package_2026-11-16.zip|TTN_Finance_2026-11-18_GITHUB_UPLOAD.zip|TTN_Finance_2026-11-20_GITHUB_UPLOAD.zip|TTN_Finance_November_19_2026.zip|TTN_Finance_Three_Articles_2026-11-23_WITH_COVERS.zip|pub_new.zip)
                 [[ -f "$file" ]] && archives+=("$file")
                   ;;
-                .github/workflows/publish-approved-zip.yml|scripts/import_publication_zip.py|scripts/normalize_gemini_publication_zip.py|scripts/repair_nov29_editorial_lengths.py|scripts/repair_nov30_editorial_lengths.py)
-                  # Recovery: process the newest explicitly uploaded FINAL package when the
-                  # workflow/importer is repaired; retain the existing Nov. 26 fallback.
-                  if [[ -f "TTN_Finance_Three_Articles_2026-11-30_FINAL.zip" ]]; then
+                .github/workflows/publish-approved-zip.yml|scripts/import_publication_zip.py|scripts/normalize_gemini_publication_zip.py|scripts/repair_nov29_editorial_lengths.py|scripts/repair_nov30_editorial_lengths.py|scripts/repair_dec1_editorial_lengths.py)
+                  # Recovery: process the newest explicitly uploaded FINAL package when
+                  # editorial, importer or site-QA scripts are repaired.
+                  if [[ -f "TTN_Finance_Three_Articles_2026-12-01_FINAL.zip" ]]; then
+                    archives+=("TTN_Finance_Three_Articles_2026-12-01_FINAL.zip")
+                  elif [[ -f "TTN_Finance_Three_Articles_2026-11-30_FINAL.zip" ]]; then
                     archives+=("TTN_Finance_Three_Articles_2026-11-30_FINAL.zip")
                   elif [[ -f "TTN_Finance_Three_Articles_2026-11-29_FINAL.zip" ]]; then
                     archives+=("TTN_Finance_Three_Articles_2026-11-29_FINAL.zip")
@@ -178,6 +181,19 @@ jobs:
           mapfile -t archives <<< "$ARCHIVES"
           python scripts/import_publication_zip.py "${archives[@]}"
           rm -- "${archives[@]}"
+      - name: Apply verified December 1 editorial, SEO and source corrections
+        if: steps.select.outputs.skip != 'true'
+        shell: bash
+        env:
+          ARCHIVES: ${{ steps.select.outputs.archives }}
+        run: |
+          set -euo pipefail
+          if grep -Fxq "TTN_Finance_Three_Articles_2026-12-01_FINAL.zip" <<< "$ARCHIVES"; then
+            python -m py_compile scripts/repair_dec1_editorial_lengths.py
+            python scripts/repair_dec1_editorial_lengths.py
+          else
+            echo "No December 1 correction package selected; skipping targeted editorial repair."
+          fi
       - name: Apply reviewed November 29 and November 30 article-length corrections
         if: steps.select.outputs.skip != 'true'
         shell: bash
