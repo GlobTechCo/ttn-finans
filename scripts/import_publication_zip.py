@@ -125,7 +125,14 @@ def publish(archive):
                 modified_nodes = [html.Element("meta", **{"property": "article:modified_time", "content": m["date"]})]
                 head_nodes[0].append(modified_nodes[0])
             for node in modified_nodes:
-                if not node.get("content"):
+                stamp = (node.get("content") or "").strip()
+                try:
+                    parsed_modified = datetime.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+                    if parsed_modified.tzinfo is None:
+                        raise ValueError("article:modified_time must include a timezone")
+                except (ValueError, TypeError):
+                    # A malformed source timestamp must not poison sitemap generation.
+                    # Fall back to the package's already-validated publication timestamp.
                     node.set("content", m["date"])
             for time_node in doc.xpath(
                 "//p[contains(concat(' ',normalize-space(@class),' '),' editorial-meta ')]//time"
