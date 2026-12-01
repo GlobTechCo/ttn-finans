@@ -116,6 +116,23 @@ const cases = [
         : cases.filter(([id]) => latestArticles.has(id));
       for (const [id, symbol] of viewportCases) {
         await page.goto(base + id + '.html', { waitUntil: 'domcontentloaded' });
+        if ([
+          'oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026',
+          'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026',
+          'cosmos-hub-restarts-emergency-security-halt-disclosure-2026',
+        ].includes(id)) {
+          const layout = await page.locator('main.static-page').evaluate(main => {
+            const heading = main.querySelector('h1').getBoundingClientRect();
+            const hero = main.querySelector('figure.ttn-editorial-figure').getBoundingClientRect();
+            const container = main.getBoundingClientRect();
+            return { display: getComputedStyle(main).display, headingBottom: heading.bottom, heroTop: hero.top,
+              heroLeft: hero.left, heroRight: hero.right, containerLeft: container.left, containerRight: container.right };
+          });
+          assert.equal(layout.display, 'block', id + ': article must use a single-column page flow');
+          assert(layout.heroTop > layout.headingBottom, id + ': cover must follow the headline vertically');
+          assert(layout.heroLeft >= layout.containerLeft && layout.heroRight <= layout.containerRight + 1,
+            id + ': cover must remain inside the article column');
+        }
         const control = page.locator('.static-page .article-ticker-tag[data-tv="' + symbol + '"]');
         await control.waitFor();
         if ([
