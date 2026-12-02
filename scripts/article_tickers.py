@@ -135,7 +135,7 @@ ALIASES.update({
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
     'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP','CRYPTO:ATOMUSD':'ATOM',
     'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
-    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC',
+    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC','TVC:USOIL':'OIL','TWSE:2376':'GIGABYTE','CRYPTO:XMRUSD':'XMR','NASDAQ:MSFT':'MSFT',
 })
 INSTRUMENTS.update({
     'BNB': ('BINANCE:BNBUSDT', 'BNB / Tether · Binance'),
@@ -177,6 +177,9 @@ INSTRUMENTS.update({
     'BYD': ('HKEX:1211', 'BYD · Hong Kong Exchange'),
     'USDT': ('CRYPTOCAP:USDT', 'Tether · Market Capitalisation'),
     'USDC': ('CRYPTOCAP:USDC', 'USD Coin · Market Capitalisation'),
+    'GIGABYTE': ('TWSE:2376', 'Gigabyte Technology · TWSE'),
+    'XMR': ('CRYPTO:XMRUSD', 'Monero / USD · Crypto'),
+    'MSFT': ('NASDAQ:MSFT', 'Microsoft · Nasdaq'),
 })
 # Match actual instrument names in editorial copy, not sources, related reading,
 # the Nasdaq exchange as a company, or Dow Jones as a news publisher.
