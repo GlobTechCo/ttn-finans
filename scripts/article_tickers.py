@@ -135,7 +135,7 @@ ALIASES.update({
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
     'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP','CRYPTO:ATOMUSD':'ATOM',
     'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
-    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD',
+    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC',
 })
 INSTRUMENTS.update({
     'BNB': ('BINANCE:BNBUSDT', 'BNB / Tether · Binance'),
@@ -174,6 +174,9 @@ INSTRUMENTS.update({
     'HIVE': ('NASDAQ:HIVE', 'HIVE Digital Technologies · Nasdaq'),
     'BAM': ('NYSE:BAM', 'Brookfield Asset Management · NYSE'),
     'BX': ('NYSE:BX', 'Blackstone · NYSE'),
+    'BYD': ('HKEX:1211', 'BYD · Hong Kong Exchange'),
+    'USDT': ('CRYPTOCAP:USDT', 'Tether · Market Capitalisation'),
+    'USDC': ('CRYPTOCAP:USDC', 'USD Coin · Market Capitalisation'),
 })
 # Match actual instrument names in editorial copy, not sources, related reading,
 # the Nasdaq exchange as a company, or Dow Jones as a news publisher.
