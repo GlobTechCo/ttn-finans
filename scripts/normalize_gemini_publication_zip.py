@@ -9,6 +9,70 @@ from pathlib import Path
 from lxml import html, etree
 
 archive_path = Path(sys.argv[1])
+
+# Native TTN publication packages already use the importer's canonical schema.
+# Preserve the approved article HTML and cover bytes exactly; only legacy Gemini
+# folder packages should pass through the transformation logic below.
+with zipfile.ZipFile(archive_path, "r") as canonical_zip:
+    canonical_names = set(canonical_zip.namelist())
+    if "publication-manifest.json" in canonical_names:
+        canonical_manifest = json.loads(canonical_zip.read("publication-manifest.json"))
+        if not isinstance(canonical_manifest, list) or not 1 <= len(canonical_manifest) <= 12:
+            raise SystemExit("Invalid canonical publication manifest: expected 1 to 12 article records.")
+        # Gemini sometimes writes related-reading references as page filenames
+        # (slug.html), while the TTN importer schema requires bare slugs.
+        # Normalize only this manifest field; approved article HTML and image
+        # payloads remain byte-for-byte unchanged.
+        related_changed = False
+        for item in canonical_manifest:
+            related = item.get("related", [])
+            if isinstance(related, list):
+                normalized_related = [
+                    value[:-5] if isinstance(value, str) and value.endswith(".html") else value
+                    for value in related
+                ]
+                if normalized_related != related:
+                    item["related"] = normalized_related
+                    related_changed = True
+        if related_changed:
+            import os
+            import tempfile
+            fd, temporary_name = tempfile.mkstemp(
+                prefix=archive_path.stem + "-normalized-",
+                suffix=".zip",
+                dir=str(archive_path.parent),
+            )
+            os.close(fd)
+            temporary_path = Path(temporary_name)
+            try:
+                with zipfile.ZipFile(archive_path, "r") as source_zip, zipfile.ZipFile(temporary_path, "w") as target_zip:
+                    for entry in source_zip.infolist():
+                        payload = (
+                            json.dumps(canonical_manifest, ensure_ascii=False, indent=2).encode("utf-8")
+                            if entry.filename == "publication-manifest.json"
+                            else source_zip.read(entry.filename)
+                        )
+                        target_zip.writestr(entry, payload)
+                os.replace(temporary_path, archive_path)
+            finally:
+                if temporary_path.exists():
+                    temporary_path.unlink()
+            print("Normalized related-reading references in manifest; article HTML and cover bytes preserved.")
+        for item in canonical_manifest:
+            slug = item.get("slug", "")
+            if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+                raise SystemExit("Invalid canonical article slug: " + str(slug))
+            if slug + ".html" not in canonical_names:
+                raise SystemExit("Canonical package is missing article HTML: " + slug + ".html")
+            cover = item.get("cover", "")
+            if cover not in canonical_names or not cover.startswith("assets/editorial/" + slug + "-"):
+                raise SystemExit("Canonical package is missing its matching editorial cover: " + str(cover))
+            for suffix in ("-480.webp", "-960.webp"):
+                responsive = "assets/responsive/" + Path(cover).stem + suffix
+                if responsive not in canonical_names:
+                    raise SystemExit("Canonical package is missing responsive image: " + responsive)
+        print("Native TTN publication package detected; preserving approved HTML and image bytes unchanged.")
+        raise SystemExit(0)
 root = Path.cwd()
 base = "https://globtechco.github.io/ttn-finans/"
 package = "ttn-finans-publication-package/"

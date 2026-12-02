@@ -9,7 +9,7 @@ import re
 import sys
 import zipfile
 from pathlib import Path
-from lxml import html
+from lxml import html, etree
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://globtechco.github.io/ttn-finans/"
@@ -84,6 +84,18 @@ def publish(archive):
             cover = m["cover"]
             check(file in names and cover in names and cover.startswith("assets/editorial/" + slug + "-"), "Article/cover missing")
             doc = html.fromstring(z.read(file))
+            # Normalize common Gemini-export paths to the live TTN site layout.
+            for stylesheet in doc.xpath("//link[@rel='stylesheet'][@href]"):
+                href = (stylesheet.get("href") or "").strip()
+                if href in {"assets/styles.css", "assets/style.css", "styles.css"}:
+                    stylesheet.set("href", "style.css")
+            for anchor_node in doc.xpath("//a[@href]"):
+                href = (anchor_node.get("href") or "").strip()
+                if href == "market-analysis.html":
+                    anchor_node.set("href", "analysis.html")
+                elif href == "etf-creation-redemption-explained.html":
+                    # Correct a legacy Gemini slug to the existing canonical TTN explainer.
+                    anchor_node.set("href", "etf-creation-redemption-mechanism.html")
             for dek_node in doc.xpath("//p[contains(concat(' ',normalize-space(@class),' '),' article-dek ')]"):
                 dek_node.text = m["dek"]
                 for child in list(dek_node):
@@ -113,7 +125,14 @@ def publish(archive):
                 modified_nodes = [html.Element("meta", **{"property": "article:modified_time", "content": m["date"]})]
                 head_nodes[0].append(modified_nodes[0])
             for node in modified_nodes:
-                if not node.get("content"):
+                stamp = (node.get("content") or "").strip()
+                try:
+                    parsed_modified = datetime.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+                    if parsed_modified.tzinfo is None:
+                        raise ValueError("article:modified_time must include a timezone")
+                except (ValueError, TypeError):
+                    # A malformed source timestamp must not poison sitemap generation.
+                    # Fall back to the package's already-validated publication timestamp.
                     node.set("content", m["date"])
             for time_node in doc.xpath(
                 "//p[contains(concat(' ',normalize-space(@class),' '),' editorial-meta ')]//time"
@@ -130,7 +149,38 @@ def publish(archive):
             check(doc.xpath("//meta[@property='article:published_time']/@content") == [m["date"]], "Could not normalize publication date: " + slug)
             check(["".join(h.itertext()).strip() for h in doc.xpath("//h1")] == [m["title"]], "Headline mismatch: " + slug)
             body_nodes = doc.xpath("//section[contains(concat(' ',normalize-space(@class),' '),' editorial-body ')]")
-            check(len(body_nodes) == 1, "No editorial body: " + slug)
+            # Gemini's approved full-page HTML may keep article copy in a
+            # standalone .article-body wrapper without the canonical section.
+            # Wrap that existing copy in place; do not rewrite or regenerate it.
+            if not body_nodes:
+                legacy_bodies = doc.xpath(
+                    "//*[contains(concat(' ',normalize-space(@class),' '),' article-body ')]"
+                )
+                if len(legacy_bodies) == 1:
+                    legacy_body = legacy_bodies[0]
+                    parent = legacy_body.getparent()
+                    if parent is not None:
+                        wrapper = html.Element("section", attrib={"class": "editorial-body"})
+                        parent.replace(legacy_body, wrapper)
+                        wrapper.append(legacy_body)
+                        body_nodes = [wrapper]
+            check(len(body_nodes) == 1, "No editorial body or unique article-body wrapper: " + slug)
+            # Keep exactly one editorial-body class in the finished document.
+            # Gemini exports can nest an older body container inside the wrapper;
+            # the outer section is canonical and owns the editorial styling.
+            for nested_body in doc.xpath(
+                "//*[contains(concat(' ',normalize-space(@class),' '),' editorial-body ')]"
+            ):
+                if nested_body is body_nodes[0]:
+                    continue
+                classes = [
+                    token for token in (nested_body.get("class") or "").split()
+                    if token != "editorial-body"
+                ]
+                if classes:
+                    nested_body.set("class", " ".join(classes))
+                else:
+                    nested_body.attrib.pop("class", None)
             # The package's complete article copy is stored in a separate
             # .article-body wrapper after the metadata and duplicate hero.
             # Move that approved copy into the single canonical editorial-body
@@ -160,14 +210,100 @@ def publish(archive):
             )
             for duplicate in dek_nodes[1:]:
                 duplicate.getparent().remove(duplicate)
+
+            # Canonical publication metadata belongs directly below the deck.
+            # A category kicker may contain an inline date in source packages;
+            # keep the category label there, but move the publication timestamp
+            # into the shared editorial-meta row beneath the article dek.
+            publication_dt = datetime.datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
+            local_publication_dt = (
+                publication_dt.astimezone(ZoneInfo("America/New_York"))
+                if publication_dt.tzinfo is not None else publication_dt
+            )
+            publication_label = (
+                local_publication_dt.strftime("%b %-d, %Y · %-I:%M %p %Z")
+                if publication_dt.tzinfo is not None and "T" in m["date"]
+                else local_publication_dt.strftime("%b %-d, %Y")
+            )
+            for kicker in doc.xpath(
+                "//p[contains(concat(' ',normalize-space(@class),' '),' article-kicker ')]"
+            ):
+                for inline_time in list(kicker.xpath(".//time")):
+                    inline_time.getparent().remove(inline_time)
+                for child in kicker:
+                    if child.tag.lower() == "a":
+                        child.tail = None
+                kicker.text = None
+
+            metadata_nodes = doc.xpath(
+                "//main//p[contains(concat(' ',normalize-space(@class),' '),' editorial-meta ')]"
+            )
+            metadata = metadata_nodes[0] if metadata_nodes else html.Element(
+                "p", attrib={"class": "editorial-meta", "data-author": str(m.get("author") or "TTN Research Desk")}
+            )
+            for duplicate in metadata_nodes[1:]:
+                duplicate.getparent().remove(duplicate)
+            metadata.clear()
+            metadata.set("class", "editorial-meta")
+            metadata.set("data-editorial-byline", "")
+            metadata.set("data-author", str(m.get("author") or "TTN Research Desk"))
+            author_node = etree.SubElement(metadata, "span", attrib={"class": "editorial-author"})
+            author_node.text = str(m.get("author") or "TTN Research Desk")
+            published_wrap = etree.SubElement(metadata, "span", attrib={"class": "editorial-published"})
+            published_node = etree.SubElement(published_wrap, "time", datetime=m["date"])
+            published_node.text = publication_label
+            if dek_nodes:
+                dek = dek_nodes[0]
+                parent = dek.getparent()
+                if parent is not None:
+                    if metadata.getparent() is not None:
+                        metadata.getparent().remove(metadata)
+                    parent.insert(parent.index(dek) + 1, metadata)
+            else:
+                main_for_metadata = doc.xpath("//main")
+                check(len(main_for_metadata) == 1, "Cannot place publication metadata: " + slug)
+                if metadata.getparent() is not None:
+                    metadata.getparent().remove(metadata)
+                main_for_metadata[0].insert(0, metadata)
+
             for node in list(doc.xpath(
                 "//*[contains(concat(' ',normalize-space(@class),' '),' article-meta ')]"
             )):
                 node.getparent().remove(node)
-            for node in list(doc.xpath(
+            article_cover_figures = list(doc.xpath(
                 "//figure[contains(concat(' ',normalize-space(@class),' '),' article-cover ')]"
-            )):
-                node.getparent().remove(node)
+            ))
+            # Some approved Gemini pages put the only hero image inside
+            # figure.article-cover. Preserve that figure when the canonical
+            # manifest cover is not already present elsewhere in the page.
+            approved_hero_prefix = "assets/editorial/" + slug + "-"
+            existing_approved_hero = doc.xpath(
+                "//img[@src=$cover or starts-with(@src,$prefix)]",
+                cover=cover, prefix=approved_hero_prefix
+            )
+            if not existing_approved_hero:
+                candidate_figures = [node for node in article_cover_figures if node.xpath(".//img")]
+                if candidate_figures:
+                    hero_figure = candidate_figures[0]
+                    hero_image = hero_figure.xpath(".//img")[0]
+                    hero_image.set("src", cover)
+                    hero_image.set("alt", m.get("imageAlt") or hero_image.get("alt") or m["title"])
+                    hero_image.set(
+                        "srcset",
+                        "assets/responsive/" + slug + "-cover-480.webp 480w, "
+                        "assets/responsive/" + slug + "-cover-960.webp 960w, "
+                        + cover + " 2576w"
+                    )
+                    hero_image.set("sizes", "(max-width: 900px) calc(100vw - 36px), 820px")
+                    for node in article_cover_figures:
+                        if node is not hero_figure:
+                            node.getparent().remove(node)
+                else:
+                    for node in article_cover_figures:
+                        node.getparent().remove(node)
+            else:
+                for node in article_cover_figures:
+                    node.getparent().remove(node)
             # Keep one authoritative source list at the end of the article body.
             for aside in source_asides:
                 body_nodes[0].append(aside)
@@ -269,7 +405,46 @@ def publish(archive):
             for href in set(inline_links):
                 check(href[:-5] in title_by_id and ((ROOT / href).is_file() or href in names), "Unknown internal article link: " + href)
 
-            hero_srcs = [src for src in doc.xpath("//img/@src") if src.startswith("assets/editorial/" + slug + "-") and src in names]
+            hero_srcs = [
+                src for src in doc.xpath("//img/@src")
+                if src.startswith("assets/editorial/" + slug + "-") and src in names
+            ]
+            if not hero_srcs:
+                # The manifest is authoritative for the approved cover. Some
+                # Gemini full-page exports omit the hero <img> or use a
+                # non-canonical relative src; bind the existing hero slot to
+                # the exact manifest asset, or insert a hero if none exists.
+                candidate_images = doc.xpath("//main//figure//img")
+                if not candidate_images:
+                    candidate_images = doc.xpath("//main//img")
+                if candidate_images:
+                    hero_image = candidate_images[0]
+                else:
+                    main_nodes = doc.xpath("//main")
+                    check(len(main_nodes) == 1, "Cannot place approved cover: missing unique main element: " + slug)
+                    hero_figure = html.Element("figure", attrib={"class": "ttn-editorial-figure"})
+                    hero_image = html.Element("img")
+                    hero_figure.append(hero_image)
+                    dek_nodes_for_hero = doc.xpath(
+                        "//p[contains(concat(' ',normalize-space(@class),' '),' article-dek ')]"
+                    )
+                    if dek_nodes_for_hero and dek_nodes_for_hero[0].getparent() is not None:
+                        parent = dek_nodes_for_hero[0].getparent()
+                        parent.insert(parent.index(dek_nodes_for_hero[0]) + 1, hero_figure)
+                    else:
+                        main_nodes[0].append(hero_figure)
+                hero_image.set("src", cover)
+                hero_image.set("alt", m.get("imageAlt") or hero_image.get("alt") or m["title"])
+                hero_image.set("width", "2576")
+                hero_image.set("height", "1438")
+                hero_image.set(
+                    "srcset",
+                    "assets/responsive/" + slug + "-cover-480.webp 480w, "
+                    "assets/responsive/" + slug + "-cover-960.webp 960w, "
+                    + cover + " 2576w"
+                )
+                hero_image.set("sizes", "(max-width: 900px) calc(100vw - 36px), 820px")
+                hero_srcs = [cover]
             check(len(hero_srcs) >= 1, "No matching approved editorial cover image found in HTML: " + slug)
             hero_src = hero_srcs[0]
             alt = doc.xpath("//img[@src=$src]/@alt", src=hero_src)
@@ -280,7 +455,22 @@ def publish(archive):
             check(sm in names and md in names, "Responsive images missing: " + slug)
             related = m.get("related", [])
             check(isinstance(related, list) and all(isinstance(s, str) and slug_re.fullmatch(s) for s in related), "Invalid related reading")
-            relations[slug] = related
+            # Keep only references to articles already present in the live catalog.
+            # External/new/obsolete slugs in a package must not abort the entire import.
+            valid_related = list(dict.fromkeys(s for s in related if s in existing and s != slug))
+            if len(valid_related) < 2:
+                preferred = [
+                    item["id"] for item in reversed(catalog)
+                    if item.get("section") == m["section"] and item["id"] != slug
+                ]
+                remaining = [
+                    item["id"] for item in reversed(catalog)
+                    if item["id"] != slug and item["id"] not in preferred
+                ]
+                valid_related = list(dict.fromkeys(valid_related + preferred + remaining))[:2]
+            else:
+                valid_related = valid_related[:3]
+            relations[slug] = valid_related
             # Short SEO titles are required by the static-site audit. Preserve the visible H1.
             seo_suffix = " | TTN Finance"
             seo_title = str(m.get("seoTitle") or m["title"]).strip()
@@ -572,6 +762,26 @@ def publish(archive):
                     if "article-hero-image" not in image_classes:
                         image_classes.append("article-hero-image")
                     image.set("class", " ".join(image_classes))
+            # The live site requires the publication timestamp directly below
+            # the deck. Package templates can nest or separate these nodes, so
+            # canonicalize their placement after all wrapper normalization.
+            main = main_nodes[0]
+            deck_nodes = final_doc.xpath(
+                "//main//p[contains(concat(' ',normalize-space(@class),' '),' article-dek ')]"
+            )
+            metadata_nodes = final_doc.xpath(
+                "//main//p[contains(concat(' ',normalize-space(@class),' '),' editorial-meta ')]"
+            )
+            check(len(deck_nodes) == 1 and len(metadata_nodes) == 1,
+                  "Expected one deck and one publication metadata row: " + slug)
+            deck_node, metadata_node = deck_nodes[0], metadata_nodes[0]
+            if deck_node.getparent() is not main:
+                deck_node.getparent().remove(deck_node)
+                main.append(deck_node)
+            if metadata_node.getparent() is not None:
+                metadata_node.getparent().remove(metadata_node)
+            main.insert(main.index(deck_node) + 1, metadata_node)
+
             # Gemini's complete-page source can repeat IDs across duplicated
             # template blocks. Keep the first target (so existing fragment links
             # remain stable) and remove duplicate IDs before the site-wide audit.
@@ -614,7 +824,11 @@ def publish(archive):
                 continue
             dest = ROOT / name
             dest.parent.mkdir(parents=True, exist_ok=True)
-            if name in approved_html_files:
+            if name.endswith(".html") and name[:-5] + ":validated-html" in relations:
+                # Always write the fully validated shared-template page, for both
+                # new articles and explicitly approved replacements. The previous
+                # branch wrote raw package HTML for new slugs, discarding the
+                # shared navigation/footer/accessibility normalization above.
                 dest.write_text(relations[name[:-5] + ":validated-html"], encoding="utf-8")
             elif not dest.exists():
                 dest.write_bytes(z.read(name))

@@ -1041,3 +1041,79 @@ GROUPS.setdefault('Jobs and housing', []).append('market-analysis-asian-stocks-u
 RELATED['market-analysis-asian-stocks-us-tariff-threats-november-25-2026'] = []
 GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('tech-ai-dell-ai-server-backlog-132-billion-q3-2026')
 RELATED['tech-ai-dell-ai-server-backlog-132-billion-q3-2026'] = []
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Brokerages and financial services', []).append('robinhood-business-model-revenue-streams')
+RELATED['robinhood-business-model-revenue-streams'] = ['options-calls-puts-explained', 'robinhood-q3-2026-crypto-revenue-profit', 'prediction-markets-explained', 'earnings-beat-miss-explained']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Central banks and currencies', []).append('market-analysis-bank-of-korea-rate-hike-325-growth-chip-boom-2026')
+RELATED['market-analysis-bank-of-korea-rate-hike-325-growth-chip-boom-2026'] = ['central-bank-policy-divergence-explained', 'fed-policy-2026', 'dxy-dollar-index-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('tech-ai-bank-of-england-ai-financing-financial-stability-risks-2026')
+RELATED['tech-ai-bank-of-england-ai-financing-financial-stability-risks-2026'] = ['ai-capex-nasdaq-correction', 'ai-data-center-electricity-demand-2026', 'treasury-yields-spike-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('crypto-eba-stablecoin-defi-mica-regulatory-risks-2026')
+RELATED['crypto-eba-stablecoin-defi-mica-regulatory-risks-2026'] = ['stablecoins-explained-depeg-risk', 'crypto-liquidation-leverage-explained', 'bitcoin-etf-institutional-adoption']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('entain-australia-austrac-185-million-aml-settlement-2026')
+RELATED['entain-australia-austrac-185-million-aml-settlement-2026'] = ['central-bank-policy-divergence-explained', 'brookfield-acquire-pgp-glass-blackstone-1-7-billion-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('sap-10000-job-cuts-ai-restructuring-2026')
+RELATED['sap-10000-job-cuts-ai-restructuring-2026'] = ['tech-ai-dell-ai-server-backlog-132-billion-q3-2026', 'ai-boom-capital-financing-2026', 'ai-chips-bottlenecks-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('fidelity-chainlink-spot-etf-filing-2026')
+RELATED['fidelity-chainlink-spot-etf-filing-2026'] = ['bitcoin-etf-institutional-adoption', 'crypto-bitcoin-etf-outflows-record-november-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('deutsche-borse-eu-clearance-allfunds-5-35-billion-2026')
+RELATED['deutsche-borse-eu-clearance-allfunds-5-35-billion-2026'] = ['free-cash-flow-explained', 'entain-australia-austrac-185-million-aml-settlement-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('google-halts-belgian-data-center-work-permit-limits-2026')
+RELATED['google-halts-belgian-data-center-work-permit-limits-2026'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'ai-inference-unit-economics-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-preliminary-bhutan-approval-asia-regulatory-hub-2026')
+RELATED['binance-preliminary-bhutan-approval-asia-regulatory-hub-2026'] = ['stablecoins-explained-depeg-risk', 'bitcoin-etf-institutional-adoption', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('opec-plus-oil-output-2027-iran-war-supply-policy')
+RELATED['opec-plus-oil-output-2027-iran-war-supply-policy'] = ['oil-shock-market-ripple', 'central-bank-policy-divergence-explained', 'global-stocks-ai-selloff-9-trillion-november-21-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('hyundai-ai-factory-20000-gpu-south-korea-funding')
+RELATED['hyundai-ai-factory-20000-gpu-south-korea-funding'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'tech-ai-dell-ai-server-backlog-132-billion-q3-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-ethereum-etf-outflows-november-2026')
+RELATED['bitcoin-ethereum-etf-outflows-november-2026'] = ['crypto-bitcoin-etf-outflows-record-november-2026', 'bitcoin-etf-institutional-adoption', 'fidelity-chainlink-spot-etf-filing-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('iraq-weighs-opec-suspension-oil-quota-dispute-2026')
+RELATED['iraq-weighs-opec-suspension-oil-quota-dispute-2026'] = ['opec-plus-oil-output-2027-iran-war-supply-policy', 'oil-shock-market-ripple', 'central-bank-policy-divergence-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026')
+RELATED['gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026'] = ['ai-chips-bottlenecks-2026', 'ai-data-center-electricity-demand-2026', 'tech-ai-dell-ai-server-backlog-132-billion-q3-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('kucoin-delists-monero-privacy-coins-trading-venue-2026')
+RELATED['kucoin-delists-monero-privacy-coins-trading-venue-2026'] = ['stablecoins-explained-depeg-risk', 'defi-basics-explained', 'crypto-liquidation-leverage-explained']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026')
+RELATED['dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026'] = ['central-bank-policy-divergence-explained', 'currency-intervention-explained', 'global-stocks-ai-selloff-9-trillion-november-21-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026')
+RELATED['microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026'] = ['ai-data-center-electricity-demand-2026', 'ai-chips-bottlenecks-2026', 'ai-boom-capital-financing-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('netmarble-kakao-gaming-payments-korean-won-stablecoin-2026')
+RELATED['netmarble-kakao-gaming-payments-korean-won-stablecoin-2026'] = ['stablecoins-explained-depeg-risk', 'defi-basics-explained']
+
+# December 1, 2026 editorial corrections: verified topical grouping and related reading.
+GROUPS['Jobs and housing'] = [item for item in GROUPS.get('Jobs and housing', []) if item != 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026']
+GROUPS.setdefault('Central banks and currencies', [])
+if 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026' not in GROUPS['Central banks and currencies']: GROUPS['Central banks and currencies'].append('dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026')
+RELATED['dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026'] = ['fed-policy-2026', 'dxy-dollar-index-explained', 'market-analysis-asian-stocks-us-tariff-threats-november-25-2026']
+RELATED['microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026'] = ['ai-data-center-boom-power-delivery-debt-2026', 'ai-chips-bottlenecks-2026', 'ai-investment-central-banks-interest-rates-2026']
+RELATED['netmarble-kakao-gaming-payments-korean-won-stablecoin-2026'] = ['stablecoins-explained-depeg-risk', 'circle-usdc-revenue-sharing-stablecoin-competition-2026', 'polygon-solana-stablecoin-bank-payments-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026')
+RELATED['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026'] = ['iraq-weighs-opec-suspension-oil-quota-dispute-2026', 'opec-plus-oil-output-2027-iran-war-supply-policy', 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026')
+RELATED['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026'] = ['microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026', 'gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'ai-chips-bottlenecks-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('cosmos-hub-restarts-emergency-security-halt-disclosure-2026')
+RELATED['cosmos-hub-restarts-emergency-security-halt-disclosure-2026'] = ['kucoin-delists-monero-privacy-coins-trading-venue-2026', 'defi-basics-explained', 'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('chinese-automakers-uk-market-share-2027')
+RELATED['chinese-automakers-uk-market-share-2027'] = ['market-analysis-asian-stocks-us-tariff-threats-november-25-2026', 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026', 'central-bank-policy-divergence-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('waymo-amd-autonomous-driving-chips-partnership-2026')
+RELATED['waymo-amd-autonomous-driving-chips-partnership-2026'] = ['ai-chips-bottlenecks-2026', 'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('jamaica-stablecoin-off-ramp-jam-dex-regulation-2026')
+RELATED['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026'] = ['stablecoins-explained-depeg-risk', 'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026', 'defi-basics-explained']

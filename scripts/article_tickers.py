@@ -8,6 +8,34 @@ from urllib.parse import quote
 from lxml import html
 
 ROOT = Path(__file__).resolve().parents[1]
+def ensure_footer_year_marker(footer_html):
+    """Ensure the footer contains the element referenced by the year updater."""
+    if 'id="year"' in footer_html:
+        return footer_html
+    footer_html, count = re.subn(
+        r'<span([^>]*)>\s*2026\s*</span>',
+        lambda match: '<span'+match.group(1)+' id="year">2026</span>',
+        footer_html, count=1
+    )
+    if count:
+        return footer_html
+    footer_html, count = re.subn(
+        r'©\s*2026\s+TTN Finance(\.?)',
+        lambda match: '© TTN Finance <span id="year">2026</span>'+match.group(1),
+        footer_html, count=1
+    )
+    if count:
+        return footer_html
+    footer_html, count = re.subn(
+        r'©\s*TTN Finance(\.?)',
+        lambda match: '© TTN Finance <span id="year">2026</span>'+match.group(1),
+        footer_html, count=1
+    )
+    if count:
+        return footer_html
+    return footer_html.replace('</footer>', '<span id="year">2026</span></footer>', 1)
+
+
 # Preserve established instruments; identify broker CFDs and quote currencies.
 INSTRUMENTS = {
     'LLY': ('NYSE:LLY', 'Eli Lilly · NYSE'),
@@ -48,6 +76,8 @@ INSTRUMENTS = {
     'LYG': ('NYSE:LYG', 'Lloyds Banking Group ADR · NYSE'),
     'F': ('NYSE:F', 'Ford Motor · NYSE'),
     'SAP': ('NYSE:SAP', 'SAP ADR · NYSE'),
+    'ENT': ('LSE:ENT', 'Entain · London Stock Exchange'),
+    'LINK': ('BINANCE:LINKUSDT', 'Chainlink / Tether · Binance'),
     'HOOD': ('NASDAQ:HOOD', 'Robinhood Markets · Nasdaq'),
     'GSAT': ('NASDAQ:GSAT', 'Globalstar · Nasdaq'),
     'BA': ('NYSE:BA', 'Boeing · NYSE'),
@@ -74,6 +104,11 @@ INSTRUMENTS = {
     'BTGO': ('NYSE:BTGO', 'BitGo Holdings · NYSE'),
     'SNPS': ('NASDAQ:SNPS', 'Synopsys · Nasdaq'),
     'RAND': ('EURONEXT:RAND', 'Randstad · Euronext Amsterdam'),
+    'MCHP': ('NASDAQ:MCHP', 'Microchip Technology · Nasdaq'),
+    'Netmarble': ('KRX:251270', 'Netmarble · Korea Exchange'),
+    'Kakao': ('KRX:035720', 'Kakao Corp. · Korea Exchange'),
+    'KakaoBank': ('KRX:323410', 'KakaoBank · Korea Exchange'),
+    'Kakao Pay': ('KRX:377300', 'Kakao Pay · Korea Exchange'),
     **{s: (f'NASDAQ:{s}', s) for s in ['DASH','CART','AMD','TEM','SPCX','SOFI','HON','COIN','AAPL','NVDA','INTC','CRWV','AMZN','MSFT','GOOGL','AVGO','TSLA','META','MU','BRZE','ASML']},
     **{s: (f'NYSE:{s}', s) for s in ['EQT','RRC','UBS','SLB','BMY','AXP','CCI','MA','HSBC','UBER','V','LMT','SPOT','LEN','DHI','ORCL','TSM','CRM','BABA','MMM']},
     'S&P 500': ('FOREXCOM:SPXUSD', 'S&P 500 CFD · FOREX.com'),
@@ -84,6 +119,7 @@ INSTRUMENTS = {
     'BTC': ('BINANCE:BTCUSDT', 'Bitcoin / Tether · Binance'),
     'ETH': ('BINANCE:ETHUSDT', 'Ethereum / Tether · Binance'),
     'INIT': ('BINANCE:INITUSDT', 'Initia / Tether · Binance'),
+    'ATOM': ('BINANCE:ATOMUSDT', 'Cosmos ATOM / Tether · Binance'),
     'SOL': ('COINBASE:SOLUSD', 'Solana / USD · Coinbase'),
     'XRP': ('BITSTAMP:XRPUSD', 'XRP / USD · Bitstamp'),
     'GOLD': ('TVC:GOLD', 'Gold · TVC'),
@@ -97,7 +133,9 @@ ALIASES = {'EURUSD':'EUR/USD', 'GBPUSD':'GBP/USD', 'NYSE:PLTR':'PLTR', 'TADAWUL:
 ALIASES.update({
     'NASDAQ:NVDA':'NVDA','NASDAQ:AMD':'AMD','NASDAQ:COIN':'COIN','NASDAQ:GOOGL':'GOOGL',
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
-    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD',
+    'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP','CRYPTO:ATOMUSD':'ATOM',
+    'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
+    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC','TVC:USOIL':'OIL','TWSE:2376':'GIGABYTE','CRYPTO:XMRUSD':'XMR','NASDAQ:MSFT':'MSFT',
 })
 INSTRUMENTS.update({
     'BNB': ('BINANCE:BNBUSDT', 'BNB / Tether · Binance'),
@@ -136,6 +174,12 @@ INSTRUMENTS.update({
     'HIVE': ('NASDAQ:HIVE', 'HIVE Digital Technologies · Nasdaq'),
     'BAM': ('NYSE:BAM', 'Brookfield Asset Management · NYSE'),
     'BX': ('NYSE:BX', 'Blackstone · NYSE'),
+    'BYD': ('HKEX:1211', 'BYD · Hong Kong Exchange'),
+    'USDT': ('CRYPTOCAP:USDT', 'Tether · Market Capitalisation'),
+    'USDC': ('CRYPTOCAP:USDC', 'USD Coin · Market Capitalisation'),
+    'GIGABYTE': ('TWSE:2376', 'Gigabyte Technology · TWSE'),
+    'XMR': ('CRYPTO:XMRUSD', 'Monero / USD · Crypto'),
+    'MSFT': ('NASDAQ:MSFT', 'Microsoft · Nasdaq'),
 })
 # Match actual instrument names in editorial copy, not sources, related reading,
 # the Nasdaq exchange as a company, or Dow Jones as a news publisher.
@@ -145,6 +189,9 @@ MENTIONS = {
     'Nasdaq Composite': r'\bNasdaq\s+Composite\b',
     'Nasdaq-100': r'\bNasdaq[-\s]+100\b',
     'Dow Jones': r'\bDow(?:\s+Jones)?\s+Industrial\s+Average\b',
+    'SAP': r'\bSAP\b',
+    'ENT': r'\bEntain\b',
+    'LINK': r'\bLINK\b',
     'MSFT': r'\bMicrosoft\b',
     'GOOGL': r'\bGoogle\b|\bAlphabet\b',
     'META': r'\bMeta\b',
@@ -182,6 +229,16 @@ def network_only_mention(label, copy):
             return False
     return True
 
+SUBJECT_TICKERS = {
+    # The instrument row must represent the subject of the story, not every
+    # asset mentioned in a comparison or a linked headline.
+    'entain-australia-austrac-185-million-aml-settlement-2026': ['ENT'],
+    'sap-10000-job-cuts-ai-restructuring-2026': ['SAP'],
+    'fidelity-chainlink-spot-etf-filing-2026': ['LINK'],
+    'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026': ['MCHP'],
+    'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026': ['Netmarble', 'Kakao', 'KakaoBank', 'Kakao Pay'],
+}
+
 def expected_tickers(article, doc):
     body = doc.xpath('//section[@class="editorial-body"]')
     assert len(body) == 1, article['id']
@@ -196,6 +253,8 @@ def expected_tickers(article, doc):
     else:
         body_text = body[0].text_content()
     copy = ' '.join([article['title'], article.get('dek',''), body_text])
+    if article['id'] in SUBJECT_TICKERS:
+        return SUBJECT_TICKERS[article['id']]
     labels = list(dict.fromkeys(ALIASES.get(t,t) for t in article.get('tickers',[])))
     for label, pattern in MENTIONS.items():
         if re.search(pattern, copy, re.I) and label not in labels:
@@ -263,28 +322,39 @@ def refresh_article_tickers(root=ROOT):
         # Collapse duplicate shared footers and keep the sole footer after </main>.
         footer_pattern=r'<footer\b[^>]*>.*?</footer>'
         footer_matches=list(re.finditer(footer_pattern,text,flags=re.S|re.I))
-        for match in reversed(footer_matches[:-1]):
-            text=text[:match.start()]+text[match.end():]
-        year_script_pattern=r'<script\b[^>]*>\s*document\.getElementById\(["\']year["\']\)\.textContent\s*=\s*new Date\(\)\.getFullYear\(\);\s*</script>'
-        text=re.sub(year_script_pattern,'',text,flags=re.S|re.I)
-        footer_match=re.search(footer_pattern,text,flags=re.S|re.I)
-        if footer_match:
+        main_close=text.find('</main>')
+        footer_in_place=(len(footer_matches)==1 and main_close>=0 and footer_matches[0].start()>main_close)
+        if footer_in_place:
+            # Preserve the canonical footer when it is already the single footer
+            # after </main>; moving it on every refresh adds blank lines to every
+            # historical article despite no editorial or layout change.
+            footer_match=footer_matches[0]
             footer_html=footer_match.group()
-            text=text[:footer_match.start()]+text[footer_match.end():]
+            footer_html=ensure_footer_year_marker(footer_html)
+            text=text[:footer_match.start()]+footer_html+text[footer_match.end():]
+            footer_match=re.search(footer_pattern,text,flags=re.S|re.I)
+            year_script='<script>document.getElementById("year").textContent = new Date().getFullYear();</script>'
+            year_script_pattern=r'<script>\s*document\.getElementById\("year"\)\.textContent\s*=\s*new Date\(\)\.getFullYear\(\);\s*</script>'
+            if not re.match(r'\s*'+year_script_pattern,text[footer_match.end():]):
+                text=text[:footer_match.end()]+'\n'+year_script+text[footer_match.end():]
         else:
-            # Some legacy article pages have no footer at all. Add the canonical
-            # site footer and move cookie preferences into it rather than duplicate the control.
-            text=re.sub(r'<button\b[^>]*data-cookie-preferences[^>]*>.*?</button>\s*','',text,flags=re.S|re.I)
-            footer_html=shared_footer
-        if 'id="year"' not in footer_html:
-            footer_html=re.sub(r'<span([^>]*)>\s*2026\s*</span>',r'<span\1 id="year">2026</span>',footer_html,count=1)
-        year_script='<script>document.getElementById("year").textContent = new Date().getFullYear();</script>' if 'id="year"' in footer_html else ''
-        # Put the sole footer after article sources and related reading; run its year
-        # updater after the footer exists in the document.
-        if '</body>' in text:
-            text=text.replace('</body>','\n'+footer_html+year_script+'</body>',1)
-        else:
-            text+=footer_html+year_script
+            for match in reversed(footer_matches[:-1]):
+                text=text[:match.start()]+text[match.end():]
+            year_script_pattern=r'<script>\s*document\.getElementById\("year"\)\.textContent\s*=\s*new Date\(\)\.getFullYear\(\);\s*</script>'
+            text=re.sub(year_script_pattern,'',text,flags=re.S|re.I)
+            footer_match=re.search(footer_pattern,text,flags=re.S|re.I)
+            if footer_match:
+                footer_html=footer_match.group()
+                text=text[:footer_match.start()]+text[footer_match.end():]
+            else:
+                text=re.sub(r'<button\b[^>]*data-cookie-preferences[^>]*>.*?</button>\s*','',text,flags=re.S|re.I)
+                footer_html=shared_footer
+            footer_html=ensure_footer_year_marker(footer_html)
+            year_script='<script>document.getElementById("year").textContent = new Date().getFullYear();</script>' if 'id="year"' in footer_html else ''
+            if '</body>' in text:
+                text=text.replace('</body>','\n'+footer_html+year_script+'</body>',1)
+            else:
+                text+=footer_html+year_script
         if re.search(r'<link\b[^>]*href=["\']footer\.css(?:\?[^"\']*)?["\']',text,re.I) is None:
             text=text.replace('</head>','<link rel="stylesheet" href="footer.css"></head>',1)
         doc=html.fromstring(text);labels=expected_tickers(article,doc)
@@ -305,9 +375,26 @@ def refresh_article_tickers(root=ROOT):
             source_positions=[p for marker in source_markers if (p:=text.find(marker,section_start,section_close))>=0]
             source_pos=min(source_positions) if source_positions else -1
             if body_start >= 0:
-                # Insert immediately after the complete article-body wrapper,
-                # before Related Reading and Sources.
-                insert_at=matching_div_close(text, body_start)
+                # Place TradingView immediately after the final article paragraph.
+                # Some legacy templates keep a Related Reading aside inside
+                # .article-body, so insert before that aside rather than after
+                # the whole wrapper. Otherwise insert directly after the wrapper.
+                body_end=matching_div_close(text, body_start)
+                body_fragment=text[body_start:body_end]
+                related_match=re.search(
+                    r'<(?:aside|section|div)\b(?=[^>]*class="[^"]*\brelated-reading\b)[^>]*>',
+                    body_fragment, flags=re.I
+                )
+                boundary=related_match.start() if related_match else len(body_fragment)
+                paragraph_closes=list(re.finditer(r'</p\s*>', body_fragment[:boundary], flags=re.I))
+                if paragraph_closes:
+                    # Insert after the last editorial paragraph, ahead of any
+                    # related-reading panel, ad template or source block.
+                    insert_at=body_start+paragraph_closes[-1].end()
+                elif related_match:
+                    insert_at=body_start+related_match.start()
+                else:
+                    insert_at=body_end
             elif source_pos >= 0 and source_pos < section_close:
                 insert_at=source_pos
             else:

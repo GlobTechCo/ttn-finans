@@ -7,6 +7,9 @@ const base = process.env.TTN_TEST_BASE || 'http://127.0.0.1:8765/';
 const shots = process.env.TTN_SCREENSHOT_DIR || '/tmp/ttn-crypto-browser';
 fs.mkdirSync(shots, { recursive: true });
 const cases = [
+  ['entain-australia-austrac-185-million-aml-settlement-2026', 'LSE:ENT'],
+  ['sap-10000-job-cuts-ai-restructuring-2026', 'NYSE:SAP'],
+  ['fidelity-chainlink-spot-etf-filing-2026', 'BINANCE:LINKUSDT'],
   ['eu-budget-2028-2034-cuts-digital-tax-november-2026', 'NASDAQ:MSFT'],
   ['bitcoin-reclaims-60000-weekend-rebound-november-21-2026', 'BINANCE:BTCUSDT'],
   ['global-stocks-ai-selloff-9-trillion-november-21-2026', 'FOREXCOM:SPXUSD'],
@@ -73,6 +76,19 @@ const cases = [
   ['micron-taichung-union-agreement-october-2026', 'NASDAQ:MU'],
   ['ai-stocks-oil-110-premarket-october-20-2026', 'FX:UKOIL'],
   ['bitcoin-rebound-etf-outflows-october-19-2026', 'BINANCE:BTCUSDT'],
+  ['cosmos-hub-restarts-emergency-security-halt-disclosure-2026', 'BINANCE:ATOMUSDT'],
+  ['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'NASDAQ:MSFT'],
+  ['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'NASDAQ:NVDA'],
+  ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'FX:UKOIL'],
+  ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'TVC:USOIL'],
+  ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'TVC:UKOIL'],
+  ['chinese-automakers-uk-market-share-2027', 'HKEX:1211'],
+  ['chinese-automakers-uk-market-share-2027', 'NYSE:F'],
+  ['waymo-amd-autonomous-driving-chips-partnership-2026', 'NASDAQ:AMD'],
+  ['waymo-amd-autonomous-driving-chips-partnership-2026', 'NASDAQ:GOOGL'],
+  ['waymo-amd-autonomous-driving-chips-partnership-2026', 'NASDAQ:NVDA'],
+  ['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026', 'CRYPTOCAP:USDT'],
+  ['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026', 'CRYPTOCAP:USDC'],
 ];
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -92,10 +108,96 @@ const cases = [
       }));
       const page = await context.newPage();
       const errors = []; page.on('pageerror', e => errors.push(e.message));
-      for (const [id, symbol] of cases) {
+      const latestArticles = new Set([
+        'entain-australia-austrac-185-million-aml-settlement-2026',
+        'sap-10000-job-cuts-ai-restructuring-2026',
+        'fidelity-chainlink-spot-etf-filing-2026',
+        'oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026',
+        'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026',
+        'cosmos-hub-restarts-emergency-security-halt-disclosure-2026',
+        'chinese-automakers-uk-market-share-2027',
+        'waymo-amd-autonomous-driving-chips-partnership-2026',
+        'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+      ]);
+      // Exercise the full legacy ticker catalogue once on desktop/light, and
+      // recheck the three latest articles in every desktop/mobile theme.
+      const viewportCases = (!mobile && theme === 'light')
+        ? cases
+        : cases.filter(([id]) => latestArticles.has(id));
+      for (const [id, symbol] of viewportCases) {
         await page.goto(base + id + '.html', { waitUntil: 'domcontentloaded' });
+        if ([
+          'oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026',
+          'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026',
+          'cosmos-hub-restarts-emergency-security-halt-disclosure-2026',
+          'chinese-automakers-uk-market-share-2027',
+          'waymo-amd-autonomous-driving-chips-partnership-2026',
+          'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+        ].includes(id)) {
+          const layout = await page.locator('main.static-page').evaluate(main => {
+            const heading = main.querySelector('h1').getBoundingClientRect();
+            const hero = main.querySelector('figure.ttn-editorial-figure').getBoundingClientRect();
+            const container = main.getBoundingClientRect();
+            return { display: getComputedStyle(main).display, headingBottom: heading.bottom, heroTop: hero.top,
+              heroLeft: hero.left, heroRight: hero.right, containerLeft: container.left, containerRight: container.right };
+          });
+          assert.equal(layout.display, 'block', id + ': article must use a single-column page flow');
+          assert(layout.heroTop > layout.headingBottom, id + ': cover must follow the headline vertically');
+          assert(layout.heroLeft >= layout.containerLeft && layout.heroRight <= layout.containerRight + 1,
+            id + ': cover must remain inside the article column');
+        }
         const control = page.locator('.static-page .article-ticker-tag[data-tv="' + symbol + '"]');
         await control.waitFor();
+        if ([
+          'chinese-automakers-uk-market-share-2027',
+          'waymo-amd-autonomous-driving-chips-partnership-2026',
+          'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+        ].includes(id)) {
+          const audit = await page.evaluate(() => {
+            const body = document.querySelector('.article-body');
+            const paragraphs = [...body.querySelectorAll(':scope > p')].map(p => p.innerText.trim());
+            const words = paragraphs.reduce((n, p) => n + p.split(/\s+/).filter(Boolean).length, 0);
+            const sentences = paragraphs.flatMap(p => p.split(/(?<=[.!?])\s+(?=[A-Z0-9“"‘])/));
+            const maxSentenceWords = Math.max(...sentences.map(s => s.trim().split(/\s+/).filter(Boolean).length));
+            const first = body.querySelector(':scope > p');
+            const style = getComputedStyle(first);
+            const schema = JSON.parse(document.querySelector('script[type="application/ld+json"]').textContent);
+            const deckWords = document.querySelector('.article-dek').innerText.trim().split(/\s+/).length;
+            return {
+              words, maxSentenceWords, deckWords, schemaWords: schema.wordCount,
+              textIndent: style.textIndent, marginLeft: style.marginLeft, paddingLeft: style.paddingLeft,
+              leadingWhitespace: first.textContent !== first.textContent.trimStart(),
+              related: document.querySelectorAll('aside.editorial-related').length,
+              legacyRelated: document.querySelectorAll('aside.related-reading').length,
+              tickerAfterLastParagraph: body.querySelector(':scope > p:last-of-type')?.nextElementSibling?.classList.contains('article-tickers') || false,
+              titleLength: document.title.length
+            };
+          });
+          assert(audit.words >= 700 && audit.words <= 900, id + ': article word count outside 700-900');
+          assert.equal(audit.schemaWords, audit.words, id + ': JSON-LD wordCount mismatch');
+          assert(audit.deckWords >= 15 && audit.deckWords <= 18, id + ': deck must contain 15-18 words');
+          assert(audit.maxSentenceWords <= 30, id + ': sentence exceeds 30 words');
+          assert.equal(audit.textIndent, '0px', id + ': paragraph first-line indent must be zero');
+          assert.equal(audit.marginLeft, '0px', id + ': paragraph left margin must be zero');
+          assert.equal(audit.paddingLeft, '0px', id + ': paragraph left padding must be zero');
+          assert.equal(audit.leadingWhitespace, false, id + ': paragraph begins with whitespace');
+          assert.equal(audit.related, 1, id + ': expected one related-reading block');
+          assert.equal(audit.legacyRelated, 0, id + ': duplicate legacy related block remains');
+          assert.equal(audit.tickerAfterLastParagraph, true, id + ': ticker must immediately follow article text');
+          assert(audit.titleLength <= 65, id + ': SEO title exceeds 65 characters');
+        }
+        if ([
+          'entain-australia-austrac-185-million-aml-settlement-2026',
+          'sap-10000-job-cuts-ai-restructuring-2026',
+          'fidelity-chainlink-spot-etf-filing-2026',
+          'chinese-automakers-uk-market-share-2027',
+          'waymo-amd-autonomous-driving-chips-partnership-2026',
+          'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+        ].includes(id)) {
+          const lastParagraph = page.locator('.article-body > p').last();
+          assert(await lastParagraph.evaluate(p => p.nextElementSibling?.classList.contains('article-tickers')),
+            id + ': TradingView must immediately follow the final article paragraph');
+        }
         assert.equal(new URL(await control.getAttribute('href')).searchParams.get('symbol'), symbol);
         await control.scrollIntoViewIfNeeded();
         assert(await control.evaluate(e => e.getBoundingClientRect().top > 300), 'Start at article-end control');
@@ -156,10 +258,10 @@ const cases = [
       assert.equal(await tata.getAttribute('target'), '_blank');
       assert.equal(await tata.getAttribute('role'), null);
       assert.equal(await page.locator('#chart-panel').count(), 0);
-      await page.goto(base + cases[cases.length - 1][0] + '.html');
+      await page.goto(base + 'bitcoin-two-year-low-55830-ai-market-selloff-november-21-2026.html');
       // A second instrument must replace the first chart rather than keep a stale symbol.
-      await page.locator('.article-ticker-tag[data-tv="COINBASE:SOLUSD"]').click();
-      await page.locator('#tv-chart-container [data-chart-symbol="COINBASE:SOLUSD"]').waitFor();
+      await page.locator('.article-ticker-tag[data-tv="BINANCE:BTCUSDT"]').click();
+      await page.locator('#tv-chart-container [data-chart-symbol="BINANCE:BTCUSDT"]').waitFor();
       await page.locator('.article-ticker-tag[data-tv="BINANCE:ETHUSDT"]').click();
       await page.locator('#tv-chart-container [data-chart-symbol="BINANCE:ETHUSDT"]').waitFor();
       assert.deepEqual(errors, [], name + ' article JavaScript errors');

@@ -78,7 +78,7 @@ def verify():
         for image in doc.xpath('//img[@srcset]'):
             for item in image.get('srcset').split(','):
                 source=item.strip().split()[0]
-                if not urlparse(source).scheme:assert (ROOT/source).is_file(),(name,'srcset',source)
+                if not urlparse(source).scheme:assert (ROOT/unquote(urlparse(source).path)).is_file(),(name,'srcset',source)
     assert not broken,broken
     for a in articles:
         doc=docs[a['id']+'.html']
@@ -118,7 +118,7 @@ def verify():
                 assert len(doc.xpath('//body/footer[contains(concat(" ",normalize-space(@class)," ")," ttn-footer ")]')) == 1 and not doc.xpath('//main//footer[contains(concat(" ",normalize-space(@class)," ")," ttn-footer ")]'), (a['id'], 'duplicate or misplaced site footer')
                 assert not doc.xpath('//time[contains(., "EET")]'), (a['id'], 'publication time must use New York')
                 article_copy = doc.xpath('//main//div[contains(concat(" ",normalize-space(@class)," ")," article-body ")]')[0]
-                body_links = article_copy.xpath('.//a/@href')
+                body_links = article_copy.xpath('.//a[not(ancestor::div[contains(concat(" ",normalize-space(@class)," ")," article-tickers ")])]/@href')
                 assert len(body_links) >= 2 and all(link.endswith('.html') and (ROOT/link).is_file() for link in body_links), (a['id'], 'article context links must point to internal TTN articles')
                 deck = doc.xpath('//main/p[contains(concat(" ",normalize-space(@class)," ")," article-dek ")]')[0].text_content().split()
                 assert 15 <= len(deck) <= 18, (a['id'], 'deck must contain 15-18 words', len(deck))
@@ -151,6 +151,19 @@ def verify():
             assert ticker_pos>=0 and (body_pos<ticker_pos if body_pos>=0 else editorial_pos<ticker_pos),(a['id'],'tickers must follow article text')
             if source_pos>=0:
                 assert ticker_pos<source_pos,(a['id'],'tickers must precede sources')
+            article_bodies=doc.xpath('//main//div[contains(concat(" ",normalize-space(@class)," ")," article-body ")]')
+            required_position_ids={
+                'entain-australia-austrac-185-million-aml-settlement-2026',
+                'sap-10000-job-cuts-ai-restructuring-2026',
+                'fidelity-chainlink-spot-etf-filing-2026',
+            }
+            # The three latest importer pages must place the ticker row directly
+            # after the final article paragraph. Legacy pages use several older
+            # templates and are covered by their existing order/structure checks.
+            if a['id'] in required_position_ids:
+                assert len(article_bodies)==1,(a['id'],'new importer article requires one .article-body wrapper')
+                final_paragraphs=article_bodies[0].xpath('./p[last()]')
+                assert len(final_paragraphs)==1 and final_paragraphs[0].getnext() is ticker_blocks[0],(a['id'],'TradingView tickers must immediately follow the final article paragraph')
         else:
             assert not ticker_blocks,(a['id'],'unexpected empty ticker block')
         if a['id'] in {
@@ -167,7 +180,16 @@ def verify():
                     assert ticker_blocks[0].getnext() is related_nodes[0], (a['id'], 'related reading must follow tickers')
             else:
                 assert not ticker_blocks, (a['id'], 'no irrelevant ticker block')
-        assert doc.xpath('//h1')[0].text_content()==a['title'],a['id']
+        if a['date'][:10] >= '2026-11-26':
+            deck_nodes = doc.xpath('//main/p[contains(concat(" ",normalize-space(@class)," ")," article-dek ")]')
+            meta_nodes = doc.xpath('//main/p[contains(concat(" ",normalize-space(@class)," ")," editorial-meta ")]')
+            assert len(deck_nodes) == 1 and len(meta_nodes) == 1, (a['id'], 'one deck and one publication metadata row are required')
+            assert deck_nodes[0].getnext() is meta_nodes[0], (a['id'], 'publication date/time must appear directly below the deck')
+            assert len(meta_nodes[0].xpath('.//time[@datetime]')) == 1, (a['id'], 'publication time missing or duplicated')
+            displayed_time = meta_nodes[0].xpath('string(.//time)')
+            assert any(zone in displayed_time for zone in ('EST', 'EDT')), (a['id'], 'publication time must use New York timezone')
+            assert not doc.xpath('//main/p[contains(concat(" ",normalize-space(@class)," ")," article-kicker ")]//time'), (a['id'], 'date must not appear beside the category kicker')
+        assert doc.xpath('//h1')[0].text_content()==a['title']
         schema=json.loads(doc.xpath('//script[@type="application/ld+json"]/text()')[0])
         assert schema['articleSection']==a['section'],(a['id'],'article section')
         assert same_timestamp(schema['datePublished'], a['date']) and same_timestamp(a['date'], cards_by_id[a['id']]['date']),(a['id'],'publication date')
@@ -252,6 +274,19 @@ def verify():
         if canonical==[expected]:expected_locations.add(expected)
     assert set(sitemap_locations)==expected_locations, ('Incomplete sitemap', sorted(expected_locations-set(sitemap_locations)), 'Unexpected URLs', sorted(set(sitemap_locations)-expected_locations))
     assert all(u.find('s:lastmod',ns) is not None and u.find('s:lastmod',ns).text for u in urls)
+    sitemap_lastmods = {
+        u.find('s:loc', ns).text: u.find('s:lastmod', ns).text
+        for u in urls
+    }
+    for name, doc in docs.items():
+        canonical = doc.xpath('//link[@rel="canonical"]/@href')
+        if len(canonical) != 1 or any('noindex' in value.lower() for value in doc.xpath('//meta[@name="robots"]/@content')):
+            continue
+        modified = doc.xpath('//meta[@property="article:modified_time"]/@content')
+        if modified:
+            assert len(modified) == 1, (name, 'duplicate article:modified_time')
+            assert canonical[0] in sitemap_lastmods, (name, 'canonical page missing from sitemap')
+            assert same_timestamp(sitemap_lastmods[canonical[0]], modified[0]), (name, 'sitemap lastmod must match verified article modification time')
     assert not any(u.find('s:loc',ns).text.endswith('404.html') for u in urls)
     assert (ROOT/'_config.yml').read_text().count('  - scripts')==1
     assert len(list((ROOT/'scripts').glob('*.json')))==2
