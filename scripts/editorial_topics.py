@@ -1109,3 +1109,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026'] = ['microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026', 'gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'ai-chips-bottlenecks-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('cosmos-hub-restarts-emergency-security-halt-disclosure-2026')
 RELATED['cosmos-hub-restarts-emergency-security-halt-disclosure-2026'] = ['kucoin-delists-monero-privacy-coins-trading-venue-2026', 'defi-basics-explained', 'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('chinese-automakers-uk-market-share-2027')
+RELATED['chinese-automakers-uk-market-share-2027'] = ['market-analysis-asian-stocks-us-tariff-threats-november-25-2026', 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026', 'central-bank-policy-divergence-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('waymo-amd-autonomous-driving-chips-partnership-2026')
+RELATED['waymo-amd-autonomous-driving-chips-partnership-2026'] = ['ai-chips-bottlenecks-2026', 'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('jamaica-stablecoin-off-ramp-jam-dex-regulation-2026')
+RELATED['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026'] = ['stablecoins-explained-depeg-risk', 'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026', 'defi-basics-explained']
