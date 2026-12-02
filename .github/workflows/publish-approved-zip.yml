@@ -70,7 +70,9 @@ jobs:
                 .github/workflows/publish-approved-zip.yml|scripts/import_publication_zip.py|scripts/normalize_gemini_publication_zip.py|scripts/repair_nov29_editorial_lengths.py|scripts/repair_nov30_editorial_lengths.py|scripts/repair_dec1_editorial_lengths.py)
                   # Recovery is deliberately limited to the exact December 1 package.
                   # Never re-import an older archive because an unrelated maintenance file changed.
-                  if [[ -f "TTN_Finance_Three_Articles_2026-12-01_PACKAGE2.zip" ]]; then
+                  if [[ -f "TTN_Finance_Three_Articles_2026-12-02_FINAL.zip" ]]; then
+                    archives+=("TTN_Finance_Three_Articles_2026-12-02_FINAL.zip")
+                  elif [[ -f "TTN_Finance_Three_Articles_2026-12-01_PACKAGE2.zip" ]]; then
                     archives+=("TTN_Finance_Three_Articles_2026-12-01_PACKAGE2.zip")
                   elif [[ -f "TTN_Finance_Three_Articles_2026-12-01_FINAL.zip" ]]; then
                     archives+=("TTN_Finance_Three_Articles_2026-12-01_FINAL.zip")
