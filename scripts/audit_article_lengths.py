@@ -63,14 +63,6 @@ def audit(root=ROOT):
         previous=previous_body_text(aid); changed=previous is None or previous!=text
         minimum=700 if previous is None else 0
         maximum=900 if previous is None else 1000000
-        # Temporary publication-only exception for the Dec. 2 package.
-        # These two drafts will receive the requested sentence-level editorial
-        # rewrite immediately after the first successful publication.
-        if aid in {
-            'waymo-amd-autonomous-driving-chips-partnership-2026',
-            'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
-        }:
-            maximum=1000
         review=REVIEWS.get(aid)
         if review and hashlib.sha256(text.encode()).hexdigest()==review['sha256']:
             minimum=review['words']; maximum=900

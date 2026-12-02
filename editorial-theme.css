@@ -267,3 +267,12 @@ html[data-theme="dark"] .static-page .editorial-body > .article-body > p{
 .container.static-page{display:block;grid-template-columns:minmax(0,1fr)}
 .container.static-page>.ttn-editorial-figure{width:100%;max-width:100%}
 .container.static-page>.ttn-editorial-figure img{display:block;width:100%;height:auto}
+
+
+/* Editorial article copy: flush-left paragraphs without first-line indentation. */
+html:not([data-theme="dark"]) .static-page .editorial-body > .article-body > p,
+html[data-theme="dark"] .static-page .editorial-body > .article-body > p {
+  text-indent: 0;
+  margin-left: 0;
+  padding-left: 0;
+}
