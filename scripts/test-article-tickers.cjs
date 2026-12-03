@@ -167,7 +167,8 @@ const cases = [
         ].includes(id)) {
           const audit = await page.evaluate(() => {
             const body = document.querySelector('.article-body');
-            const paragraphs = [...body.querySelectorAll(':scope > p')].map(p => p.innerText.trim().split('Related context:')[0].trim());
+            // Editorial/legal notes are page furniture, not part of the article's published wordCount.
+            const paragraphs = [...body.querySelectorAll(':scope > p:not(.editorial-note)')].map(p => p.innerText.trim().split('Related context:')[0].trim());
             const words = paragraphs.reduce((n, p) => n + p.split(/\s+/).filter(Boolean).length, 0);
             const sentences = paragraphs.flatMap(p => p.split(/(?<=[.!?])\s+(?=[A-Z0-9“"‘])/));
             const maxSentenceWords = Math.max(...sentences.map(s => s.trim().split(/\s+/).filter(Boolean).length));
