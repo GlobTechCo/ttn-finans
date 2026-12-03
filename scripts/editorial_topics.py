@@ -1125,3 +1125,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy'] = ['ai-chips-bottlenecks-2026', 'ai-data-center-electricity-demand-2026', 'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('xrp-ledger-lending-protocol-delay-security-review-december-2026')
 RELATED['xrp-ledger-lending-protocol-delay-security-review-december-2026'] = ['defi-basics-explained', 'stablecoins-explained-depeg-risk', 'cosmos-hub-restarts-emergency-security-halt-disclosure-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('berkshire-after-buffett-greg-abel-capital-allocation-2026')
+RELATED['berkshire-after-buffett-greg-abel-capital-allocation-2026'] = ['dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026', 'central-bank-policy-divergence-explained', 'currency-intervention-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('meta-google-tpu-crux-ai-infrastructure-deal-2026')
+RELATED['meta-google-tpu-crux-ai-infrastructure-deal-2026'] = ['ai-chips-bottlenecks-2026', 'ai-data-center-electricity-demand-2026', 'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('b2c2-new-york-bitlicense-institutional-crypto-trading-2026')
+RELATED['b2c2-new-york-bitlicense-institutional-crypto-trading-2026'] = ['stablecoins-explained-depeg-risk', 'defi-basics-explained', 'xrp-ledger-lending-protocol-delay-security-review-december-2026']
