@@ -53,6 +53,12 @@ INSTRUMENTS = {
     'KD': ('NYSE:KD', 'Kyndryl · NYSE'),
     'CNTN': ('NASDAQ:CNTN', 'Canton Strategic Holdings · Nasdaq'),
     'US10Y': ('TVC:US10Y', 'U.S. 10-Year Treasury Yield · TVC'),
+    'BRK.A': ('NYSE:BRK.A', 'Berkshire Hathaway Class A · NYSE'),
+    'BRK.B': ('NYSE:BRK.B', 'Berkshire Hathaway Class B · NYSE'),
+    'BX': ('NYSE:BX', 'Blackstone · NYSE'),
+    'TMHC': ('NYSE:TMHC', 'Taylor Morrison Home · NYSE'),
+    'LEN': ('NYSE:LEN', 'Lennar · NYSE'),
+    'SBI': ('TSE:8473', 'SBI Holdings · Tokyo Stock Exchange'),
     '700': ('HKEX:700', 'Tencent Holdings · Hong Kong Exchange'),
     'NVO': ('NYSE:NVO', 'Novo Nordisk ADR · NYSE'),
     'BMW': ('XETR:BMW', 'BMW · Xetra'),
@@ -135,7 +141,7 @@ ALIASES.update({
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
     'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP','CRYPTO:ATOMUSD':'ATOM',
     'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
-    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC','TVC:USOIL':'OIL','TWSE:2376':'GIGABYTE','CRYPTO:XMRUSD':'XMR','NASDAQ:MSFT':'MSFT',
+    'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC','TVC:USOIL':'OIL','TWSE:2376':'GIGABYTE','CRYPTO:XMRUSD':'XMR','NASDAQ:MSFT':'MSFT','NASDAQ:META':'META','NYSE:BRK.A':'BRK.A','NYSE:BRK.B':'BRK.B','NYSE:BX':'BX','NYSE:TMHC':'TMHC','NYSE:LEN':'LEN','TYO:8473':'SBI','CRYPTO:BTCUSD':'BTC','CRYPTO:ETHUSD':'ETH',
 })
 INSTRUMENTS.update({
     'BNB': ('BINANCE:BNBUSDT', 'BNB / Tether · Binance'),
