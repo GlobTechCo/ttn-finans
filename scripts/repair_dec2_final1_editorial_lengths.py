@@ -27,7 +27,7 @@ TRIMS = {
         ],
     },
     "xrp-ledger-lending-protocol-delay-security-review-december-2026": {
-        "dek": "XRP Ledger developers delayed native lending after a final security review raised issues that must be resolved before launch.",
+        "dek": "XRP Ledger developers delayed native lending after a final security review identified issues requiring resolution before launch.",
         "drop": [
             "The protocol's design therefore combines on-chain infrastructure with off-chain financial relationships.",
             "Formal verification uses mathematical methods to test whether software satisfies specified properties.",
