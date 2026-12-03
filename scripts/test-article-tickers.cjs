@@ -87,8 +87,17 @@ const cases = [
   ['waymo-amd-autonomous-driving-chips-partnership-2026', 'NASDAQ:AMD'],
   ['waymo-amd-autonomous-driving-chips-partnership-2026', 'NASDAQ:GOOGL'],
   ['waymo-amd-autonomous-driving-chips-partnership-2026', 'NASDAQ:NVDA'],
-  ['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026', 'CRYPTOCAP:USDT'],
-  ['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026', 'CRYPTOCAP:USDC'],
+  ['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+          'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+          'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+          'xrp-ledger-lending-protocol-delay-security-review-december-2026', 'CRYPTOCAP:USDT'],
+  ['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+          'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+          'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+          'xrp-ledger-lending-protocol-delay-security-review-december-2026', 'CRYPTOCAP:USDC'],
+  ['us-dollar-21-month-high-fed-rate-expectations-december-2026', 'TVC:DXY'],
+  ['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy', 'NASDAQ:AMZN'],
+  ['xrp-ledger-lending-protocol-delay-security-review-december-2026', 'BITSTAMP:XRPUSD'],
 ];
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -118,6 +127,12 @@ const cases = [
         'chinese-automakers-uk-market-share-2027',
         'waymo-amd-autonomous-driving-chips-partnership-2026',
         'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+          'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+          'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+          'xrp-ledger-lending-protocol-delay-security-review-december-2026',
+        'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+        'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+        'xrp-ledger-lending-protocol-delay-security-review-december-2026',
       ]);
       // Exercise the full legacy ticker catalogue once on desktop/light, and
       // recheck the three latest articles in every desktop/mobile theme.
@@ -133,6 +148,9 @@ const cases = [
           'chinese-automakers-uk-market-share-2027',
           'waymo-amd-autonomous-driving-chips-partnership-2026',
           'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+          'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+          'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+          'xrp-ledger-lending-protocol-delay-security-review-december-2026',
         ].includes(id)) {
           const layout = await page.locator('main.static-page').evaluate(main => {
             const heading = main.querySelector('h1').getBoundingClientRect();
@@ -152,6 +170,9 @@ const cases = [
           'chinese-automakers-uk-market-share-2027',
           'waymo-amd-autonomous-driving-chips-partnership-2026',
           'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+          'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+          'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+          'xrp-ledger-lending-protocol-delay-security-review-december-2026',
         ].includes(id)) {
           const audit = await page.evaluate(() => {
             const body = document.querySelector('.article-body');
@@ -193,6 +214,9 @@ const cases = [
           'chinese-automakers-uk-market-share-2027',
           'waymo-amd-autonomous-driving-chips-partnership-2026',
           'jamaica-stablecoin-off-ramp-jam-dex-regulation-2026',
+          'us-dollar-21-month-high-fed-rate-expectations-december-2026',
+          'amazon-ergo-ai-model-trainium3sr-aws-chip-strategy',
+          'xrp-ledger-lending-protocol-delay-security-review-december-2026',
         ].includes(id)) {
           const lastParagraph = page.locator('.article-body > p').last();
           assert(await lastParagraph.evaluate(p => p.nextElementSibling?.classList.contains('article-tickers')),
