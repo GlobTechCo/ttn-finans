@@ -1117,3 +1117,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['waymo-amd-autonomous-driving-chips-partnership-2026'] = ['ai-chips-bottlenecks-2026', 'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('jamaica-stablecoin-off-ramp-jam-dex-regulation-2026')
 RELATED['jamaica-stablecoin-off-ramp-jam-dex-regulation-2026'] = ['stablecoins-explained-depeg-risk', 'netmarble-kakao-gaming-payments-korean-won-stablecoin-2026', 'defi-basics-explained']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Jobs and housing', []).append('us-dollar-21-month-high-fed-rate-expectations-december-2026')
+RELATED['us-dollar-21-month-high-fed-rate-expectations-december-2026'] = ['dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026', 'central-bank-policy-divergence-explained', 'currency-intervention-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('amazon-ergo-ai-model-trainium3sr-aws-chip-strategy')
+RELATED['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy'] = ['ai-chips-bottlenecks-2026', 'ai-data-center-electricity-demand-2026', 'nvidia-expands-open-ai-strategy-nemotron-4-enterprise-agents-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('xrp-ledger-lending-protocol-delay-security-review-december-2026')
+RELATED['xrp-ledger-lending-protocol-delay-security-review-december-2026'] = ['defi-basics-explained', 'stablecoins-explained-depeg-risk', 'cosmos-hub-restarts-emergency-security-halt-disclosure-2026']
