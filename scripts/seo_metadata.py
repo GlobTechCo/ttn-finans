@@ -697,3 +697,12 @@ DESCRIPTIONS['swiss-inflation-snb-second-round-effects-december-policy-2026'] = 
 
 TITLES['sk-hynix-mars-cxl-memory-pooling-ai-inference-2026'] = 'SK hynix Demonstrates CXL Memory for AI Racks'
 DESCRIPTIONS['sk-hynix-mars-cxl-memory-pooling-ai-inference-2026'] = 'SK hynix demonstrated its MARS AI rack and CXL memory-pooling technology, highlighting memory as a growing constraint in AI infrastructure.'
+
+
+# Reviewed December 3, 2026: December 2 three-article package.
+TITLES['us-dollar-21-month-high-fed-rate-expectations-december-2026'] = 'US Dollar Near 21-Month High as Fed Bets Shift'
+DESCRIPTIONS['us-dollar-21-month-high-fed-rate-expectations-december-2026'] = 'A 21-month dollar high reflects firmer US data and Treasury yields, raising pressure on the yen and tightening global financial conditions.'
+TITLES['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy'] = 'Amazon Ergo and Trainium3SR: AWS AI Strategy'
+DESCRIPTIONS['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy'] = 'Amazon’s open-weight Ergo model and Trainium3SR accelerator show how AWS is using custom silicon to compete on AI inference cost and speed.'
+TITLES['xrp-ledger-lending-protocol-delay-security-review-december-2026'] = 'XRP Ledger Lending Delay After Security Review'
+DESCRIPTIONS['xrp-ledger-lending-protocol-delay-security-review-december-2026'] = 'XRP Ledger validators paused the XLS-65 vault and XLS-66 lending upgrades after formal verification found issues; no mainnet funds were affected.'
