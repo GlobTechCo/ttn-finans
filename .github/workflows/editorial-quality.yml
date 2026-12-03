@@ -83,7 +83,10 @@ jobs:
           python3 -m pip install -r requirements-maintenance.txt
           python3 scripts/refresh_static_editorial.py
       - run: npm install --no-save playwright@1.64.1
-      - run: npx playwright install --with-deps chromium
+      # GitHub-hosted Ubuntu runners already include Chromium's system libraries; install only the browser binary to avoid a slow apt dependency pass.
+      - name: Install Playwright Chromium
+        run: npx playwright install chromium
+        timeout-minutes: 4
       - name: Check editorial sections on desktop and mobile
         run: |
           python3 -m http.server 8765 >/tmp/ttn-editorial-server.log 2>&1 &
