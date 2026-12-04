@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
       - name: Check RSS parsing and independent startup
         run: |
           python3 scripts/test_news_feed.py
