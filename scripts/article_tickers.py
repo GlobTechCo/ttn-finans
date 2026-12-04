@@ -138,6 +138,7 @@ INSTRUMENTS = {
 ALIASES = {'EURUSD':'EUR/USD', 'GBPUSD':'GBP/USD', 'NYSE:PLTR':'PLTR', 'TADAWUL:2222':'2222', 'NDX':'Nasdaq-100', 'SPX':'S&P 500', 'UKOIL':'Brent Oil'}
 # Explicit exchange-qualified aliases and legacy instruments retained by the article catalog.
 ALIASES.update({
+    'NASDAQ:AMZN':'AMZN','BITSTAMP:XRPUSD':'XRP',
     'PSX:UBL':'UBL',
     'NASDAQ:NVDA':'NVDA','NASDAQ:AMD':'AMD','NASDAQ:COIN':'COIN','NASDAQ:GOOGL':'GOOGL',
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
