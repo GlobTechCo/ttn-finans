@@ -23,13 +23,6 @@ on:
       - 'TTN_Finance_2026-11-20_GITHUB_UPLOAD.zip'
       - 'TTN_Finance_November_19_2026.zip'
       - 'TTN_Finance_Three_Articles_2026-11-23_WITH_COVERS.zip'
-      - '.github/workflows/publish-approved-zip.yml'
-      - 'scripts/normalize_gemini_publication_zip.py'
-      - 'scripts/import_publication_zip.py'
-      - 'scripts/article_tickers.py'
-      - 'scripts/repair_nov29_editorial_lengths.py'
-      - 'scripts/repair_nov30_editorial_lengths.py'
-      - 'scripts/repair_dec1_editorial_lengths.py'
   workflow_dispatch:
     inputs:
       archive:
