@@ -38,6 +38,7 @@ def ensure_footer_year_marker(footer_html):
 
 # Preserve established instruments; identify broker CFDs and quote currencies.
 INSTRUMENTS = {
+    'UBL': ('PSX:UBL', 'United Bank Limited · Pakistan Stock Exchange'),
     'LLY': ('NYSE:LLY', 'Eli Lilly · NYSE'),
     'ICMB': ('NASDAQ:ICMB', 'Investcorp Credit Management BDC · Nasdaq'),
     'BCIC': ('NASDAQ:BCIC', 'BCP Investment Corporation · Nasdaq'),
@@ -137,6 +138,7 @@ INSTRUMENTS = {
 ALIASES = {'EURUSD':'EUR/USD', 'GBPUSD':'GBP/USD', 'NYSE:PLTR':'PLTR', 'TADAWUL:2222':'2222', 'NDX':'Nasdaq-100', 'SPX':'S&P 500', 'UKOIL':'Brent Oil'}
 # Explicit exchange-qualified aliases and legacy instruments retained by the article catalog.
 ALIASES.update({
+    'PSX:UBL':'UBL',
     'NASDAQ:NVDA':'NVDA','NASDAQ:AMD':'AMD','NASDAQ:COIN':'COIN','NASDAQ:GOOGL':'GOOGL',
     'NASDAQ:CRWV':'CRWV','NASDAQ:MSTR':'MSTR','NASDAQ:IBIT':'IBIT','NASDAQ:IXIC':'Nasdaq Composite',
     'NASDAQ:HOOD':'HOOD','NASDAQ:MCHP':'MCHP','CRYPTO:ATOMUSD':'ATOM',

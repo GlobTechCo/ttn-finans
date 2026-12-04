@@ -706,3 +706,12 @@ TITLES['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy'] = 'Amazon Ergo and 
 DESCRIPTIONS['amazon-ergo-ai-model-trainium3sr-aws-chip-strategy'] = 'Amazon’s open-weight Ergo model and Trainium3SR accelerator show how AWS is using custom silicon to compete on AI inference cost and speed.'
 TITLES['xrp-ledger-lending-protocol-delay-security-review-december-2026'] = 'XRP Ledger Lending Delay After Security Review'
 DESCRIPTIONS['xrp-ledger-lending-protocol-delay-security-review-december-2026'] = 'XRP Ledger validators paused the XLS-65 vault and XLS-66 lending upgrades after formal verification found issues; no mainnet funds were affected.'
+
+
+# Reviewed December 4, 2026: December 4 three-article package.
+TITLES['us-treasury-ubl-proposal-global-dollar-network-2026'] = 'US Treasury Targets UBL’s UAE Branches'
+DESCRIPTIONS['us-treasury-ubl-proposal-global-dollar-network-2026'] = 'The proposed restrictions target a Pakistani bank’s UAE branches, highlighting the reach and limits of US financial power.'
+TITLES['cognition-78-billion-valuation-economics-ai-coding-agents-2026'] = 'Cognition’s $78B AI Coding Valuation'
+DESCRIPTIONS['cognition-78-billion-valuation-economics-ai-coding-agents-2026'] = 'The Devin developer’s latest funding round signals investor confidence, but its rapid valuation rise rests on company-reported growth.'
+TITLES['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = 'Taiwan Proposes Crypto Consumer Rules'
+DESCRIPTIONS['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = 'The proposed framework would bring licensed virtual-asset firms closer to conventional financial services in customer protection.'

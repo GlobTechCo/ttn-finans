@@ -19,6 +19,9 @@ on:
       - 'scripts/article_tickers.py'
       - 'scripts/refresh_static_editorial.py'
       - 'scripts/refresh_sitemap.py'
+      - 'scripts/refresh_seo_metadata.py'
+      - 'scripts/seo_metadata.py'
+      - 'scripts/editorial_topics.py'
       - 'scripts/audit_article_lengths.py'
       - 'scripts/verify_site.py'
       - 'scripts/import_publication_zip.py'
@@ -48,6 +51,10 @@ jobs:
         run: python3 scripts/remove_article_header_search.py
       - name: Refresh static editorial surfaces
         run: python3 scripts/refresh_static_editorial.py
+      - name: Apply reviewed SEO titles and descriptions
+        run: python3 scripts/refresh_seo_metadata.py
+      - name: Refresh XML and plain-text sitemaps
+        run: python3 scripts/refresh_sitemap.py
       - name: Enforce approved editorial lengths
         run: python3 scripts/audit_article_lengths.py
       - name: Optimize legacy covers and refresh social cards

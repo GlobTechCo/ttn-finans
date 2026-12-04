@@ -10,11 +10,12 @@ import sys
 import zipfile
 from pathlib import Path
 from lxml import html, etree
+from editorial_topics import GROUPS
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://globtechco.github.io/ttn-finans/"
 slug_re = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-topic = {"Market Analysis": "Jobs and housing", "Tech & AI": "AI investment, infrastructure and productivity", "Crypto": "Crypto, stablecoins and market structure"}
+topic = {"Tech & AI": "AI investment, infrastructure and productivity", "Crypto": "Crypto, stablecoins and market structure"}
 
 def check(condition, message):
     if not condition:
@@ -58,6 +59,7 @@ def publish(archive):
         approved_html_files = {slug + ".html" for slug in replace_slugs}
         entries = []
         relations = {}
+        topic_assignments = {}
         for m in manifest:
             slug = m["slug"]
             if slug == "eu-budget-2028-2034-cuts-digital-tax-november-2026":
@@ -73,7 +75,11 @@ def publish(archive):
             if slug == "japan-fsa-sustainability-assurance-startup-finance-rules-november-2026":
                 m["format"] = "news"
             check((slug not in existing or slug in replace_slugs) and slug not in relations, "Existing or duplicate article: " + slug)
-            check(m["section"] in topic and m["format"] in ("news", "analysis", "explainer"), "Invalid editorial section or format")
+            check(m["section"] in {"Market Analysis", "Tech & AI", "Crypto"} and m["format"] in ("news", "analysis", "explainer"), "Invalid editorial section or format")
+            requested_topic = m.get("topic")
+            if requested_topic is not None:
+                check(isinstance(requested_topic, str) and requested_topic in GROUPS, "Invalid editorial topic: " + slug)
+            topic_assignments[slug] = requested_topic or topic.get(m["section"])
             parsed_date = datetime.datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
             check((len(m["date"]) == 10 and parsed_date.tzinfo is None) or parsed_date.tzinfo is not None, "Date must be date-only or include a timezone offset")
             sources = m.get("sources", [])
@@ -199,6 +205,11 @@ def publish(archive):
                     parent.remove(article_body)
                     body_nodes[0].append(article_body)
             target_article_body = article_body_nodes[-1] if article_body_nodes else body_nodes[0]
+            # Store only article copy; shared Related Reading and ticker components are generated separately.
+            for aside in target_article_body.xpath(".//aside[contains(@class, 'related-reading')]"):
+                aside.getparent().remove(aside)
+            for ticker in target_article_body.xpath(".//div[contains(@class, 'article-tickers')]"):
+                ticker.getparent().remove(ticker)
             # Remove duplicate package furniture. The importer has already
             # supplied the canonical dek, byline, publication time and hero.
             for node in list(doc.xpath(
@@ -686,13 +697,13 @@ def publish(archive):
                             heading = aside.getprevious()
                             if heading is not None and heading.tag.lower() == "p" and "sources" == " ".join("".join(heading.itertext()).lower().split()).strip(":"):
                                 heading.getparent().remove(heading)
-            body_nodes = final_doc.xpath("//body")
-            check(len(body_nodes) == 1, "Expected exactly one body element: " + slug)
-            first_body = body_nodes[0][0] if len(body_nodes[0]) else None
+            document_body_nodes = final_doc.xpath("//body")
+            check(len(document_body_nodes) == 1, "Expected exactly one body element: " + slug)
+            first_body = document_body_nodes[0][0] if len(document_body_nodes[0]) else None
             if first_body is None or first_body.tag.lower() != "a" or first_body.get("class") != "skip-link":
                 skip = html.Element("a", {"class": "skip-link", "href": "#main-content"})
                 skip.text = "Skip to content"
-                body_nodes[0].insert(0, skip)
+                document_body_nodes[0].insert(0, skip)
             # Reuse the site's live shared header so imported pages keep the same navigation.
             site_template = html.parse(str(ROOT / "index.html"))
             template_headers = site_template.xpath("//header")
@@ -796,6 +807,12 @@ def publish(archive):
             # lxml's HTML serializer can preserve a source closing tag from
             # malformed template markup; source is a void HTML element.
             original_html = original_html.replace("</source>", "")
+            catalog_container = target_article_body
+            if "article-body" not in (catalog_container.get("class") or "").split():
+                nested_copy = catalog_container.xpath('.//div[contains(@class, "article-body")][last()]')
+                if nested_copy:
+                    catalog_container = nested_copy[-1]
+            catalog_nodes = [el for el in catalog_container if el.tag.lower() in {"p", "h1", "h2", "h3", "h4", "ul", "ol", "blockquote"}]
             # These bytes replace the packaged HTML after full archive validation.
             relations[slug + ":validated-html"] = original_html
             entries.append(dict(
@@ -803,7 +820,7 @@ def publish(archive):
                 date=m["date"], author="TTN Research Desk", tickers=m.get("tickers", []),
                 image=cover, imageSmall=sm, imageMedium=md,
                 imageSrcset=sm + " 480w, " + md + " 960w, " + cover + " 2576w",
-                imageAlt=alt[0], body=[html.tostring(el, encoding="unicode") for el in body_nodes[0]],
+                imageAlt=alt[0], body=[html.tostring(el, encoding="unicode") for el in catalog_nodes],
                 sources=sources
             ))
         all_ids = existing | {a["id"] for a in entries}
@@ -839,8 +856,9 @@ def publish(archive):
         with path.open("a") as out:
             out.write("\n# Approved ZIP auto-publication\n")
             for a in entries:
-                if a["id"] not in existing:
-                    out.write("GROUPS.setdefault(" + repr(topic[a["section"]]) + ", []).append(" + repr(a["id"]) + ")\n")
+                group = topic_assignments.get(a["id"])
+                if a["id"] not in existing and group:
+                    out.write("GROUPS.setdefault(" + repr(group) + ", []).append(" + repr(a["id"]) + ")\n")
                 out.write("RELATED[" + repr(a["id"]) + "] = " + repr(relations[a["id"]]) + "\n")
         # All new pages must expose the same opt-in GA4 controls as historical pages.\n        from repair_analytics_consent import repair as repair_analytics_consent\n        repair_analytics_consent(ROOT)\n        print("Imported", len(entries), "articles from", archive)
 
