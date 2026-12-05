@@ -122,7 +122,7 @@ jobs:
                   "modified":modified.group(1) if modified else None,
                   "analytics":"analytics.js" in body, "consent":"consent.js" in body
               }, sort_keys=True), flush=True)
-                    home=data["homepage"]["body"].decode("utf-8","replace")
+          home=data["homepage"]["body"].decode("utf-8","replace")
           analytics=data["analytics"]["body"].decode("utf-8","replace")
           ids=sorted(set(re.findall(r"G-[A-Z0-9]+",analytics)))
           print("LIVE_CONTENT",json.dumps({"homepage_has_latest_nacha":"nacha-same-day-ach-growth-third-quarter-2026" in home,"homepage_has_latest_muse":"meta-muse-ten-million-us-downloads-october-20-2026" in home,"measurement_ids":ids,"analytics_needs_acceptance":"choice !== 'accepted'" in analytics,"verification_body":data["verification"]["body"].decode("utf-8","replace")}),flush=True)
