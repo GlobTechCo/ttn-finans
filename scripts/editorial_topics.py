@@ -1141,3 +1141,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['cognition-78-billion-valuation-economics-ai-coding-agents-2026'] = ['openai-coding-agents-research-november-19-2026', 'ai-agents-enterprise-roi-2026', 'ai-inference-unit-economics-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('taiwan-crypto-consumer-rules-exchanges-stablecoins-2026')
 RELATED['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = ['stablecoins-explained-depeg-risk', 'usdc-eu-significant-emt-eba-supervision-november-2026', 'defi-basics-explained']
+
+# Approved ZIP auto-publication
+RELATED['ai-cyberattacks-global-banks-financial-security-costs-2026'] = ['cognition-78-billion-valuation-economics-ai-coding-agents-2026', 'us-treasury-ubl-proposal-global-dollar-network-2026', 'central-bank-policy-divergence-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026')
+RELATED['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'] = ['ai-chips-bottlenecks-2026', 'ai-data-center-electricity-demand-2026', 'cognition-78-billion-valuation-economics-ai-coding-agents-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026')
+RELATED['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026'] = ['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026', 'stablecoins-explained-depeg-risk', 'xrp-ledger-lending-protocol-delay-security-review-december-2026']
