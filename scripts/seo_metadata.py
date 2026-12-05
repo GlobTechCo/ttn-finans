@@ -309,6 +309,12 @@ brokers|Compare forex brokers and crypto exchanges, understand platform differen
 '''
 def parse(text):return dict(line.strip().split('|',1) for line in text.strip().splitlines())
 TITLES=parse(TITLES);DESCRIPTIONS=parse(DESCRIPTIONS)
+
+# Reviewed December 5, 2026: concise search titles for the latest three articles.
+TITLES['ai-cyberattacks-global-banks-financial-security-costs-2026'] = 'AI Cyberattacks Raise Bank Security Costs'
+TITLES['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'] = 'Nvidia Delays 10-Q After Control Weaknesses'
+TITLES['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026'] = 'Bitcoin Falls Below $42,000 on Quantum Fears'
+
 assert all(len(v+' | TTN Finance')<=65 for v in TITLES.values()),[(k,len(v+' | TTN Finance')) for k,v in TITLES.items() if len(v+' | TTN Finance')>65]
 assert all(len(v)<=160 for v in DESCRIPTIONS.values())
 
