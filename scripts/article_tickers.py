@@ -146,7 +146,13 @@ ALIASES.update({
     'KRX:251270':'Netmarble','KRX:035720':'Kakao','KRX:323410':'KakaoBank','KRX:377300':'Kakao Pay',
     'NYSE:TSM':'TSM','TVC:US10Y':'US10Y','TVC:GOLD':'GOLD','HKEX:1211':'BYD','NYSE:F':'F','CRYPTOCAP:USDT':'USDT','CRYPTOCAP:USDC':'USDC','TVC:USOIL':'OIL','TWSE:2376':'GIGABYTE','CRYPTO:XMRUSD':'XMR','NASDAQ:MSFT':'MSFT','NASDAQ:META':'META','NYSE:BRK.A':'BRK.A','NYSE:BRK.B':'BRK.B','NYSE:BX':'BX','NYSE:TMHC':'TMHC','NYSE:LEN':'LEN','TYO:8473':'SBI','CRYPTO:BTCUSD':'BTC','CRYPTO:ETHUSD':'ETH',
 })
+ALIASES.update({'BIT:ISP':'ISP','EPA:BNP':'BNP','INDEX:SX7E':'SX7E','NASDAQ:SMCI':'SMCI','INDEX:SOX':'SOX'})
 INSTRUMENTS.update({
+    'ISP': ('MIL:ISP', 'Intesa Sanpaolo · Euronext Milan'),
+    'BNP': ('EURONEXT:BNP', 'BNP Paribas · Euronext Paris'),
+    'SX7E': ('STOXX:SX7E', 'EURO STOXX Banks Index · STOXX'),
+    'SMCI': ('NASDAQ:SMCI', 'Super Micro Computer · Nasdaq'),
+    'SOX': ('NASDAQ:SOX', 'PHLX Semiconductor Index · Nasdaq'),
     'BNB': ('BINANCE:BNBUSDT', 'BNB / Tether · Binance'),
     'ETHA': ('NASDAQ:ETHA', 'iShares Ethereum Trust ETF · Nasdaq'),
     'TVC:TWII': ('TVC:TWII', 'Taiwan Weighted Index · TVC'),
