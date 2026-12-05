@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/google-discovery-diagnostics.yml', 'scripts/refresh_sitemap.py', 'scripts/verify_site.py', 'sitemap.xml', 'credit-agricole-banco-bpm-merger-proposal-european-banks-rally-november-9.html']
+    paths: ['.github/workflows/google-discovery-diagnostics.yml', 'scripts/refresh_sitemap.py', 'scripts/verify_site.py', 'sitemap.xml', 'credit-agricole-banco-bpm-merger-proposal-european-banks-rally-november-9.html', 'ai-cyberattacks-global-banks-financial-security-costs-2026.html', 'nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026.html', 'bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026.html']
 permissions:
   contents: read
 jobs:
@@ -95,7 +95,34 @@ jobs:
               "empty_evidence_heading":"What the evidence supports" in target_body,
               "word_count_schema":meta_value(r'"wordCount"\s*:\s*(\d+)')
           },sort_keys=True),flush=True)
-          home=data["homepage"]["body"].decode("utf-8","replace")
+          # Verify the latest three editorial pages independently, not only the archive sample.
+          new_paths = [
+              "ai-cyberattacks-global-banks-financial-security-costs-2026.html",
+              "nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026.html",
+              "bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026.html",
+          ]
+          sitemap_set = set(urls)
+          for path in new_paths:
+              item = fetch(BASE + path, "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)")
+              body = item["body"].decode("utf-8", "replace")
+              canonical = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)', body[:16000], re.I)
+              robots = re.search(r'<meta[^>]+name="robots"[^>]+content="([^"]+)', body[:16000], re.I)
+              modified = re.search(r'<meta[^>]+property="article:modified_time"[^>]+content="([^"]+)', body[:16000], re.I)
+              schema = re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', body, re.I)
+              schema_data = json.loads(schema.group(1)) if schema else {}
+              canonical_url = BASE + path
+              print("NEW_ARTICLE_INDEXABILITY_CHECK", json.dumps({
+                  "page":path, "status":item["status"], "in_sitemap":canonical_url in sitemap_set,
+                  "canonical_matches":bool(canonical and canonical.group(1) == canonical_url),
+                  "robots":robots.group(1) if robots else "default-index-follow",
+                  "noindex":bool(robots and "noindex" in robots.group(1).lower()),
+                  "has_h1":len(re.findall(r'<h1\b', body, re.I)) == 1,
+                  "has_description":bool(re.search(r'<meta[^>]+name="description"[^>]+content=".{70,160}"', body[:16000], re.I)),
+                  "jsonld_type":schema_data.get("@type"), "jsonld_word_count":schema_data.get("wordCount"),
+                  "modified":modified.group(1) if modified else None,
+                  "analytics":"analytics.js" in body, "consent":"consent.js" in body
+              }, sort_keys=True), flush=True)
+                    home=data["homepage"]["body"].decode("utf-8","replace")
           analytics=data["analytics"]["body"].decode("utf-8","replace")
           ids=sorted(set(re.findall(r"G-[A-Z0-9]+",analytics)))
           print("LIVE_CONTENT",json.dumps({"homepage_has_latest_nacha":"nacha-same-day-ach-growth-third-quarter-2026" in home,"homepage_has_latest_muse":"meta-muse-ten-million-us-downloads-october-20-2026" in home,"measurement_ids":ids,"analytics_needs_acceptance":"choice !== 'accepted'" in analytics,"verification_body":data["verification"]["body"].decode("utf-8","replace")}),flush=True)
