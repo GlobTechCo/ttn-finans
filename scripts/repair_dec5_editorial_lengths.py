@@ -38,8 +38,6 @@ REMOVE = {
     "Cybersecurity is therefore becoming an increasingly important component of banking economics."
   ],
   "nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026": [
-    "Nvidia's position at the centre of the artificial intelligence boom has made it one of the most infl",
-    "However, a regulatory filing submitted on December 4 has introduced a different concern for investor",
     "Nvidia identified weaknesses involving senior management oversight and the communication of informat",
     "A company cannot produce fully dependable disclosures if relevant information about management relat",
     "This is a significant development because investors and other stakeholders use these assessments whe",
