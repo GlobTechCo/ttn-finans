@@ -109,7 +109,7 @@ def verify():
             assert not doc.xpath('//main[contains(@class,"article-container")] | //article[contains(@class,"article-shell")] | //header[contains(@class,"article-header")]'), (a['id'], 'legacy unsupported article layout')
             assert len(doc.xpath('//main[contains(@class,"static-page")]/h1')) == 1, (a['id'], 'article headline must be in the shared page flow')
             assert len(doc.xpath('//main[contains(@class,"static-page")]/section[contains(@class,"editorial-body")]')) == 1, (a['id'], 'missing editorial body in shared page flow')
-            if a['id'] in {'global-stocks-ai-selloff-9-trillion-november-21-2026','trump-data-center-tax-threat-ai-infrastructure-november-21-2026','bitcoin-two-year-low-55830-ai-market-selloff-november-21-2026','sec-fake-crypto-platforms-37-million-fraud-november-2026','sk-hynix-mars-cxl-memory-pooling-ai-inference-2026','swiss-inflation-snb-second-round-effects-december-policy-2026','ai-cyberattacks-global-banks-financial-security-costs-2026','bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026','nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'}:
+            if a['id'] in {'global-stocks-ai-selloff-9-trillion-november-21-2026','trump-data-center-tax-threat-ai-infrastructure-november-21-2026','bitcoin-two-year-low-55830-ai-market-selloff-november-21-2026','sec-fake-crypto-platforms-37-million-fraud-november-2026','sk-hynix-mars-cxl-memory-pooling-ai-inference-2026','swiss-inflation-snb-second-round-effects-december-policy-2026'}:
                 assert len(doc.xpath('//main[contains(@class,"static-page")]/p[contains(concat(" ",normalize-space(@class)," ")," article-dek ")]')) == 1, (a['id'], 'duplicate or missing top deck')
                 assert len(doc.xpath('//main//p[contains(concat(" ",normalize-space(@class)," ")," editorial-meta ")]')) == 1, (a['id'], 'duplicate or missing publication metadata')
                 assert len(doc.xpath('//main//figure[contains(concat(" ",normalize-space(@class)," ")," ttn-editorial-figure ")]')) == 1, (a['id'], 'duplicate or missing hero cover')
@@ -123,6 +123,11 @@ def verify():
                 deck = doc.xpath('//main/p[contains(concat(" ",normalize-space(@class)," ")," article-dek ")]')[0].text_content().split()
                 assert 15 <= len(deck) <= 18, (a['id'], 'deck must contain 15-18 words', len(deck))
                 assert len(doc.xpath('//head/title')) == 1 and len(doc.xpath('//head/title/text()')[0]) <= 65, (a['id'], 'SEO title length')
+        if a['id'] in {'ai-cyberattacks-global-banks-financial-security-costs-2026','bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026','nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'}:
+            article_copy = doc.xpath('//main//div[contains(concat(" ",normalize-space(@class)," ")," article-body ")]')
+            assert len(article_copy) == 1, (a['id'], 'one article-body wrapper required for contextual link audit')
+            body_links = article_copy[0].xpath('.//a[not(ancestor::div[contains(concat(" ",normalize-space(@class)," ")," article-tickers ")])]/@href')
+            assert len(body_links) >= 2 and all(link.endswith('.html') and (ROOT/link).is_file() for link in body_links), (a['id'], 'at least two contextual internal TTN article links required')
 
         assert 'article-share.css' in share_styles, (a['id'], 'missing share stylesheet')
         assert 'article-share.js' in share_scripts, (a['id'], 'missing share script')
