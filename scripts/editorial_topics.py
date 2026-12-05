@@ -1143,7 +1143,7 @@ GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('taiwan
 RELATED['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = ['stablecoins-explained-depeg-risk', 'usdc-eu-significant-emt-eba-supervision-november-2026', 'defi-basics-explained']
 
 # Approved ZIP auto-publication
-RELATED['ai-cyberattacks-global-banks-financial-security-costs-2026'] = ['enterprise-ai-data-security-2026', 'crowdstrike-zscaler-43-9-billion-cybersecurity-deal-2026', 'uk-ai-ransomware-critical-infrastructure-2028']
+RELATED['ai-cyberattacks-global-banks-financial-security-costs-2026'] = ['enterprise-ai-data-security-2026', 'openai-agent-monitoring-security-gaps-2026', 'uk-ai-ransomware-critical-infrastructure-2028']
 GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026')
 RELATED['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'] = ['nvidia-internal-probe-huang-foreign-intelligence-november-9', 'jensen-huang-signals-return-to-nvidia-leadership-crisis-november-17-2026', 'nvidia-h200-china-procurement-export-controls-november-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026')
