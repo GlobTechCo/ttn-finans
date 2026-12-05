@@ -721,3 +721,8 @@ TITLES['cognition-78-billion-valuation-economics-ai-coding-agents-2026'] = 'Cogn
 DESCRIPTIONS['cognition-78-billion-valuation-economics-ai-coding-agents-2026'] = 'The Devin developer’s latest funding round signals investor confidence, but its rapid valuation rise rests on company-reported growth.'
 TITLES['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = 'Taiwan Proposes Crypto Consumer Rules'
 DESCRIPTIONS['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = 'The proposed framework would bring licensed virtual-asset firms closer to conventional financial services in customer protection.'
+
+# Reviewed December 5, 2026: descriptions aligned with strengthened article copy.
+DESCRIPTIONS['ai-cyberattacks-global-banks-financial-security-costs-2026'] = 'AI-enabled cyber threats, third-party dependencies and post-quantum migration are raising banks’ security costs and operational risks.'
+DESCRIPTIONS['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'] = 'Nvidia’s late 10-Q follows disclosed material weaknesses in financial controls, withdrawn prior assessments and a review of Taiwan shipments.'
+DESCRIPTIONS['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026'] = 'Bitcoin’s fall below $42,000 followed warnings about cryptographic security. The AI and quantum risks are distinct, with no confirmed breach.'
