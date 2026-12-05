@@ -11,6 +11,7 @@ import zipfile
 from pathlib import Path
 from lxml import html, etree
 from editorial_topics import GROUPS
+from seo_metadata import TITLES as SEO_TITLES
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://globtechco.github.io/ttn-finans/"
@@ -484,12 +485,17 @@ def publish(archive):
             relations[slug] = valid_related
             # Short SEO titles are required by the static-site audit. Preserve the visible H1.
             seo_suffix = " | TTN Finance"
-            seo_title = str(m.get("seoTitle") or m["title"]).strip()
+            seo_title = str(m.get("seoTitle") or SEO_TITLES.get(slug) or m["title"]).strip()
             if seo_title.endswith(seo_suffix):
                 seo_title = seo_title[:-len(seo_suffix)].rstrip()
             if len(seo_title + seo_suffix) > 65:
                 available = 65 - len(seo_suffix)
                 seo_title = seo_title[:available].rsplit(" ", 1)[0].rstrip(" ,:;-")
+                # Do not leave a dangling conjunction, article or preposition
+                # immediately before the site-name suffix.
+                trailing_stopwords = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "of", "on", "or", "the", "to", "with"}
+                while seo_title.split() and seo_title.split()[-1].lower() in trailing_stopwords:
+                    seo_title = " ".join(seo_title.split()[:-1]).rstrip(" ,:;-")
             check(len(seo_title) > 12, "SEO title cannot be shortened: " + slug)
             new_title = html_std.escape(seo_title + seo_suffix)
             # Keep the single canonical Article JSON-LD block in the document head.
