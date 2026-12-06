@@ -2,6 +2,8 @@
 exclude:
   - scripts
   - seo
+  - publish-queue
+  - "*.zip"
   - README.md
   - requirements-maintenance.txt
   - AGENTS.md

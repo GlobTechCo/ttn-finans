@@ -2,7 +2,7 @@
 """Check published HTML, complete static discovery and generated card integrity."""
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import urlparse, unquote
+from urllib.parse import urljoin, urlparse, unquote
 from datetime import datetime, timezone
 import hashlib,json,re,xml.etree.ElementTree as ET
 from lxml import html
@@ -180,9 +180,17 @@ def verify():
             related_nodes = doc.xpath('//main//div[contains(concat(" ",normalize-space(@class)," ")," related-reading ")]')
             assert len(body_nodes) == 1, (a['id'], 'one article-body wrapper')
             if ticker_labels:
-                assert len(ticker_blocks) == 1 and body_nodes[0].getnext() is ticker_blocks[0], (a['id'], 'tickers must immediately follow article text')
-                if related_nodes:
-                    assert ticker_blocks[0].getnext() is related_nodes[0], (a['id'], 'related reading must follow tickers')
+                ticker = ticker_blocks[0]
+                body = body_nodes[0]
+                if ticker.getparent() is body:
+                    paragraphs = body.xpath('./p')
+                    assert paragraphs and paragraphs[-1].getnext() is ticker, (a['id'], 'tickers must immediately follow article text')
+                    if related_nodes:
+                        assert body.getnext() is related_nodes[0], (a['id'], 'related reading must follow article body')
+                else:
+                    assert body.getnext() is ticker, (a['id'], 'tickers must immediately follow article text')
+                    if related_nodes:
+                        assert ticker.getnext() is related_nodes[0], (a['id'], 'related reading must follow tickers')
             else:
                 assert not ticker_blocks, (a['id'], 'no irrelevant ticker block')
         if a['date'][:10] >= '2026-11-26':
@@ -278,6 +286,19 @@ def verify():
         expected=BASE if name=='index.html' else BASE+name
         if canonical==[expected]:expected_locations.add(expected)
     assert set(sitemap_locations)==expected_locations, ('Incomplete sitemap', sorted(expected_locations-set(sitemap_locations)), 'Unexpected URLs', sorted(set(sitemap_locations)-expected_locations))
+
+    # Every sitemap URL must be discoverable from the homepage using HTML links.
+    reachable = {BASE}
+    pending = [BASE]
+    while pending:
+        url = pending.pop()
+        doc = docs[url.removeprefix(BASE) or 'index.html']
+        for href in doc.xpath('//a[@href]/@href'):
+            target = urlparse(urljoin(url, href))._replace(query='', fragment='').geturl()
+            if target in expected_locations and target not in reachable:
+                reachable.add(target)
+                pending.append(target)
+    assert reachable == expected_locations, ('Sitemap URLs without a path from the homepage', sorted(expected_locations - reachable))
     assert all(u.find('s:lastmod',ns) is not None and u.find('s:lastmod',ns).text for u in urls)
     sitemap_lastmods = {
         u.find('s:loc', ns).text: u.find('s:lastmod', ns).text
