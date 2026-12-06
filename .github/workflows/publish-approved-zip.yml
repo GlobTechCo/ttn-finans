@@ -14,6 +14,7 @@ on:
       - 'ttn-finance-three-articles-2026-11-14.zip'
       - 'TTN_Finance_*_AutoPublish_*.zip'
       - 'TTN_Finance_*_FINAL*.zip'
+      - 'TTN_Finance_Three_Articles_2026-12-06_REPAIRED.zip'
       - 'TTN_Finance_3_Articles_2026-11-14_Evening.zip'
       - 'pub_new.zip'
       - 'TTN_Finance_3_Approved_Articles_2026-11-13_READY.zip'
@@ -60,13 +61,15 @@ jobs:
           if [[ "${GITHUB_EVENT_NAME}" == "push" ]]; then
             while IFS= read -r file; do
               case "$file" in
-                publish-queue/*.zip|ttn-finance-november-17-2026.zip|ttn-finance-publication-2026-11-21-updated.zip|ttn-finance-publication-2026-11-21-package2-v2.zip|ttn-finance-three-articles-2026-11-14.zip|TTN_Finance_*_AutoPublish_*.zip|TTN_Finance_*_FINAL*.zip|TTN_Finance_3_Articles_2026-11-14_Evening.zip|TTN_Finance_3_Approved_Articles_2026-11-13_READY.zip|TTN_Finance_Three_Articles_2026-11-15.zip|TTN_Finance_Publication_Package_2026-11-16.zip|TTN_Finance_2026-11-18_GITHUB_UPLOAD.zip|TTN_Finance_2026-11-20_GITHUB_UPLOAD.zip|TTN_Finance_November_19_2026.zip|TTN_Finance_Three_Articles_2026-11-23_WITH_COVERS.zip|pub_new.zip|TTN_Finance_Three_Articles_2026-12-01_PACKAGE2.zip)
+                publish-queue/*.zip|ttn-finance-november-17-2026.zip|ttn-finance-publication-2026-11-21-updated.zip|ttn-finance-publication-2026-11-21-package2-v2.zip|ttn-finance-three-articles-2026-11-14.zip|TTN_Finance_*_AutoPublish_*.zip|TTN_Finance_*_FINAL*.zip|TTN_Finance_Three_Articles_2026-12-06_REPAIRED.zip|TTN_Finance_3_Articles_2026-11-14_Evening.zip|TTN_Finance_3_Approved_Articles_2026-11-13_READY.zip|TTN_Finance_Three_Articles_2026-11-15.zip|TTN_Finance_Publication_Package_2026-11-16.zip|TTN_Finance_2026-11-18_GITHUB_UPLOAD.zip|TTN_Finance_2026-11-20_GITHUB_UPLOAD.zip|TTN_Finance_November_19_2026.zip|TTN_Finance_Three_Articles_2026-11-23_WITH_COVERS.zip|pub_new.zip|TTN_Finance_Three_Articles_2026-12-01_PACKAGE2.zip)
                 [[ -f "$file" ]] && archives+=("$file")
                   ;;
                 scripts/import_publication_zip.py|scripts/normalize_gemini_publication_zip.py|scripts/repair_nov29_editorial_lengths.py|scripts/repair_nov30_editorial_lengths.py|scripts/repair_dec1_editorial_lengths.py|scripts/repair_dec5_editorial_lengths.py|scripts/article_tickers.py|.github/workflows/publish-approved-zip.yml)
                   # Recovery is deliberately limited to the latest December 5 package when its
                   # repair script, ticker map or workflow definition is updated.
-                  if [[ -f "TTN_Finance_Three_Articles_2026-12-05_FINAL.zip" ]]; then
+                  if [[ -f "TTN_Finance_Three_Articles_2026-12-06_REPAIRED.zip" ]]; then
+                    archives+=("TTN_Finance_Three_Articles_2026-12-06_REPAIRED.zip")
+                  elif [[ -f "TTN_Finance_Three_Articles_2026-12-05_FINAL.zip" ]]; then
                     archives+=("TTN_Finance_Three_Articles_2026-12-05_FINAL.zip")
                   elif [[ -f "TTN_Finance_Three_Articles_2026-12-02_FINAL (1).zip" ]]; then
             archives+=("TTN_Finance_Three_Articles_2026-12-02_FINAL (1).zip")
