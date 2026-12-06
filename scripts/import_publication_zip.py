@@ -855,7 +855,8 @@ def publish(archive):
                 dest.write_text(relations[name[:-5] + ":validated-html"], encoding="utf-8")
             elif not dest.exists():
                 dest.write_bytes(z.read(name))
-        catalog = [a for a in catalog if a["id"] not in replace_slugs]
+        imported_ids = {article["id"] for article in entries}
+        catalog = [article for article in catalog if article["id"] not in imported_ids]
         catalog.extend(entries)
         catalog_path.write_text("const TTN_ARTICLES = " + json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + ";\n")
         path = ROOT / "scripts/editorial_topics.py"

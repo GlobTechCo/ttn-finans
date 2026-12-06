@@ -3,19 +3,25 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/google-discovery-diagnostics.yml', 'scripts/refresh_sitemap.py', 'scripts/verify_site.py', 'sitemap.xml', 'wall-street-23-5-trading-launch-december-2026.html', 'sk-hynix-custom-ai-memory-global-strategy-december-2026.html', 'ncua-genius-act-stablecoin-final-rule-december-2026.html']
+    paths: ['.github/workflows/google-discovery-diagnostics.yml', 'scripts/refresh_sitemap.py', 'scripts/verify_site.py', 'sitemap.xml', 'sitemap-pages.txt', 'robots.txt', 'wall-street-23-5-trading-launch-december-2026.html', 'sk-hynix-custom-ai-memory-global-strategy-december-2026.html', 'ncua-genius-act-stablecoin-final-rule-december-2026.html']
 permissions:
   contents: read
+concurrency:
+  group: ttn-google-discovery
+  cancel-in-progress: true
 jobs:
   public-endpoints:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      - uses: actions/checkout@v4
       - name: Check live sitemap, pages and Google tag without sending analytics events
         shell: bash
         run: |
           python3 - <<'PY'
           import concurrent.futures, datetime, hashlib, json, re, time, urllib.request, urllib.error, xml.etree.ElementTree as ET
+          from pathlib import Path
+          failures = []
           BASE = "https://globtechco.github.io/ttn-finans/"
           UA = "TTN-Finance-Read-Only-Diagnostics/1.0"
           def fetch(url, agent=UA, method="GET"):
@@ -32,6 +38,18 @@ jobs:
               headers = {k.lower():v for k,v in result["headers"].items()}
               print(json.dumps({"check":label,"url":result["url"],"final":result.get("final"),"status":result["status"],"bytes":len(result["body"]),"sha256":hashlib.sha256(result["body"]).hexdigest(),"content_type":headers.get("content-type"),"last_modified":headers.get("last-modified"),"cache_control":headers.get("cache-control"),"age":headers.get("age"),"x_robots_tag":headers.get("x-robots-tag"),"error":result.get("error")},sort_keys=True),flush=True)
           print("TTN_DIAGNOSTICS_START",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+          # GitHub Pages builds independently of this job. Wait for the expected sitemap
+          # before auditing the published URLs.
+          expected_sitemap = Path("sitemap.xml").read_bytes()
+          published = None
+          for attempt in range(12):
+              published = fetch(BASE + "sitemap.xml")
+              if published["status"] == 200 and published["body"] == expected_sitemap:
+                  break
+              if attempt < 11:
+                  time.sleep(10)
+          else:
+              failures.append("GitHub Pages did not serve the sitemap from this revision.")
           targets = [("", "homepage"),("sitemap.xml","sitemap"),("sitemap-pages.txt","plain-sitemap"),("robots.txt","project-robots"),("analytics.js","analytics"),("consent.js","consent"),("google190079b83d1d8ba0.html","verification")]
           data = {}
           for path,label in targets:
@@ -44,11 +62,18 @@ jobs:
               dates=[entry.text for entry in tree.findall("s:url/s:lastmod",ns)]
               print("SITEMAP_SUMMARY",json.dumps({"urls":len(urls),"unique":len(set(urls)),"latest_lastmod":max(dates),"namespace":tree.tag,"all_project_urls":all(u.startswith(BASE) for u in urls),"has_latest_nacha":any("nacha-same-day-ach" in u for u in urls),"has_latest_muse":any("meta-muse-ten-million" in u for u in urls)}),flush=True)
           except Exception as error:
-              urls=[];print("SITEMAP_PARSE_ERROR",str(error),flush=True)
+              urls=[]
+              failures.append(f"Invalid XML sitemap: {error}")
+              print("SITEMAP_PARSE_ERROR",str(error),flush=True)
+          if not urls or len(set(urls)) != len(urls) or not all(u and u.startswith(BASE) for u in urls):
+              failures.append("The XML sitemap must list unique TTN URLs.")
           try:
               plain_urls=data["plain-sitemap"]["body"].decode("utf-8","replace").splitlines()
+              if data["plain-sitemap"]["status"] != 200 or plain_urls != urls:
+                  failures.append("The plain-text sitemap could not be fetched or differs from the XML sitemap.")
               print("PLAIN_SITEMAP_SUMMARY",json.dumps({"urls":len(plain_urls),"unique":len(set(plain_urls)),"matches_xml":plain_urls==urls,"status":data["plain-sitemap"]["status"]}),flush=True)
           except Exception as error:
+              failures.append(f"Invalid plain-text sitemap: {error}")
               print("PLAIN_SITEMAP_ERROR",str(error),flush=True)
           def check_page(url):
               result=fetch(url,"Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",method="HEAD")
@@ -61,7 +86,13 @@ jobs:
               return {"url":url,"status":result["status"],"type":headers.get("content-type"),"x_robots_tag":headers.get("x-robots-tag"),"error":result.get("error")}
           with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
               checked=list(pool.map(check_page,urls))
-          print("SITEMAP_URL_CHECK",json.dumps({"checked":len(checked),"ok":sum(r["status"]==200 for r in checked),"problems":[r for r in checked if r["status"]!=200 or r["x_robots_tag"]]}),flush=True)
+          problems = [
+              r for r in checked
+              if r["status"] != 200 or re.search(r"\b(?:noindex|none)\b", r["x_robots_tag"] or "", re.I)
+          ]
+          print("SITEMAP_URL_CHECK",json.dumps({"checked":len(checked),"ok":sum(r["status"]==200 for r in checked),"problems":problems}),flush=True)
+          if problems:
+              failures.append(f"{len(problems)} sitemap URLs failed their HTTP or robots header checks.")
           # Audit both legacy and recent editorial pages, without emitting GA events.
           for path in [
               "nonfarm-payrolls-jobs-report-explained.html",
@@ -129,8 +160,12 @@ jobs:
           for measurement_id in ids:
               tag=fetch("https://www.googletagmanager.com/gtag/js?id="+measurement_id);report(tag,"google-tag")
           bot=fetch(BASE+"sitemap.xml","Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)");report(bot,"sitemap-googlebot-agent")
-          print("SITEMAP_SAME_FOR_AGENTS",bot["body"]==sitemap["body"],flush=True)
+          same_sitemap = bot["status"] == 200 and bot["body"] == sitemap["body"]
+          print("SITEMAP_SAME_FOR_AGENTS",same_sitemap,flush=True)
+          if not same_sitemap:
+              failures.append("The Googlebot user agent could not fetch the same sitemap.")
           retry_target=fetch(BASE+"sector-rotation-explained.html");report(retry_target,"previous-503-recheck")
           print("TTN_DIAGNOSTICS_END",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
-          
+          if failures:
+              raise SystemExit("\n".join(failures))
           PY
