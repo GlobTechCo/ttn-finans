@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T16:29:54.244929+00:00",
+  "generatedAt": "2026-12-06T22:56:13.381204+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,28 +35,356 @@
   ],
   "items": [
     {
-      "title": "5 big things we're watching in the stock market in the week ahead",
-      "desc": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
-      "link": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "image": null,
-      "pubDate": "2026-12-06T16:09:14+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "desc": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
       "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-08451814",
-      "pubDate": "2026-12-06T16:00:00+00:00",
+      "image": "https://images.mktw.net/im-19675710",
+      "pubDate": "2026-12-06T22:46:00+00:00",
       "source": "MarketWatch"
+    },
+    {
+      "title": "US lawmakers question Lutnick’s oversight amid Nvidia scandal",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50K3_L.jpg",
+      "pubDate": "2026-12-06T22:30:25+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+      "desc": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
+      "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+      "image": null,
+      "pubDate": "2026-12-06T21:51:06+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "IDVO: Covered Calls With Uncovered Weakness",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975230-idvo-covered-calls-with-uncovered-weakness?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T21:45:56+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Israel’s Eisenkot announces new government, set to unseat Netanyahu",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB502B_L.jpg",
+      "pubDate": "2026-12-06T21:06:19+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "BITO: Spot Bitcoin ETFs Have Made This Futures Fund Hard To Justify",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975229-bito-spot-bitcoin-etfs-have-made-this-futures-fund-hard-to-justify?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T21:01:05+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "S&P 500: A Warning From The Nasdaq, And Why A Fed Flush Could Be A Buy (Technical Analysis)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975186-s-and-p500-a-warning-from-the-nasdaq-and-why-a-fed-flush-could-be-a-buy?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T21:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "desc": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "image": null,
+      "pubDate": "2026-12-06T20:36:32+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Riyadh’s iconic Faisaliah Tower struck by drone in Houthi attack",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
+      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg",
+      "pubDate": "2026-12-06T20:36:18+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+      "desc": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
+      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "image": null,
+      "pubDate": "2026-12-06T20:23:06+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB30C5_L.jpg",
+      "pubDate": "2026-12-06T20:18:20+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB50H9_L.jpg",
+      "pubDate": "2026-12-06T20:12:21+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/could-teslas-robotaxis-become-a-multibilliondollar-cash-machine-5069729",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6G10B_M.jpg",
+      "pubDate": "2026-12-06T20:06:38+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Citi explains what fund managers are buying into year-end 2026",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/citi-explains-what-fund-managers-are-buying-into-yearend-2026-5069725",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
+      "pubDate": "2026-12-06T19:30:10+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Janus Henderson International Dividend Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975228-janus-henderson-international-dividend-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T19:29:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Hartford Checks And Balances Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975227-hartford-checks-and-balances-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T19:20:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ROSEN, A LONGSTANDING LAW FIRM, Encourages UP Fintech Holding Limited Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - TIGR",
+      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327220/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY:</b> Rosen Law",
+      "link": "https://markets.businessinsider.com/news/stocks/rosen-a-longstanding-law-firm-encourages-up-fintech-holding-limited-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-tigr-1036827238",
+      "image": null,
+      "pubDate": "2026-12-06T19:17:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Columbia Emerging Markets Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975226-columbia-emerging-markets-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T19:13:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ROSEN, A GLOBALLY RESPECTED LAW FIRM, Encourages Yiren Digital Ltd. Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - YRD",
+      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327193/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY:</b> Rosen Law",
+      "link": "https://markets.businessinsider.com/news/stocks/rosen-a-globally-respected-law-firm-encourages-yiren-digital-ltd.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-yrd-1036827229",
+      "image": null,
+      "pubDate": "2026-12-06T19:05:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Authentic Brands eyes New York IPO at up to $30B valuation, Sky News reports",
+      "desc": "",
+      "link": "https://seekingalpha.com/news/4679796-authentic-brands-eyes-new-york-ipo-at-up-to-30b-valuation-sky-news-reports?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+      "image": null,
+      "pubDate": "2026-12-06T18:56:16+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Virtus Silvant Mid-Cap Growth Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975224-virtus-silvant-mid-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T18:52:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "QBTS DEADLINE ALERT: ROSEN, NATIONAL TRIAL LAWYERS, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - QBTS",
+      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327255/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY:</b> Rosen Law",
+      "link": "https://markets.businessinsider.com/news/stocks/qbts-deadline-alert-rosen-national-trial-lawyers-encourages-dwave-quantum-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-qbts-1036827225",
+      "image": null,
+      "pubDate": "2026-12-06T18:43:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "DIVB: The Buyback Advantage Isn't Enough To Beat Indexes If They Rebound",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975223-divb-the-buyback-advantage-isnt-enough-to-beat-indexes-if-they-rebound?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T18:41:48+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "desc": "A new study that found moderate drinkers have a lower risk of death hasn’t ended the debate over alcohol’s purported health benefits.",
+      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-61764355",
+      "pubDate": "2026-12-06T18:41:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "desc": "Knowing what foods are highly processed could help Americans make healthier choices, but the proposed policy falls short",
+      "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-09380709",
+      "pubDate": "2026-12-06T18:39:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Invesco Value Opportunities Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975222-invesco-value-opportunities-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T18:38:00+00:00",
+      "source": "Seeking Alpha"
     },
     {
       "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB505X_L.jpg",
-      "pubDate": "2026-12-06T15:48:17+00:00",
+      "pubDate": "2026-12-06T18:36:22+00:00",
       "source": "Investing.com"
+    },
+    {
+      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+      "desc": "“My costs last year came to $3,000, and they went straight onto my credit card.”",
+      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-47129320",
+      "pubDate": "2026-12-06T18:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "ROSEN, TOP RANKED GLOBAL COUNSEL, Encourages Fervo Energy Company Investors to Secure Counsel Before Important Deadline in Securities Class Action - FRVO",
+      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327261/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY: </b>Rosen Law",
+      "link": "https://markets.businessinsider.com/news/stocks/rosen-top-ranked-global-counsel-encourages-fervo-energy-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-frvo-1036822072",
+      "image": null,
+      "pubDate": "2026-12-06T18:24:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327312/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY: </b>Rosen Law",
+      "link": "https://markets.businessinsider.com/news/stocks/rosen-leading-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036827211",
+      "image": null,
+      "pubDate": "2026-12-06T18:24:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB506C_L.jpg",
+      "pubDate": "2026-12-06T18:18:23+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ROSEN, NATIONALLY REGARDED INVESTOR COUNSEL, Encourages Innodata Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - INOD",
+      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327077/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 6, 2026) - <b>WHY: </b>Rosen Law",
+      "link": "https://markets.businessinsider.com/news/stocks/rosen-nationally-regarded-investor-counsel-encourages-innodata-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-inod-1036827212",
+      "image": null,
+      "pubDate": "2026-12-06T18:15:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "The US attorney general says he doesn't believe Nvidia or Jensen Huang broke the law: 'We don't have evidence'",
+      "desc": "",
+      "link": "https://www.businessinsider.com/todd-blanche-doj-evidence-nvidia-jensen-huang-criminal-law-2026-12",
+      "image": null,
+      "pubDate": "2026-12-06T18:14:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Consumer discretionary outperforms market during holiday season",
+      "desc": "",
+      "link": "https://seekingalpha.com/news/4679769-consumer-discretionary-outperforms-market-during-holiday-season?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+      "image": null,
+      "pubDate": "2026-12-06T18:05:28+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "desc": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88187690",
+      "pubDate": "2026-12-06T18:00:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
+      "desc": "",
+      "link": "https://seekingalpha.com/news/4679794-saylor-says-bitcoins-existing-cryptography-remains-secure?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
+      "image": null,
+      "pubDate": "2026-12-06T17:40:31+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+      "desc": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
+      "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-66599494",
+      "pubDate": "2026-12-06T17:32:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "desc": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-13795157",
+      "pubDate": "2026-12-06T17:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "desc": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "image": null,
+      "pubDate": "2026-12-06T17:21:36+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Standard Chartered suspends digital banking in parts of Asia on security upgrades",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
+      "image": "https://content-media.investing.com/news/LYNXNPEB9606Q_M.jpg",
+      "pubDate": "2026-12-06T17:13:53+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Selling ETH Over The \"Quantum Crash\", But Few Have Seen This Idea",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975221-selling-eth-over-the-quantum-crash-but-few-have-seen-this-idea?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T17:06:14+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "desc": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-87728424",
+      "pubDate": "2026-12-06T16:45:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "JAAA: A Nearly 5% Yield Without The Traditional Bond Market Headaches",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975220-jaaa-a-nearly-5-percent-yield-without-the-traditional-bond-market-headaches?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-06T16:44:18+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "desc": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-67672307",
+      "pubDate": "2026-12-06T16:30:00+00:00",
+      "source": "MarketWatch"
     },
     {
       "title": "Kaltura: Churn And Flatlining ARR",
@@ -147,14 +475,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
-      "desc": "\"Your child spends all day being evaluated. Home shouldn't feel like another place they have to perform,\" says parenting coach Reem Raouda.",
-      "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
-      "image": null,
-      "pubDate": "2026-12-06T14:59:59+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
       "desc": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
       "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
@@ -219,84 +539,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "'Twas The Hike Before Christmas",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975182-twas-hike-before-christmas?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T14:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Credo: Dirt Cheap Buying Opportunity After The Collapse",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975204-credo-dirt-cheap-buying-opportunity-after-the-collapse?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T14:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Reckitt Benckiser: Clean Business, But A Messy, Too-High Valuation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975211-reckitt-benckiser-clean-business-but-messy-too-high-valuation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:57:58+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
       "desc": "Opportunity Zone rules change Jan. 1, 2027, adding a five-year deferral, a new map and a larger basis increase for qualifying rural funds.",
       "link": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
       "image": null,
       "pubDate": "2026-12-06T13:50:35+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "NWPX Infrastructure: Stronger Earnings, But Limited Upside",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975210-nwpx-infrastructure-stronger-earnings-but-limited-upside?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:48:17+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Qualcomm Is Adding AI Data Center Revenue From The Hyperscalers, Shares Are Still Undervalued",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975190-qualcomm-is-adding-ai-data-center-revenue-from-the-hyperscalers-shares-are-still-undervalued?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:45:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Truxton Corporation: Holding Up Well During Heightened Volatility",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975202-truxton-corporation-holding-up-well-during-heightened-volatility?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "USA: Nearly 12% Income, 11% Discount But Subpar Recent Performance",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4974474-usa-nearly-12-percent-income-11-percent-discount-but-subpar-recent-performance?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tempus AI: Mr. Market Is Giving Away The Upside For Free",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975209-tempus-ai-mr-market-is-giving-away-the-upside-for-free?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:27:16+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Legend Biotech: A Prime Acquisition Target",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975208-legend-biotech-prime-acquisition-target?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:25:18+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
@@ -307,92 +555,12 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "SK hynix's Leading Position In HBM Is Not Enough",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975207-sk-hynix-leading-position-in-hbm-not-enough?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:11:46+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Signet Jewelers: Aggressive Buybacks And Strong Free Cash Flow Keep It Worthwhile",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975173-signet-jewelers-stock-aggressive-buybacks-and-strong-free-cash-flow-keep-it-worthwhile?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-06T13:10:15+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "desc": "The dollar is at its highest level since March 2025. Here’s why the rally might not be over yet.",
-      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-62916738",
-      "pubDate": "2026-12-06T13:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-      "image": "https://content-media.investing.com/news/LYNXMPEC0409P_M.jpg",
-      "pubDate": "2026-12-06T12:48:20+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.33%",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-033-5069620",
-      "image": "https://content-media.investing.com/news/LYNXNPED9015J_M.jpg",
-      "pubDate": "2026-12-06T12:45:03+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Authentic Brands Group lines up banks for $25-$30 bln New York IPO - Sky News",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/authentic-brands-group-lines-up-banks-for-2530-bln-new-york-ipo--sky-news-5069617",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
-      "pubDate": "2026-12-06T12:32:49+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-      "desc": "Earnings are due from Adobe and Broadcom this week.",
-      "link": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-744942",
-      "pubDate": "2026-12-06T12:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB506C_L.jpg",
-      "pubDate": "2026-12-06T11:54:41+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
       "desc": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
       "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
       "image": null,
       "pubDate": "2026-12-06T10:24:14+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
-      "image": "https://content-media.investing.com/news/world_news_2_108x81.jpg",
-      "pubDate": "2026-12-06T10:00:02+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
-      "image": "https://content-media.investing.com/news/LYNXNPEC1M0AQ_M.jpg",
-      "pubDate": "2026-12-06T09:05:02+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
@@ -411,30 +579,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB502B_L.jpg",
-      "pubDate": "2026-12-06T05:06:17+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Is the tech sell-off creating buying opportunities? UBS highlights key risks",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398",
-      "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg",
-      "pubDate": "2026-12-06T03:01:15+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China’s leading fund managers diversify beyond AI after sharp tech selloff",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
-      "image": "https://content-media.investing.com/news/ShanghaiStockExchange_800x533_L_1598260292.jpg",
-      "pubDate": "2026-12-06T01:43:35+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
       "desc": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
       "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
@@ -451,147 +595,11 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "desc": "“I’ve read that this strategy is not always as successful as it sounds.”",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-90868481",
-      "pubDate": "2026-12-05T20:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "desc": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-59772288",
-      "pubDate": "2026-12-05T19:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "ROSEN, A GLOBALLY RESPECTED LAW FIRM, Encourages EyePoint, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - EYPT",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327257/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY: </b>Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-a-globally-respected-law-firm-encourages-eyepoint-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-eypt-1036827030",
-      "image": null,
-      "pubDate": "2026-12-05T19:00:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages GoodRx Holdings, Inc. Investors to Inquire About Securities Class Action Investigation - GDRX",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327248/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY: </b>Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-goodrx-holdings-inc.-investors-to-inquire-about-securities-class-action-investigation-gdrx-1036827029",
-      "image": null,
-      "pubDate": "2026-12-05T18:45:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "ROSEN, LEADING TRIAL ATTORNEYS, Encourages Yiren Digital Ltd. Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - YRD",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327192/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY:</b> Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-leading-trial-attorneys-encourages-yiren-digital-ltd.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-yrd-1036793789",
-      "image": null,
-      "pubDate": "2026-12-05T18:40:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages UP Fintech Holding Limited Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - TIGR",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327219/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY:</b> Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-national-trial-lawyers-encourages-up-fintech-holding-limited-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-tigr-1036827007",
-      "image": null,
-      "pubDate": "2026-12-05T18:28:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages Fervo Energy Company Investors to Secure Counsel Before Important Deadline in Securities Class Action - FRVO",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327260/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY:</b> Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-trusted-investor-counsel-encourages-fervo-energy-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-frvo-1036827005",
-      "image": null,
-      "pubDate": "2026-12-05T18:23:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327310/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY: </b>Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
-      "image": null,
-      "pubDate": "2026-12-05T18:19:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "QBTS FINAL DEADLINE: ROSEN, A LEADING NATIONAL FIRM, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - QBTS",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327254/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY:</b> Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/qbts-final-deadline-rosen-a-leading-national-firm-encourages-dwave-quantum-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-qbts-1036822293",
-      "image": null,
-      "pubDate": "2026-12-05T18:10:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
-      "desc": "",
-      "link": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
-      "image": null,
-      "pubDate": "2026-12-05T18:04:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "desc": "“She had unmonitored access to their entire estate but denied taking anything.”",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-88187690",
-      "pubDate": "2026-12-05T18:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Innodata Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - INOD",
-      "desc": "<img src=\"https://api.newsfilecorp.com/newsinfo/327074/208\" id=\"208\" width=\"2\" height=\"2\" style=\"width: 1px; height: 1px;border: 0px solid;\">New York, New York--(Newsfile Corp. - December 5, 2026) - <b>WHY: </b>Rosen Law",
-      "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-innodata-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-inod-1036827002",
-      "image": null,
-      "pubDate": "2026-12-05T17:58:00+00:00",
-      "source": "Business Insider"
-    },
-    {
-      "title": "Anthropic, OpenAI to speed up migration to post-quantum cryptography",
-      "desc": "",
-      "link": "https://seekingalpha.com/news/4679772-anthropic-openai-ready-post-quantum-cryptography?utm_source=businessinsider&utm_medium=referral&feed_item_type=news",
-      "image": null,
-      "pubDate": "2026-12-05T17:52:57+00:00",
-      "source": "Business Insider"
-    },
-    {
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "desc": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
       "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
       "image": null,
       "pubDate": "2026-12-05T16:58:33+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "desc": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-50910665",
-      "pubDate": "2026-12-05T16:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-      "desc": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
-      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-35031093",
-      "pubDate": "2026-12-05T16:16:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-      "desc": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-67672307",
-      "pubDate": "2026-12-05T16:01:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-      "desc": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
-      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "image": null,
-      "pubDate": "2026-12-05T15:23:35+00:00",
       "source": "CNBC Markets"
     },
     {
@@ -659,19 +667,11 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "desc": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+      "desc": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
+      "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
       "image": null,
-      "pubDate": "2026-12-04T22:49:18+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-      "desc": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-      "link": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-      "image": null,
-      "pubDate": "2026-12-04T21:24:04+00:00",
+      "pubDate": "2026-12-05T00:09:30+00:00",
       "source": "CNBC Markets"
     }
   ]
