@@ -726,3 +726,9 @@ DESCRIPTIONS['taiwan-crypto-consumer-rules-exchanges-stablecoins-2026'] = 'The p
 DESCRIPTIONS['ai-cyberattacks-global-banks-financial-security-costs-2026'] = 'AI-enabled cyber threats, third-party dependencies and post-quantum migration are raising banks’ security costs and operational risks.'
 DESCRIPTIONS['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'] = 'Nvidia’s late 10-Q follows disclosed material weaknesses in financial controls, withdrawn prior assessments and a review of Taiwan shipments.'
 DESCRIPTIONS['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026'] = 'Bitcoin’s fall below $42,000 followed warnings about cryptographic security. The AI and quantum risks are distinct, with no confirmed breach.'
+
+
+# Reviewed December 6, 2026: three-article package SEO titles.
+TITLES['wall-street-23-5-trading-launch-december-2026'] = 'Wall Street 23/5 Trading: Liquidity Test'
+TITLES['sk-hynix-custom-ai-memory-global-strategy-december-2026'] = 'SK hynix Pivots to Custom AI Memory for Big Tech'
+TITLES['ncua-genius-act-stablecoin-final-rule-december-2026'] = 'NCUA Advances GENIUS Act Stablecoin Rule'
