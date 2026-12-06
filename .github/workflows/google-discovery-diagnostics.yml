@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/google-discovery-diagnostics.yml', 'scripts/refresh_sitemap.py', 'scripts/verify_site.py', 'sitemap.xml', 'credit-agricole-banco-bpm-merger-proposal-european-banks-rally-november-9.html', 'ai-cyberattacks-global-banks-financial-security-costs-2026.html', 'nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026.html', 'bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026.html']
+    paths: ['.github/workflows/google-discovery-diagnostics.yml', 'scripts/refresh_sitemap.py', 'scripts/verify_site.py', 'sitemap.xml', 'wall-street-23-5-trading-launch-december-2026.html', 'sk-hynix-custom-ai-memory-global-strategy-december-2026.html', 'ncua-genius-act-stablecoin-final-rule-december-2026.html']
 permissions:
   contents: read
 jobs:
@@ -97,9 +97,9 @@ jobs:
           },sort_keys=True),flush=True)
           # Verify the latest three editorial pages independently, not only the archive sample.
           new_paths = [
-              "ai-cyberattacks-global-banks-financial-security-costs-2026.html",
-              "nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026.html",
-              "bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026.html",
+              "wall-street-23-5-trading-launch-december-2026.html",
+              "sk-hynix-custom-ai-memory-global-strategy-december-2026.html",
+              "ncua-genius-act-stablecoin-final-rule-december-2026.html",
           ]
           sitemap_set = set(urls)
           for path in new_paths:
