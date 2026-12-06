@@ -1148,3 +1148,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026'] = ['nvidia-internal-probe-huang-foreign-intelligence-november-9', 'jensen-huang-signals-return-to-nvidia-leadership-crisis-november-17-2026', 'nvidia-h200-china-procurement-export-controls-november-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026')
 RELATED['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026'] = ['ethereum-ethlabs-drops-quick-slots-quantum-security-2027', 'bitcoin-core-node-crash-security-fixes-october-2026', 'crypto-liquidation-leverage-explained']
+
+# Approved ZIP auto-publication
+RELATED['wall-street-23-5-trading-launch-december-2026'] = ['robinhood-business-model-revenue-streams', 'etf-creation-redemption-mechanism', 'sp500-narrow-rally-earnings-test-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('sk-hynix-custom-ai-memory-global-strategy-december-2026')
+RELATED['sk-hynix-custom-ai-memory-global-strategy-december-2026'] = ['sk-hynix-q3-2026-ai-memory-profit', 'tsmc-q3-2026-ai-chip-demand', 'ai-chips-bottlenecks-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('ncua-genius-act-stablecoin-final-rule-december-2026')
+RELATED['ncua-genius-act-stablecoin-final-rule-december-2026'] = ['stablecoins-explained-depeg-risk', 'occ-genius-final-stablecoin-rule-october-2026', 'occ-community-banks-stablecoin-invitation-2026']
