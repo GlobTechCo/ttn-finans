@@ -1155,3 +1155,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['sk-hynix-custom-ai-memory-global-strategy-december-2026'] = ['sk-hynix-q3-2026-ai-memory-profit', 'tsmc-q3-2026-ai-chip-demand', 'ai-chips-bottlenecks-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('ncua-genius-act-stablecoin-final-rule-december-2026')
 RELATED['ncua-genius-act-stablecoin-final-rule-december-2026'] = ['stablecoins-explained-depeg-risk', 'occ-genius-final-stablecoin-rule-october-2026', 'occ-community-banks-stablecoin-invitation-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('authentic-brands-reebok-ipo-licensing-2026')
+RELATED['authentic-brands-reebok-ipo-licensing-2026'] = ['ipo-process-explained', 'secondary-stock-offerings-dilution-explained', 'market-cap-explained']
+GROUPS.setdefault('Technology policy, security and platforms', []).append('apple-app-store-ai-agents-discussions-2026')
+RELATED['apple-app-store-ai-agents-discussions-2026'] = ['apple-homeview-siri-ai-2026', 'apple-intelligence-china-alibaba-qwen-october-2026', 'cognition-78-billion-valuation-economics-ai-coding-agents-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-rebound-47000-etf-flows-december-6-2026')
+RELATED['bitcoin-rebound-47000-etf-flows-december-6-2026'] = ['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026', 'bitcoin-etf-institutional-adoption', 'crypto-liquidation-leverage-explained']
