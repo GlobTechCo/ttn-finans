@@ -39,6 +39,7 @@ def ensure_footer_year_marker(footer_html):
 # Preserve established instruments; identify broker CFDs and quote currencies.
 INSTRUMENTS = {
     'KRX:373220': ('KRX:373220', 'LG Energy Solution · Korea Exchange'),
+    'GM': ('NYSE:GM', 'General Motors · NYSE'),
     'NDAQ': ('NASDAQ:NDAQ', 'Nasdaq Inc. · Nasdaq'),
     'CBOE': ('CBOE:CBOE', 'Cboe Global Markets · Cboe'),
     'UBL': ('PSX:UBL', 'United Bank Limited · Pakistan Stock Exchange'),
@@ -248,10 +249,10 @@ def network_only_mention(label, copy):
     return True
 
 SUBJECT_TICKERS = {
-    'lg-energy-solution-cyberattack-battery-production-december-2026': ['KRX:373220'],
+    'lg-energy-solution-cyberattack-battery-production-december-2026': ['KRX:373220', 'TSLA', 'GM'],
     'hanwha-securitize-etf-tokenization-december-2026': [],
     'wall-street-23-5-trading-launch-december-2026': ['NDAQ', 'ICE', 'CBOE'],
-    'sk-hynix-custom-ai-memory-global-strategy-december-2026': ['KRX:000660', 'TSM'],
+    'sk-hynix-custom-ai-memory-global-strategy-december-2026': ['KRX:000660', 'TSM', 'MSFT', 'GOOGL', 'AMZN', 'NVDA'],
     # The instrument row must represent the subject of the story, not every
     # asset mentioned in a comparison or a linked headline.
     'entain-australia-austrac-185-million-aml-settlement-2026': ['ENT'],
