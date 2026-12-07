@@ -606,6 +606,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/asian-stocks-kospi-nikkei-oil-us-cpi-november-10-2026.html"
     },
     {
+      "page": "asian-stocks-nvidia-central-bank-decisions-december-2026.html",
+      "source": "assets/editorial/asian-stocks-nvidia-central-bank-decisions-december-2026-cover.webp",
+      "image": "assets/social/asian-stocks-nvidia-central-bank-decisions-december-2026-cover-2f1b5783dd20.webp",
+      "sha256": "2f1b5783dd20f6979c542358df1247ee791a9ca6877520018a0f27cfcbf3a1c1",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 920112,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/asian-stocks-nvidia-central-bank-decisions-december-2026.html"
+    },
+    {
       "page": "asml-q3-2026-ai-demand.html",
       "source": "assets/editorial/asml-q3-2026-ai-demand.webp",
       "image": "assets/social/asml-q3-2026-ai-demand-5f970f2da30b.webp",
@@ -2905,6 +2916,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/guidewire-hyperexponential-ai-acquisition-2026.html"
     },
     {
+      "page": "hanwha-securitize-etf-tokenization-december-2026.html",
+      "source": "assets/editorial/hanwha-securitize-etf-tokenization-december-2026-cover.webp",
+      "image": "assets/social/hanwha-securitize-etf-tokenization-december-2026-cover-0d1f8500844b.webp",
+      "sha256": "0d1f8500844b0ad406f37bf5a72b6c399eac80abe6f4e607186b9b8db4327665",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 365800,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/hanwha-securitize-etf-tokenization-december-2026.html"
+    },
+    {
       "page": "helsing-clarity-military-ai-platform-palantir-november-2026.html",
       "source": "assets/editorial/helsing-clarity-military-ai-platform-palantir-november-2026-cover.webp",
       "image": "assets/social/helsing-clarity-military-ai-platform-palantir-november-2026-cover-39e13fb5c871.webp",
@@ -3343,6 +3365,17 @@
       "bytes": 120976,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/lagarde-early-departure-ecb-february-2027.html"
+    },
+    {
+      "page": "lg-energy-solution-cyberattack-battery-production-december-2026.html",
+      "source": "assets/editorial/lg-energy-solution-cyberattack-battery-production-december-2026-cover.webp",
+      "image": "assets/social/lg-energy-solution-cyberattack-battery-production-december-2026-cover-77dc8766b75c.webp",
+      "sha256": "77dc8766b75cfa222d785965f491e7044122f95522ff0ace027644c70bef7a99",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 608484,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/lg-energy-solution-cyberattack-battery-production-december-2026.html"
     },
     {
       "page": "lloyds-q3-2026-profit-deposit-competition.html",

@@ -1163,3 +1163,10 @@ GROUPS.setdefault('Technology policy, security and platforms', []).append('apple
 RELATED['apple-app-store-ai-agents-discussions-2026'] = ['apple-homeview-siri-ai-2026', 'apple-intelligence-china-alibaba-qwen-october-2026', 'cognition-78-billion-valuation-economics-ai-coding-agents-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-rebound-47000-etf-flows-december-6-2026')
 RELATED['bitcoin-rebound-47000-etf-flows-december-6-2026'] = ['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026', 'bitcoin-etf-institutional-adoption', 'crypto-liquidation-leverage-explained']
+
+# Approved ZIP auto-publication
+RELATED['asian-stocks-nvidia-central-bank-decisions-december-2026'] = ['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026', 'us-dollar-21-month-high-fed-rate-expectations-december-2026', 'fed-ai-financial-stability-data-center-debt-november-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('lg-energy-solution-cyberattack-battery-production-december-2026')
+RELATED['lg-energy-solution-cyberattack-battery-production-december-2026'] = ['ai-cyberattacks-global-banks-financial-security-costs-2026', 'microsoft-365-outage-shared-cloud-infrastructure-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('hanwha-securitize-etf-tokenization-december-2026')
+RELATED['hanwha-securitize-etf-tokenization-december-2026'] = ['payward-xstocks-tokenized-uk-eu-equities-november-2026', 'dbs-jpmorgan-tokenised-deposit-cross-border-transfers-2026']
