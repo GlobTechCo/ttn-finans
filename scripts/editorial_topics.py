@@ -1170,3 +1170,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['lg-energy-solution-cyberattack-battery-production-december-2026'] = ['ai-cyberattacks-global-banks-financial-security-costs-2026', 'microsoft-365-outage-shared-cloud-infrastructure-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('hanwha-securitize-etf-tokenization-december-2026')
 RELATED['hanwha-securitize-etf-tokenization-december-2026'] = ['payward-xstocks-tokenized-uk-eu-equities-november-2026', 'dbs-jpmorgan-tokenised-deposit-cross-border-transfers-2026']
+
+# Approved ZIP auto-publication
+RELATED['eu-merger-guidelines-industrial-competitiveness-december-2026'] = ['authentic-brands-reebok-ipo-licensing-2026', 'wall-street-23-5-trading-launch-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('tesla-spacex-merger-talks-collapse-december-2026')
+RELATED['tesla-spacex-merger-talks-collapse-december-2026'] = ['spacex-80000-cell-sites-wireless-talks-2026', 'lg-energy-solution-cyberattack-battery-production-december-2026', 'sk-hynix-custom-ai-memory-global-strategy-december-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('uk-tokenised-securities-sandbox-2032-december-2026')
+RELATED['uk-tokenised-securities-sandbox-2032-december-2026'] = ['hanwha-securitize-etf-tokenization-december-2026', 'dbs-jpmorgan-tokenised-deposit-cross-border-transfers-2026']
