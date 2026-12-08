@@ -1184,3 +1184,12 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['auras-technology-revenue-ai-liquid-cooling-december-2026'] = ['nvidia-dsx-europe-power-cooling-october-2026', 'ai-data-center-electricity-demand-2026', 'samsung-ai-data-center-infrastructure-expansion-november-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-post-quantum-security-upgrade-december-2026')
 RELATED['bitcoin-post-quantum-security-upgrade-december-2026'] = ['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026', 'bitcoin-core-node-crash-security-fixes-october-2026', 'electrum-483-bitcoin-wallet-security-update-2026']
+
+# Approved ZIP auto-publication
+RELATED['autozone-q1-2027-profit-repair-demand'] = ['toyota-q2-fy2027-profit-forecast-buyback-2026', 'retailer-earnings-consumer-bellwether-explained', 'stock-buybacks-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-stock-selloff-ai-investment-valuation-2026')
+RELATED['nvidia-stock-selloff-ai-investment-valuation-2026'] = ['nvidia-delays-quarterly-filing-material-weaknesses-financial-controls-2026', 'microsoft-q1-2027-azure-cash-flow-ai-spending', 'sp-global-ai-debt-visibility-hyperscalers-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('tether-ethena-digital-dollar-defi-business-models-2026')
+RELATED['tether-ethena-digital-dollar-defi-business-models-2026'] = ['stablecoins-explained-depeg-risk', 'tether-mdk-mining-industry-backing-october-2026', 'payward-aave-token-stake-secondary-market-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('qivalis-37-european-banks-euro-stablecoin-launch-2026')
+RELATED['qivalis-37-european-banks-euro-stablecoin-launch-2026'] = ['stablecoins-explained-depeg-risk', 'usdc-eu-significant-emt-eba-supervision-november-2026', 'uk-tokenised-securities-sandbox-2032-december-2026']
