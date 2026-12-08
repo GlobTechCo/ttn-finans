@@ -1177,3 +1177,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['tesla-spacex-merger-talks-collapse-december-2026'] = ['spacex-80000-cell-sites-wireless-talks-2026', 'lg-energy-solution-cyberattack-battery-production-december-2026', 'sk-hynix-custom-ai-memory-global-strategy-december-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('uk-tokenised-securities-sandbox-2032-december-2026')
 RELATED['uk-tokenised-securities-sandbox-2032-december-2026'] = ['hanwha-securitize-etf-tokenization-december-2026', 'dbs-jpmorgan-tokenised-deposit-cross-border-transfers-2026']
+
+# Approved ZIP auto-publication
+RELATED['australia-rba-interest-rate-decision-december-2026'] = ['rba-november-2026-rate-hike-485', 'second-round-inflation-effects-explained', 'eur-usd-rate-differential-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('auras-technology-revenue-ai-liquid-cooling-december-2026')
+RELATED['auras-technology-revenue-ai-liquid-cooling-december-2026'] = ['nvidia-dsx-europe-power-cooling-october-2026', 'ai-data-center-electricity-demand-2026', 'samsung-ai-data-center-infrastructure-expansion-november-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-post-quantum-security-upgrade-december-2026')
+RELATED['bitcoin-post-quantum-security-upgrade-december-2026'] = ['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2026', 'bitcoin-core-node-crash-security-fixes-october-2026', 'electrum-483-bitcoin-wallet-security-update-2026']
