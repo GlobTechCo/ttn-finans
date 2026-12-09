@@ -1193,3 +1193,10 @@ GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('tether
 RELATED['tether-ethena-digital-dollar-defi-business-models-2026'] = ['stablecoins-explained-depeg-risk', 'tether-mdk-mining-industry-backing-october-2026', 'payward-aave-token-stake-secondary-market-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('qivalis-37-european-banks-euro-stablecoin-launch-2026')
 RELATED['qivalis-37-european-banks-euro-stablecoin-launch-2026'] = ['stablecoins-explained-depeg-risk', 'usdc-eu-significant-emt-eba-supervision-november-2026', 'uk-tokenised-securities-sandbox-2032-december-2026']
+
+# Approved ZIP auto-publication
+RELATED['samsung-modexus-14-5-billion-acquisition-2026'] = ['samsung-ai-data-center-infrastructure-expansion-november-2026', 'ai-chips-bottlenecks-2026', 'auras-technology-revenue-ai-liquid-cooling-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('synopsys-q4-2026-earnings-ai-chip-design')
+RELATED['synopsys-q4-2026-earnings-ai-chip-design'] = ['ai-chips-bottlenecks-2026', 'samsung-ai-data-center-infrastructure-expansion-november-2026', 'auras-technology-revenue-ai-liquid-cooling-december-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('sec-crypto-custody-broker-dealer-rules-2026')
+RELATED['sec-crypto-custody-broker-dealer-rules-2026'] = ['deutsche-bank-digital-asset-custody-paying-clients-november-2026', 'dtcc-tokenization-service-live-october-2026', 'bitgo-global-markets-institutional-financing-derivatives-2026']
