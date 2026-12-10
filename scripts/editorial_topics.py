@@ -1208,3 +1208,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['tsmc-november-2026-revenue-63-percent'] = ['tsmc-q3-2026-ai-chip-demand', 'ai-chips-bottlenecks-2026', 'synopsys-q4-2026-earnings-ai-chip-design']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('coinbase-paypal-crypto-quantum-security-roadmaps-december-2026')
 RELATED['coinbase-paypal-crypto-quantum-security-roadmaps-december-2026'] = ['bitcoin-post-quantum-security-upgrade-december-2026', 'ethereum-ethlabs-drops-quick-slots-quantum-security-2027', 'sec-crypto-custody-broker-dealer-rules-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Central banks and currencies', []).append('us-november-cpi-gasoline-core-december-2026')
+RELATED['us-november-cpi-gasoline-core-december-2026'] = ['cpi-inflation-explained', 'us-october-cpi-0-4-core-0-3-treasury-yields-november-10-2026', 'fed-policy-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nscale-monarch-anthropic-financing-pause-2026')
+RELATED['nscale-monarch-anthropic-financing-pause-2026'] = ['ai-data-center-boom-power-delivery-debt-2026', 'ai-data-center-electricity-demand-2026', 'microsoft-nscale-texas-expansion-option-ai-capacity-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('eu-digital-euro-offline-payments-agreement-2026')
+RELATED['eu-digital-euro-offline-payments-agreement-2026'] = ['stablecoins-explained-depeg-risk', 'polygon-solana-stablecoin-bank-payments-2026']
