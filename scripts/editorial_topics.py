@@ -1200,3 +1200,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['synopsys-q4-2026-earnings-ai-chip-design'] = ['ai-chips-bottlenecks-2026', 'samsung-ai-data-center-infrastructure-expansion-november-2026', 'auras-technology-revenue-ai-liquid-cooling-december-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('sec-crypto-custody-broker-dealer-rules-2026')
 RELATED['sec-crypto-custody-broker-dealer-rules-2026'] = ['deutsche-bank-digital-asset-custody-paying-clients-november-2026', 'dtcc-tokenization-service-live-october-2026', 'bitgo-global-markets-institutional-financing-derivatives-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Central banks and currencies', []).append('swiss-national-bank-zero-rate-inflation-december-2026')
+RELATED['swiss-national-bank-zero-rate-inflation-december-2026'] = ['us-dollar-21-month-high-fed-rate-expectations-december-2026', 'central-bank-policy-divergence-explained', 'currency-intervention-explained']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('tsmc-november-2026-revenue-63-percent')
+RELATED['tsmc-november-2026-revenue-63-percent'] = ['tsmc-q3-2026-ai-chip-demand', 'ai-chips-bottlenecks-2026', 'synopsys-q4-2026-earnings-ai-chip-design']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('coinbase-paypal-crypto-quantum-security-roadmaps-december-2026')
+RELATED['coinbase-paypal-crypto-quantum-security-roadmaps-december-2026'] = ['bitcoin-post-quantum-security-upgrade-december-2026', 'ethereum-ethlabs-drops-quick-slots-quantum-security-2027', 'sec-crypto-custody-broker-dealer-rules-2026']
