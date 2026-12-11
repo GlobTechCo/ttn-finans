@@ -1216,3 +1216,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['nscale-monarch-anthropic-financing-pause-2026'] = ['ai-data-center-boom-power-delivery-debt-2026', 'ai-data-center-electricity-demand-2026', 'microsoft-nscale-texas-expansion-option-ai-capacity-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('eu-digital-euro-offline-payments-agreement-2026')
 RELATED['eu-digital-euro-offline-payments-agreement-2026'] = ['stablecoins-explained-depeg-risk', 'polygon-solana-stablecoin-bank-payments-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Central banks and currencies', []).append('uk-october-gdp-flat-services-2026')
+RELATED['uk-october-gdp-flat-services-2026'] = ['finance-bank-of-england-november-rate-decision-2026', 'uk-inflation-debt-september-2026', 'uk-retail-sales-september-2026-decline']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('anthropic-automated-ai-research-risk-update-december-2026')
+RELATED['anthropic-automated-ai-research-risk-update-december-2026'] = ['anthropic-895-billion-compute-commitments-ipo-2026', 'ai-data-center-boom-power-delivery-debt-2026', 'tech-ai-bank-of-england-ai-financing-financial-stability-risks-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('coinbase-derivatives-crypto-binary-market-makers-2026')
+RELATED['coinbase-derivatives-crypto-binary-market-makers-2026'] = ['prediction-markets-explained', 'coinbase-q3-2026-profit-investment-gains-trading', 'cftc-equity-perpetual-futures-stock-trading-2026']
