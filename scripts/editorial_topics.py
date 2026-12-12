@@ -1224,3 +1224,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['anthropic-automated-ai-research-risk-update-december-2026'] = ['anthropic-895-billion-compute-commitments-ipo-2026', 'ai-data-center-boom-power-delivery-debt-2026', 'tech-ai-bank-of-england-ai-financing-financial-stability-risks-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('coinbase-derivatives-crypto-binary-market-makers-2026')
 RELATED['coinbase-derivatives-crypto-binary-market-makers-2026'] = ['prediction-markets-explained', 'coinbase-q3-2026-profit-investment-gains-trading', 'cftc-equity-perpetual-futures-stock-trading-2026']
+
+# Approved ZIP auto-publication
+RELATED['kirkbi-legoland-merlin-acquisition-2026'] = ['mergers-acquisitions-explained', 'doordash-instacart-acquisition-agreement-2026', 'samsung-modexus-14-5-billion-acquisition-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('openai-gpt-6-3-astra-api-pricing-2026')
+RELATED['openai-gpt-6-3-astra-api-pricing-2026'] = ['sap-cheaper-ai-models-cost-per-task-2026', 'openai-google-cloud-model-garden-october-2026', 'openai-coding-agents-research-november-19-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('goldman-bitcoin-premium-income-etf-withdrawal-2026')
+RELATED['goldman-bitcoin-premium-income-etf-withdrawal-2026'] = ['bitcoin-etf-institutional-adoption', 'etf-creation-redemption-mechanism', 'franklin-stock-dividend-bitcoin-etfs-2026']

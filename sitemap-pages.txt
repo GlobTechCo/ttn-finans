@@ -566,3 +566,6 @@ https://globtechco.github.io/ttn-finans/us-november-cpi-gasoline-core-december-2
 https://globtechco.github.io/ttn-finans/anthropic-automated-ai-research-risk-update-december-2026.html
 https://globtechco.github.io/ttn-finans/coinbase-derivatives-crypto-binary-market-makers-2026.html
 https://globtechco.github.io/ttn-finans/uk-october-gdp-flat-services-2026.html
+https://globtechco.github.io/ttn-finans/goldman-bitcoin-premium-income-etf-withdrawal-2026.html
+https://globtechco.github.io/ttn-finans/kirkbi-legoland-merlin-acquisition-2026.html
+https://globtechco.github.io/ttn-finans/openai-gpt-6-3-astra-api-pricing-2026.html
