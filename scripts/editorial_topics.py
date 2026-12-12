@@ -1231,3 +1231,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['openai-gpt-6-3-astra-api-pricing-2026'] = ['sap-cheaper-ai-models-cost-per-task-2026', 'openai-google-cloud-model-garden-october-2026', 'openai-coding-agents-research-november-19-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('goldman-bitcoin-premium-income-etf-withdrawal-2026')
 RELATED['goldman-bitcoin-premium-income-etf-withdrawal-2026'] = ['bitcoin-etf-institutional-adoption', 'etf-creation-redemption-mechanism', 'franklin-stock-dividend-bitcoin-etfs-2026']
+
+# Approved ZIP auto-publication
+RELATED['us-vietnam-trade-agreement-g20-miami-2026'] = ['tariffs-who-actually-pays-explained', 'vietnam-efta-trade-agreement-signed-2026', 'canada-tariff-product-changes-october-30-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('anthropic-coreweave-nasdaq-100-reconstitution-2026')
+RELATED['anthropic-coreweave-nasdaq-100-reconstitution-2026'] = ['coreweave-q3-2026-results-ai-spending', 'anthropic-automated-ai-research-risk-update-december-2026', 'etf-creation-redemption-mechanism']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('fdic-payment-stablecoin-deposit-insurance-final-rule-2026')
+RELATED['fdic-payment-stablecoin-deposit-insurance-final-rule-2026'] = ['stablecoins-explained-depeg-risk', 'occ-genius-final-stablecoin-rule-october-2026', 'ncua-genius-act-stablecoin-final-rule-december-2026']

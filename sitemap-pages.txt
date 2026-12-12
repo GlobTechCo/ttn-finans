@@ -569,3 +569,6 @@ https://globtechco.github.io/ttn-finans/uk-october-gdp-flat-services-2026.html
 https://globtechco.github.io/ttn-finans/goldman-bitcoin-premium-income-etf-withdrawal-2026.html
 https://globtechco.github.io/ttn-finans/kirkbi-legoland-merlin-acquisition-2026.html
 https://globtechco.github.io/ttn-finans/openai-gpt-6-3-astra-api-pricing-2026.html
+https://globtechco.github.io/ttn-finans/anthropic-coreweave-nasdaq-100-reconstitution-2026.html
+https://globtechco.github.io/ttn-finans/fdic-payment-stablecoin-deposit-insurance-final-rule-2026.html
+https://globtechco.github.io/ttn-finans/us-vietnam-trade-agreement-g20-miami-2026.html
