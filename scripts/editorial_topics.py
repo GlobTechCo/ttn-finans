@@ -1245,3 +1245,8 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['micron-automotive-lpddr6-memory-samples-2026'] = ['sk-hynix-q3-2026-ai-memory-profit', 'apple-memory-margin-pressure-2026', 'sk-hynix-custom-ai-memory-global-strategy-december-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('babylon-kraken-staking-value-locked-2026')
 RELATED['babylon-kraken-staking-value-locked-2026'] = ['defi-basics-explained', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026', 'tether-ethena-digital-dollar-defi-business-models-2026']
+
+# Approved ZIP auto-publication
+RELATED['bank-of-japan-yen-december-rate-decision-2026'] = ['yen-carry-trade-explained', 'bank-of-japan-etf-sales-860-billion-yen-2026', 'fed-policy-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-vera-rubin-cloud-rental-2026')
+RELATED['nvidia-vera-rubin-cloud-rental-2026'] = ['gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'nscale-monarch-anthropic-financing-pause-2026', 'tech-ai-bank-of-england-ai-financing-financial-stability-risks-2026']

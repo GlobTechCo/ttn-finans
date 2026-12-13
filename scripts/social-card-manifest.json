@@ -804,6 +804,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/bank-of-japan-etf-sales-860-billion-yen-2026.html"
     },
     {
+      "page": "bank-of-japan-yen-december-rate-decision-2026.html",
+      "source": "assets/editorial/bank-of-japan-yen-december-rate-decision-2026-cover.webp",
+      "image": "assets/social/bank-of-japan-yen-december-rate-decision-2026-cover-447b10e6b478.webp",
+      "sha256": "447b10e6b478e202801e500608e33fa899b4ff3e355945cb0559fa1fc4820f03",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 635704,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bank-of-japan-yen-december-rate-decision-2026.html"
+    },
+    {
       "page": "barclays-q3-2026-profit-share-buyback.html",
       "source": "assets/editorial/barclays-q3-2026-profit-share-buyback-cover-v1.webp",
       "image": "assets/social/barclays-q3-2026-profit-share-buyback-cover-v1-05d032900441.webp",
@@ -4157,6 +4168,17 @@
       "bytes": 452524,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/nvidia-stock-selloff-ai-investment-valuation-2026.html"
+    },
+    {
+      "page": "nvidia-vera-rubin-cloud-rental-2026.html",
+      "source": "assets/editorial/nvidia-vera-rubin-cloud-rental-2026-cover.webp",
+      "image": "assets/social/nvidia-vera-rubin-cloud-rental-2026-cover-29b53e165216.webp",
+      "sha256": "29b53e165216f9d49e9541f74888240a84f92db2cfff1306ebda899054eb4a8f",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 386070,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/nvidia-vera-rubin-cloud-rental-2026.html"
     },
     {
       "page": "ny-fed-services-prices-october-2026.html",
