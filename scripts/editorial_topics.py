@@ -1238,3 +1238,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['anthropic-coreweave-nasdaq-100-reconstitution-2026'] = ['coreweave-q3-2026-results-ai-spending', 'anthropic-automated-ai-research-risk-update-december-2026', 'etf-creation-redemption-mechanism']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('fdic-payment-stablecoin-deposit-insurance-final-rule-2026')
 RELATED['fdic-payment-stablecoin-deposit-insurance-final-rule-2026'] = ['stablecoins-explained-depeg-risk', 'occ-genius-final-stablecoin-rule-october-2026', 'ncua-genius-act-stablecoin-final-rule-december-2026']
+
+# Approved ZIP auto-publication
+RELATED['astrazeneca-rhythm-acquisition-talks-2026'] = ['mergers-acquisitions-explained', 'kirkbi-legoland-merlin-acquisition-2026', 'doordash-instacart-acquisition-agreement-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('micron-automotive-lpddr6-memory-samples-2026')
+RELATED['micron-automotive-lpddr6-memory-samples-2026'] = ['sk-hynix-q3-2026-ai-memory-profit', 'apple-memory-margin-pressure-2026', 'sk-hynix-custom-ai-memory-global-strategy-december-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('babylon-kraken-staking-value-locked-2026')
+RELATED['babylon-kraken-staking-value-locked-2026'] = ['defi-basics-explained', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026', 'tether-ethena-digital-dollar-defi-business-models-2026']
