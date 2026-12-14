@@ -81,7 +81,13 @@ def recover_approved_dec14_package():
                 md="assets/responsive/"+slug+"-cover-960.webp"
                 raw=source.read(a["image"])
                 im=Image.open(io.BytesIO(raw)); im.load()
-                assert im.format=="WEBP" and im.width==2576 and im.height==1438, (slug,im.size)
+                assert im.format=="WEBP" and abs(im.width/im.height-16/9)<0.06, (slug,im.size)
+                if im.size != (2576,1438):
+                    from PIL import ImageOps
+                    im=ImageOps.fit(im,(2576,1438),method=Image.Resampling.LANCZOS)
+                    normalized=io.BytesIO()
+                    im.save(normalized,format="WEBP",quality=92)
+                    raw=normalized.getvalue()
                 z.writestr(cover,raw)
                 for width,path in [(480,sm),(960,md)]:
                     out=io.BytesIO()
