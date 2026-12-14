@@ -1211,6 +1211,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/bithumb-data-breach-employee-system-october-2026.html"
     },
     {
+      "page": "bitmine-ethereum-treasury.html",
+      "source": "assets/editorial/bitmine-ethereum-treasury-cover.webp",
+      "image": "assets/social/bitmine-ethereum-treasury-cover-df87d19c736b.webp",
+      "sha256": "df87d19c736b2ffeeb52f43fdbf653897503c0c53572e7ad68d717ed1daf4a9a",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 224746,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bitmine-ethereum-treasury.html"
+    },
+    {
       "page": "blacksmith-series-c-code-testing-october-2026.html",
       "source": "assets/editorial/blacksmith-series-c-code-testing-october-2026-cover-v3.webp",
       "image": "assets/social/blacksmith-series-c-code-testing-october-2026-cover-v3-22c45fb080f2.webp",
@@ -1385,6 +1396,17 @@
       "bytes": 204418,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/calculators.html"
+    },
+    {
+      "page": "canada-inflation-bank-of-canada.html",
+      "source": "assets/editorial/canada-inflation-bank-of-canada-cover.webp",
+      "image": "assets/social/canada-inflation-bank-of-canada-cover-7930e1148b7c.webp",
+      "sha256": "7930e1148b7cce33708dbb62ce20eb6795a22dff439e414e8de9e2b9c0337d31",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 897218,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/canada-inflation-bank-of-canada.html"
     },
     {
       "page": "canada-tariff-product-changes-october-30-2026.html",
@@ -1605,6 +1627,17 @@
       "bytes": 205982,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/claude-personal-finance-plaid-bank-accounts-beta-2026.html"
+    },
+    {
+      "page": "clickhouse-goldman-sachs-funding.html",
+      "source": "assets/editorial/clickhouse-goldman-sachs-funding-cover.webp",
+      "image": "assets/social/clickhouse-goldman-sachs-funding-cover-15f22ffebfe7.webp",
+      "sha256": "15f22ffebfe7ef6a562da7adb2f0b7536fd14635cc3ab724b6d5b50102bfddd0",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 607004,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/clickhouse-goldman-sachs-funding.html"
     },
     {
       "page": "coca-cola-q3-2026-volume-profit-outlook.html",

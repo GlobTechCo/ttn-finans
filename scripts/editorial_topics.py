@@ -1257,3 +1257,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['south-korea-ai-for-all-unveiling-2026'] = ['europe-sovereign-cloud-push-us-tech-dominance-2026', 'eu-leaders-ai-sovereignty-investment-competitiveness-november-2026', 'tata-communications-ai-fiber-network-india-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('matsuya-ginza-usdc-jpyc-checkout-pilot-2026')
 RELATED['matsuya-ginza-usdc-jpyc-checkout-pilot-2026'] = ['stablecoins-explained-depeg-risk', 'shinhan-sbi-yen-stablecoin-payments-october-2026', 'pnc-coinbase-usdc-corporate-payments-pilot-november-9-2026']
+
+# Approved ZIP auto-publication
+RELATED['canada-inflation-bank-of-canada'] = ['bank-of-canada-rate-hike-october-28-2026', 'cpi-inflation-explained', 'us-november-cpi-gasoline-core-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('clickhouse-goldman-sachs-funding')
+RELATED['clickhouse-goldman-sachs-funding'] = ['alibaba-ai-cloud-revenue-jumps-53-infrastructure-spending-cash-flow-november-20-2026', 'microsoft-365-outage-shared-cloud-infrastructure-2026', 'europe-sovereign-cloud-push-us-tech-dominance-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitmine-ethereum-treasury')
+RELATED['bitmine-ethereum-treasury'] = ['ether-etf-outflows-bitmine-6-million-eth-liquidations-november-10', 'babylon-kraken-staking-value-locked-2026', 'matsuya-ginza-usdc-jpyc-checkout-pilot-2026']
