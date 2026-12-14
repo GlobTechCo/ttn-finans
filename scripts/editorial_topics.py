@@ -1250,3 +1250,10 @@ RELATED['babylon-kraken-staking-value-locked-2026'] = ['defi-basics-explained', 
 RELATED['bank-of-japan-yen-december-rate-decision-2026'] = ['yen-carry-trade-explained', 'bank-of-japan-etf-sales-860-billion-yen-2026', 'fed-policy-2026']
 GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('nvidia-vera-rubin-cloud-rental-2026')
 RELATED['nvidia-vera-rubin-cloud-rental-2026'] = ['gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'nscale-monarch-anthropic-financing-pause-2026', 'tech-ai-bank-of-england-ai-financing-financial-stability-risks-2026']
+
+# Approved ZIP auto-publication
+RELATED['uk-blocks-nexfibre-netomnia-deal-2026'] = ['mergers-acquisitions-explained', 'merger-arbitrage-deal-spread-explained', 'tata-communications-ai-fiber-network-india-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('south-korea-ai-for-all-unveiling-2026')
+RELATED['south-korea-ai-for-all-unveiling-2026'] = ['europe-sovereign-cloud-push-us-tech-dominance-2026', 'eu-leaders-ai-sovereignty-investment-competitiveness-november-2026', 'tata-communications-ai-fiber-network-india-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('matsuya-ginza-usdc-jpyc-checkout-pilot-2026')
+RELATED['matsuya-ginza-usdc-jpyc-checkout-pilot-2026'] = ['stablecoins-explained-depeg-risk', 'shinhan-sbi-yen-stablecoin-payments-october-2026', 'pnc-coinbase-usdc-corporate-payments-pilot-november-9-2026']
