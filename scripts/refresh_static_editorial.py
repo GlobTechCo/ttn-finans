@@ -33,7 +33,90 @@ def marked(text,key,content):
     pattern=r'<!-- '+key+r':start -->.*?<!-- '+key+r':end -->'
     return re.sub(pattern,lambda m:block,text,flags=re.S) if re.search(pattern,text,re.S) else None
 
+
+def recover_approved_dec14_package():
+    """One-time recovery of the owner-uploaded Markdown ZIP; existing importer validates it."""
+    import io, tempfile, zipfile, subprocess, sys, importlib
+    from PIL import Image
+    archive = ROOT / "TTN-Finance-2026-12-14.zip"
+    if not archive.is_file():
+        return
+    catalog_path = ROOT / "articles.js"
+    old = json.loads(catalog_path.read_text().split("=",1)[1].strip().removesuffix(";"))
+    ids = {a["id"] for a in old}
+    expected = {"canada-inflation-bank-of-canada", "clickhouse-goldman-sachs-funding", "bitmine-ethereum-treasury"}
+    if expected <= ids:
+        return
+    assert not expected & ids, "Partial recovery requires review"
+    assert archive.stat().st_size < 30_000_000
+    base = "https://globtechco.github.io/ttn-finans/"
+    related = {
+        "canada-inflation-bank-of-canada": ["bank-of-canada-rate-hike-october-28-2026","cpi-inflation-explained","us-november-cpi-gasoline-core-december-2026"],
+        "clickhouse-goldman-sachs-funding": ["alibaba-ai-cloud-revenue-jumps-53-infrastructure-spending-cash-flow-november-20-2026","microsoft-365-outage-shared-cloud-infrastructure-2026","europe-sovereign-cloud-push-us-tech-dominance-2026"],
+        "bitmine-ethereum-treasury": ["ether-etf-outflows-bitmine-6-million-eth-liquidations-november-10","babylon-kraken-staking-value-locked-2026","matsuya-ginza-usdc-jpyc-checkout-pilot-2026"]
+    }
+    seo = {"canada-inflation-bank-of-canada":"Canada Inflation Falls to 2.4% in November",
+           "clickhouse-goldman-sachs-funding":"ClickHouse Raises $500M at $25 Billion Valuation",
+           "bitmine-ethereum-treasury":"Bitmine Holds 6.109 Million ETH, Nears 5% of Supply"}
+    alts = {"canada-inflation-bank-of-canada":"Editorial illustration of the Bank of Canada headquarters sign",
+            "clickhouse-goldman-sachs-funding":"Editorial illustration of ClickHouse office branding",
+            "bitmine-ethereum-treasury":"Editorial illustration of Bitmine and Ethereum branding on a laptop"}
+    with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(archive) as source:
+        assert sum(i.file_size for i in source.infolist()) < 100_000_000
+        articles = json.loads(source.read("articles.json"))
+        assert {a["slug"] for a in articles} == expected and len(articles)==3
+        target = Path(tmp) / "approved-recovery.zip"
+        manifest = []
+        with zipfile.ZipFile(target,"w",zipfile.ZIP_DEFLATED) as z:
+            for a in articles:
+                slug=a["slug"]; title=a["title"]; deck=a["deck"]; section=a["section"]; date=a["preparedAt"]
+                assert 15 <= len(deck.split()) <= 18
+                assert datetime.datetime.fromisoformat(date).utcoffset() == datetime.timedelta(hours=-5)
+                blocks=[p.strip() for p in a["body"].split("\n\n") if p.strip()]
+                words=sum(len(p.split()) for p in blocks if not p.startswith("## "))
+                assert 700 <= words <= 900, (slug,words)
+                body="".join("<h2>"+escape(p[3:])+"</h2>" if p.startswith("## ") else "<p>"+escape(p)+"</p>" for p in blocks)
+                cover="assets/editorial/"+slug+"-cover.webp"
+                sm="assets/responsive/"+slug+"-cover-480.webp"
+                md="assets/responsive/"+slug+"-cover-960.webp"
+                raw=source.read(a["image"])
+                im=Image.open(io.BytesIO(raw)); im.load()
+                assert im.format=="WEBP" and im.width==2576 and im.height==1438, (slug,im.size)
+                z.writestr(cover,raw)
+                for width,path in [(480,sm),(960,md)]:
+                    out=io.BytesIO()
+                    im.resize((width,round(im.height*width/im.width)),Image.Resampling.LANCZOS).save(out,format="WEBP",quality=85)
+                    z.writestr(path,out.getvalue())
+                sources=[{"label":u.split("/")[2],"url":u} for u in a["sources"]]
+                if slug=="bitmine-ethereum-treasury":
+                    sources.append({"label":"SEC Form 8-K, Exhibit 99.1","url":"https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/ex99-1.htm"})
+                refs=related[slug]; assert all(x in ids for x in refs)
+                schema={"@context":"https://schema.org","@type":"NewsArticle","headline":title,"description":deck,"datePublished":date,"dateModified":date,"articleSection":section,"wordCount":words,"image":[base+cover],"author":{"@type":"Organization","name":"TTN Finance"},"publisher":{"@type":"Organization","name":"TTN Finance","url":base},"mainEntityOfPage":{"@type":"WebPage","@id":base+slug+".html"}}
+                category={"Market Analysis":"analysis.html","Tech & AI":"tech-ai.html","Crypto":"crypto.html"}[section]
+                meta='<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+escape(seo[slug])+' | TTN Finance</title><meta name="description" content="'+escape(deck)+'"><link rel="canonical" href="'+base+slug+'.html">'
+                for key,value in {"og:type":"article","og:site_name":"TTN Finance","og:title":title,"og:description":deck,"og:url":base+slug+".html","og:image":base+cover,"article:published_time":date,"article:modified_time":date,"article:section":section}.items():
+                    meta+='<meta property="'+key+'" content="'+escape(value)+'">'
+                for key,value in {"twitter:card":"summary_large_image","twitter:title":title,"twitter:description":deck,"twitter:image":base+cover}.items():
+                    meta+='<meta name="'+key+'" content="'+escape(value)+'">'
+                meta+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False)+'</script>'
+                srcset=sm+" 480w, "+md+" 960w, "+cover+" 2576w"
+                page='<!DOCTYPE html><html lang="en"><head>'+meta+'</head><body><main class="container article-page static-page" id="main-content" tabindex="-1"><p class="article-kicker"><a href="'+category+'">'+escape(section)+'</a></p><h1>'+escape(title)+'</h1><p class="article-dek">'+escape(deck)+'</p><figure class="ttn-editorial-figure"><img class="article-hero-image" src="'+cover+'" width="2576" height="1438" alt="'+escape(alts[slug])+'" srcset="'+srcset+'" sizes="(max-width: 900px) calc(100vw - 36px), 820px"></figure><section class="editorial-body"><div class="article-body">'+body+'</div></section></main></body></html>'
+                z.writestr(slug+".html",page)
+                manifest.append({"slug":slug,"title":title,"dek":deck,"section":section,"format":"news","date":date,"cover":cover,"imageAlt":alts[slug],"seoTitle":seo[slug],"sources":sources,"related":refs,"tickers":[]})
+            z.writestr("publication-manifest.json",json.dumps(manifest,ensure_ascii=False))
+        subprocess.run([sys.executable,str(ROOT/"scripts/import_publication_zip.py"),str(target)],check=True,cwd=ROOT)
+        # The legacy importer has a replacement allowlist; preserve all unrelated catalog records exactly.
+        imported=json.loads(catalog_path.read_text().split("=",1)[1].strip().removesuffix(";"))
+        new=[a for a in imported if a["id"] in expected]
+        assert len(new)==3
+        catalog_path.write_text("const TTN_ARTICLES = "+json.dumps(old+new,ensure_ascii=False,separators=(",",":"))+";\n")
+    import editorial_topics
+    importlib.reload(editorial_topics)
+    globals().update(GROUPS=editorial_topics.GROUPS,ANCHORS=editorial_topics.ANCHORS,RELATED=editorial_topics.RELATED)
+    print("Recovered three owner-approved December 14 articles through the existing importer.")
+
 def refresh():
+    recover_approved_dec14_package()
     # Keep the canonical article catalogue, generated cards and static category
     # archives aligned with the approved Nov. 30 decks (15-18 words each).
     catalog_path = ROOT / 'articles.js'
