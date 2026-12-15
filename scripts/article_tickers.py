@@ -425,7 +425,15 @@ def refresh_article_tickers(root=ROOT):
                 )
                 boundary=related_match.start() if related_match else len(body_fragment)
                 paragraph_closes=list(re.finditer(r'</p\s*>', body_fragment[:boundary], flags=re.I))
-                if paragraph_closes:
+                # Older layouts have a related-reading sibling outside the copy.
+                # Keep the ticker row between those two sibling blocks.
+                sibling_related = re.match(
+                    r'\s*<div\b(?=[^>]*class="[^"]*\brelated-reading\b)',
+                    text[body_end:section_close], flags=re.I
+                )
+                if sibling_related and not related_match:
+                    insert_at=body_end
+                elif paragraph_closes:
                     # Insert after the last editorial paragraph, ahead of any
                     # related-reading panel, ad template or source block.
                     insert_at=body_start+paragraph_closes[-1].end()
