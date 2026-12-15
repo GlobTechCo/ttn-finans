@@ -16,6 +16,36 @@ class Links(HTMLParser):
     def __init__(self):super().__init__();self.links=[]
     def handle_starttag(self,tag,attrs):
         if tag=='a':self.links.append(dict(attrs).get('href',''))
+def legacy_archive_entries(catalog):
+    """Keep published November pages accessible without rewriting their article bodies."""
+    pages = (
+        'bitcoin-reclaims-60000-weekend-rebound-november-21-2026.html',
+        'eu-budget-2028-2034-cuts-digital-tax-november-2026.html',
+        'eu-indonesia-trade-agreement-european-exporters-2026.html',
+        'sec-fake-crypto-platforms-37-million-fraud-november-2026.html',
+        'sk-hynix-mars-cxl-memory-pooling-ai-inference-2026.html',
+        'swiss-inflation-snb-second-round-effects-december-policy-2026.html',
+        'crypto-bitcoin-seven-week-losing-streak.html',
+        'market-analysis-morgan-stanley-bullish-stocks.html',
+        'tech-ai-nvidia-reinstates-jensen-huang.html',
+        'crowdstrike-zscaler-43-9-billion-cybersecurity-deal-2026.html',
+        'ecb-tokenized-securities-eurosystem-collateral-2027.html',
+        'global-banks-trading-revenue-record-301-billion-2026.html',
+    )
+    for filename in pages:
+        page = ROOT / filename
+        if page.stem in catalog or not page.is_file():
+            continue
+        source = page.read_text(encoding='utf-8')
+        if 'noindex' in source.lower():
+            continue
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', source, re.S):
+            data = json.loads(block)
+            if isinstance(data, dict) and data.get('@type') in ('Article', 'NewsArticle'):
+                yield dict(id=page.stem, title=data['headline'], section=data['articleSection'],
+                           date=data['datePublished'])
+                break
+
 def escape(value):return html.escape(str(value),quote=True)
 def replace_container(text,identity,content):
     # Cards contain nested divs, so find the matching closing div by depth.
@@ -281,6 +311,7 @@ def refresh():
         else:
             label=parsed.strftime('%b %-d, %Y')
         return f'<article class="editorial-archive-card"><a class="editorial-archive-media" href="{a["id"]}.html"><img src="{image}"{responsive} alt="{escape(a.get("imageAlt") or a["title"])}" width="640" height="360" loading="lazy" decoding="async"></a><div class="editorial-archive-content"><span class="ttn-original-badge">{escape(section)}</span><h3><a href="{a["id"]}.html">{escape(a["title"])}</a></h3><p class="editorial-dek">{escape(a["dek"])}</p><div class="editorial-meta"><span class="editorial-author">{escape(a.get("author") or "TTN Research Desk")}</span><time datetime="{escape(a["date"])}">{label}</time></div></div></article>'
+    legacy_entries = list(legacy_archive_entries(byid))
     for filename,identity,section in [('analysis.html','analysis-archive','Market Analysis'),('tech-ai.html','tech-ai-archive','Tech & AI'),('crypto.html','crypto-archive','Crypto')]:
         page=ROOT/filename;text=page.read_text();items=[a for a in latest if a['section']==section];ids={a['id'] for a in items}
         featured=[a for a in items if a.get('format') in {'news','analysis'}] if section=='Crypto' else items
@@ -288,8 +319,13 @@ def refresh():
         if section=='Crypto':
             text=replace_container(text,'crypto-explainers',''.join(card(a,'Crypto explainer') for a in [a for a in items if a.get('format')=='explainer'][:4]))
         directory='<section class="editorial-topics" aria-labelledby="browse-topics-title"><h2 id="browse-topics-title">Browse by topic</h2><p>Reporting and explainers from the full archive.</p>'
-        for topic,groupids in groups.items():
+        archive_groups = dict(groups)
+        archive_groups.setdefault('More reporting', [])
+        for topic,groupids in archive_groups.items():
             entries=sorted((byid[i] for i in groupids if i in ids),key=dates,reverse=True)
+            if topic == 'More reporting':
+                entries.extend(a for a in legacy_entries if a['section'] == section)
+                entries.sort(key=dates, reverse=True)
             if entries:
                 directory+=f'<details><summary>{escape(topic)} <span>({len(entries)})</span></summary><ul>'+''.join(f'<li><a href="{a["id"]}.html">{escape(a["title"])}</a></li>' for a in entries)+'</ul></details>'
         directory+='</section>'
