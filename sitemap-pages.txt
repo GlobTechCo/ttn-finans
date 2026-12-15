@@ -583,3 +583,6 @@ https://globtechco.github.io/ttn-finans/uk-blocks-nexfibre-netomnia-deal-2026.ht
 https://globtechco.github.io/ttn-finans/bitmine-ethereum-treasury.html
 https://globtechco.github.io/ttn-finans/canada-inflation-bank-of-canada.html
 https://globtechco.github.io/ttn-finans/clickhouse-goldman-sachs-funding.html
+https://globtechco.github.io/ttn-finans/anthropic-macquarie-sydney-data-centre-lease-2026.html
+https://globtechco.github.io/ttn-finans/dollar-central-bank-decisions-december-15-2026.html
+https://globtechco.github.io/ttn-finans/euroclear-banque-de-france-tokenised-commercial-paper-2026.html

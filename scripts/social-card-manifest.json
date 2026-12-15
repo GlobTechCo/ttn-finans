@@ -474,6 +474,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/anthropic-ipo-filing-circulated-retracted-69-billion-november-10.html"
     },
     {
+      "page": "anthropic-macquarie-sydney-data-centre-lease-2026.html",
+      "source": "assets/editorial/anthropic-macquarie-sydney-data-centre-lease-2026-cover.webp",
+      "image": "assets/social/anthropic-macquarie-sydney-data-centre-lease-2026-cover-3b89a92cb241.webp",
+      "sha256": "3b89a92cb241d5ea38596fe772b7238c855761817df8d8d2285f523c62f8c9bb",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 407458,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/anthropic-macquarie-sydney-data-centre-lease-2026.html"
+    },
+    {
       "page": "anthropic-public-benefit-fund-five-percent-shares-2026.html",
       "source": "assets/editorial/anthropic-public-benefit-fund-five-percent-shares-2026.webp",
       "image": "assets/social/anthropic-public-benefit-fund-five-percent-shares-2026-64ecc0673780.webp",
@@ -2223,6 +2234,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/dollar-19-month-high-fed-december-hike-odds-30-year-auction-november-12-2026.html"
     },
     {
+      "page": "dollar-central-bank-decisions-december-15-2026.html",
+      "source": "assets/editorial/dollar-central-bank-decisions-december-15-2026-cover.webp",
+      "image": "assets/social/dollar-central-bank-decisions-december-15-2026-cover-91ef011491ee.webp",
+      "sha256": "91ef011491ee6db3480ec490f55391863b19eb183414b67d718b2a64a2948383",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 591306,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/dollar-central-bank-decisions-december-15-2026.html"
+    },
+    {
       "page": "dollar-cost-averaging-vs-lump-sum.html",
       "source": "assets/editorial/dollar-cost-averaging-vs-lump-sum.webp",
       "image": "assets/social/dollar-cost-averaging-vs-lump-sum-9c25310acb39.webp",
@@ -2617,6 +2639,17 @@
       "bytes": 251678,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/eur-usd-rate-differential-explained.html"
+    },
+    {
+      "page": "euroclear-banque-de-france-tokenised-commercial-paper-2026.html",
+      "source": "assets/editorial/euroclear-banque-de-france-tokenised-commercial-paper-2026-cover.webp",
+      "image": "assets/social/euroclear-banque-de-france-tokenised-commercial-paper-2026-cover-21c638e359b6.webp",
+      "sha256": "21c638e359b658561d22a6c08ee4effeea67eccd6c2ff590574fb093b4e393c4",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 669872,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/euroclear-banque-de-france-tokenised-commercial-paper-2026.html"
     },
     {
       "page": "europe-chip-design-platform-525-million-startups-2026.html",

@@ -1264,3 +1264,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['clickhouse-goldman-sachs-funding'] = ['alibaba-ai-cloud-revenue-jumps-53-infrastructure-spending-cash-flow-november-20-2026', 'microsoft-365-outage-shared-cloud-infrastructure-2026', 'europe-sovereign-cloud-push-us-tech-dominance-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitmine-ethereum-treasury')
 RELATED['bitmine-ethereum-treasury'] = ['ether-etf-outflows-bitmine-6-million-eth-liquidations-november-10', 'babylon-kraken-staking-value-locked-2026', 'matsuya-ginza-usdc-jpyc-checkout-pilot-2026']
+
+# Approved ZIP auto-publication
+RELATED['dollar-central-bank-decisions-december-15-2026'] = ['us-dollar-21-month-high-fed-rate-expectations-december-2026', 'dollar-nears-20-month-high-treasury-yields-fed-rates-december-2026', 'treasury-yields-spike-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('anthropic-macquarie-sydney-data-centre-lease-2026')
+RELATED['anthropic-macquarie-sydney-data-centre-lease-2026'] = ['nscale-monarch-anthropic-financing-pause-2026', 'anthropic-895-billion-compute-commitments-ipo-2026', 'riot-anthropic-corsicana-lease-financing-rent-credits-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('euroclear-banque-de-france-tokenised-commercial-paper-2026')
+RELATED['euroclear-banque-de-france-tokenised-commercial-paper-2026'] = ['matsuya-ginza-usdc-jpyc-checkout-pilot-2026', 'stablecoins-explained-depeg-risk']
