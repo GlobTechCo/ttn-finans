@@ -586,3 +586,4 @@ https://globtechco.github.io/ttn-finans/clickhouse-goldman-sachs-funding.html
 https://globtechco.github.io/ttn-finans/anthropic-macquarie-sydney-data-centre-lease-2026.html
 https://globtechco.github.io/ttn-finans/dollar-central-bank-decisions-december-15-2026.html
 https://globtechco.github.io/ttn-finans/euroclear-banque-de-france-tokenised-commercial-paper-2026.html
+https://globtechco.github.io/ttn-finans/how-does-trading-212-make-money.html

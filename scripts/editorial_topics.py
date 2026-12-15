@@ -1271,3 +1271,6 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['anthropic-macquarie-sydney-data-centre-lease-2026'] = ['nscale-monarch-anthropic-financing-pause-2026', 'anthropic-895-billion-compute-commitments-ipo-2026', 'riot-anthropic-corsicana-lease-financing-rent-credits-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('euroclear-banque-de-france-tokenised-commercial-paper-2026')
 RELATED['euroclear-banque-de-france-tokenised-commercial-paper-2026'] = ['matsuya-ginza-usdc-jpyc-checkout-pilot-2026', 'stablecoins-explained-depeg-risk']
+
+# Approved ZIP auto-publication
+RELATED['how-does-trading-212-make-money'] = ['robinhood-business-model-revenue-streams', 'robinhood-q3-2026-crypto-revenue-profit', 'sofi-q3-2026-profit-members-guidance']
