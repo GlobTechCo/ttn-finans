@@ -258,6 +258,9 @@ def network_only_mention(label, copy):
     return True
 
 SUBJECT_TICKERS = {
+    # "Link" refers to settlement infrastructure or a hardware interconnect.
+    'ecb-tokenized-securities-eurosystem-collateral-2027': [],
+    'sk-hynix-mars-cxl-memory-pooling-ai-inference-2026': ['KRX:000660'],
     'dollar-central-bank-decisions-december-15-2026': ['TVC:DXY', 'FX:EURUSD', 'FX:USDJPY'],
     'anthropic-macquarie-sydney-data-centre-lease-2026': ['NASDAQ:ANT', 'ASX:MAQ'],
     'euroclear-banque-de-france-tokenised-commercial-paper-2026': ['EURONEXT:TTE', 'EURONEXT:ORA', 'MIL:STLAM'],
