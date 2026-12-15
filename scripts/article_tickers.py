@@ -200,6 +200,15 @@ INSTRUMENTS.update({
     'XMR': ('CRYPTO:XMRUSD', 'Monero / USD · Crypto'),
     'MSFT': ('NASDAQ:MSFT', 'Microsoft · Nasdaq'),
 })
+INSTRUMENTS.update({
+    'FX:EURUSD': ('FX:EURUSD', 'Euro / US Dollar · FXCM'),
+    'FX:USDJPY': ('FX:USDJPY', 'US Dollar / Japanese Yen · FXCM'),
+    'NASDAQ:ANT': ('NASDAQ:ANT', 'Anthropic · Nasdaq'),
+    'ASX:MAQ': ('ASX:MAQ', 'Macquarie Technology Group · ASX'),
+    'EURONEXT:TTE': ('EURONEXT:TTE', 'TotalEnergies · Euronext Paris'),
+    'EURONEXT:ORA': ('EURONEXT:ORA', 'Orange · Euronext Paris'),
+    'MIL:STLAM': ('MIL:STLAM', 'Stellantis · Euronext Milan'),
+})
 # Match actual instrument names in editorial copy, not sources, related reading,
 # the Nasdaq exchange as a company, or Dow Jones as a news publisher.
 MENTIONS = {
@@ -249,6 +258,9 @@ def network_only_mention(label, copy):
     return True
 
 SUBJECT_TICKERS = {
+    'dollar-central-bank-decisions-december-15-2026': ['TVC:DXY', 'FX:EURUSD', 'FX:USDJPY'],
+    'anthropic-macquarie-sydney-data-centre-lease-2026': ['NASDAQ:ANT', 'ASX:MAQ'],
+    'euroclear-banque-de-france-tokenised-commercial-paper-2026': ['EURONEXT:TTE', 'EURONEXT:ORA', 'MIL:STLAM'],
     'lg-energy-solution-cyberattack-battery-production-december-2026': ['KRX:373220', 'TSLA', 'GM'],
     'hanwha-securitize-etf-tokenization-december-2026': [],
     'wall-street-23-5-trading-launch-december-2026': ['NDAQ', 'ICE', 'CBOE'],
