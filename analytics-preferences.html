@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Analytics preferences | TTN Finance</title>
+<style>body{max-width:36rem;margin:10vh auto;padding:20px;font:18px/1.55 system-ui;color:#142942}button,a{font:inherit;color:#065593}button{padding:8px 14px;background:white;border:1px solid;border-radius:6px}</style>
+<main><strong>TTN Finance</strong><h1>Analytics preferences</h1><p id="status" role="status"></p><button id="toggle" hidden></button><p>This setting applies to this browser profile only. Clearing site data resets it. Your cookie consent is unchanged.</p><a href="./">Return to TTN Finance</a></main>
+<script>
+const key='ttn_finance_ga4_disabled', message=document.getElementById('status'), button=document.getElementById('toggle');
+function update(action) {
+  try {
+    if(action==='off') localStorage.setItem(key,'1');
+    if(action==='reset') localStorage.removeItem(key);
+    const off=localStorage.getItem(key)==='1';
+    message.textContent=off?'Analytics is disabled for TTN Finance in this browser.':'Analytics follows your cookie preferences.';
+    button.textContent=off?'Restore consent-based analytics':'Disable analytics in this browser';
+    button.hidden=false;
+    button.onclick=()=>update(off?'reset':'off');
+  } catch (_) {message.textContent='Browser storage unavailable. The preference could not be saved.';}
+}
+update(location.hash==='#off'?'off':'');
+if(location.hash) history.replaceState(null,'',location.pathname);
+</script></html>
