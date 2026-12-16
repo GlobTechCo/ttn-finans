@@ -1274,3 +1274,10 @@ RELATED['euroclear-banque-de-france-tokenised-commercial-paper-2026'] = ['matsuy
 
 # Approved ZIP auto-publication
 RELATED['how-does-trading-212-make-money'] = ['robinhood-business-model-revenue-streams', 'robinhood-q3-2026-crypto-revenue-profit', 'sofi-q3-2026-profit-members-guidance']
+
+# Approved ZIP auto-publication
+RELATED['uk-inflation-november-petrol-food-2026'] = ['cpi-inflation-explained', 'us-november-cpi-gasoline-core-december-2026', 'canada-inflation-bank-of-canada']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('woolworths-online-shopping-outage-christmas-2026')
+RELATED['woolworths-online-shopping-outage-christmas-2026'] = ['lg-energy-solution-cyberattack-battery-production-december-2026', 'microsoft-365-outage-shared-cloud-infrastructure-2026', 'ai-cyberattacks-global-banks-financial-security-costs-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-bstocks-byd-pop-mart-gigadevice-2026')
+RELATED['binance-bstocks-byd-pop-mart-gigadevice-2026'] = ['payward-xstocks-tokenized-uk-eu-equities-november-2026', 'nyse-four-transfer-agents-tokenized-stocks-2026']
