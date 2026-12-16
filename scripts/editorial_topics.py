@@ -1281,3 +1281,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['woolworths-online-shopping-outage-christmas-2026'] = ['lg-energy-solution-cyberattack-battery-production-december-2026', 'microsoft-365-outage-shared-cloud-infrastructure-2026', 'ai-cyberattacks-global-banks-financial-security-costs-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-bstocks-byd-pop-mart-gigadevice-2026')
 RELATED['binance-bstocks-byd-pop-mart-gigadevice-2026'] = ['payward-xstocks-tokenized-uk-eu-equities-november-2026', 'nyse-four-transfer-agents-tokenized-stocks-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('apple-micron-virginia-5g-memory-deal-2026')
+RELATED['apple-micron-virginia-5g-memory-deal-2026'] = ['apple-memory-margin-pressure-2026', 'micron-automotive-lpddr6-memory-samples-2026', 'apple-m6-macbook-pro-imac-launch-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('anthropic-nvidia-17-billion-chip-financing-talks-2026')
+RELATED['anthropic-nvidia-17-billion-chip-financing-talks-2026'] = ['nscale-monarch-anthropic-financing-pause-2026', 'nvidia-vera-rubin-cloud-rental-2026', 'anthropic-macquarie-sydney-data-centre-lease-2026']
+RELATED['us-retail-sales-november-holiday-shopping-2026'] = ['us-inflation-retail-sales-september-2026', 'us-november-cpi-gasoline-core-december-2026', 'amazon-q3-2026-holiday-outlook-aws-cash-flow']
