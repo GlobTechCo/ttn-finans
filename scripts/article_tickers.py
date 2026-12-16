@@ -106,6 +106,7 @@ INSTRUMENTS = {
     'GBTC': ('AMEX:GBTC', 'Grayscale Bitcoin Trust ETF · NYSE Arca'),
     'ARKB': ('BATS:ARKB', 'ARK 21Shares Bitcoin ETF · Cboe BZX'),
     'BITB': ('AMEX:BITB', 'Bitwise Bitcoin ETF · NYSE Arca'),
+    'ASX:WOW': ('ASX:WOW', 'Woolworths Group · ASX'),
     'NXT': ('ASX:NXT', 'NEXTDC · ASX'),
     'VWAGY': ('OTC:VWAGY', 'Volkswagen · OTC'),
     'XYZ': ('NYSE:XYZ', 'Block · NYSE'),
