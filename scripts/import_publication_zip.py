@@ -842,6 +842,17 @@ def publish(archive):
                 or dest.read_bytes() == z.read(name),
                 "Would overwrite published file: " + name,
             )
+        # Only replace records actually supplied by this validated package.
+        incoming_ids = {entry["id"] for entry in entries}
+        catalog = [a for a in catalog if a["id"] not in incoming_ids]
+        catalog.extend(entries)
+        # Refuse to write any files if a correction drops unrelated records.
+        expected_ids = existing | {item["slug"] for item in manifest}
+        merged_ids = {item["id"] for item in catalog}
+        check(merged_ids == expected_ids and len(catalog) == len(expected_ids),
+              f"Catalog mismatch: missing={sorted(expected_ids - merged_ids)}, "
+              f"unexpected={sorted(merged_ids - expected_ids)}, duplicates={len(catalog) - len(merged_ids)}")
+
         for name in names:
             if name in ("publication-manifest.json", "README-PUBLISH.txt", "GEMINI_INSTRUCTIONS.txt"):
                 continue
@@ -855,10 +866,6 @@ def publish(archive):
                 dest.write_text(relations[name[:-5] + ":validated-html"], encoding="utf-8")
             elif not dest.exists():
                 dest.write_bytes(z.read(name))
-        # Only replace records actually supplied by this validated package.
-        incoming_ids = {entry["id"] for entry in entries}
-        catalog = [a for a in catalog if a["id"] not in incoming_ids]
-        catalog.extend(entries)
         catalog_path.write_text("const TTN_ARTICLES = " + json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + ";\n")
         path = ROOT / "scripts/editorial_topics.py"
         with path.open("a") as out:

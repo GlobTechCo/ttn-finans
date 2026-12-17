@@ -24,6 +24,21 @@ def same_timestamp(left, right):
         return a == b
     return a.astimezone(timezone.utc) == b.astimezone(timezone.utc)
 
+def verify_article_coverage(docs, ids):
+    """Check published HTML independently of the generated catalog and cards."""
+    missing = []
+    for name, doc in docs.items():
+        if name.removesuffix('.html') in ids:
+            continue
+        for raw in doc.xpath('//script[@type="application/ld+json"]/text()'):
+            schema = json.loads(raw)
+            if isinstance(schema, dict) and schema.get('@type') in ('Article', 'NewsArticle', 'BlogPosting'):
+                missing.append(name)
+                break
+    if missing:
+        raise ValueError("Published article HTML missing from articles.js: " + ", ".join(sorted(missing)))
+
+
 def verify():
     articles=json.loads((ROOT/'articles.js').read_text().split('=',1)[1].strip().removesuffix(';'))
     ids={a['id'] for a in articles};assert len(ids)==len(articles)
@@ -33,6 +48,7 @@ def verify():
     assert not any('body' in a or 'sources' in a for a in cards)
     assert (ROOT/'article-cards.js').stat().st_size < (ROOT/'articles.js').stat().st_size * .3
     docs={p.name:html.fromstring(p.read_text()) for p in ROOT.glob('*.html')}
+    verify_article_coverage(docs, ids)
     inbound=defaultdict(set);broken=[];schema_count=0
     for name,doc in docs.items():
         if name.startswith('google') and not doc.xpath('//head'):continue
