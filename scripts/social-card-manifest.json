@@ -2190,6 +2190,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/deepseek-15-billion-financing-reports-october-2026.html"
     },
     {
+      "page": "deepseek-cxmt-lutnick-export-controls-2026.html",
+      "source": "assets/editorial/deepseek-cxmt-lutnick-export-controls-2026-cover.webp",
+      "image": "assets/social/deepseek-cxmt-lutnick-export-controls-2026-cover-14c4b01def01.webp",
+      "sha256": "14c4b01def0125f488f3d35aecfa27a278f49d080b01c54bfe0e1dd584c0ee72",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 260140,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/deepseek-cxmt-lutnick-export-controls-2026.html"
+    },
+    {
       "page": "defi-basics-explained.html",
       "source": "assets/editorial/defi-basics-explained.webp",
       "image": "assets/social/defi-basics-explained-c9ea34ec5570.webp",
@@ -2430,6 +2441,17 @@
       "bytes": 441112,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/ecb-ai-valuations-bond-market-financial-stability-november-2026.html"
+    },
+    {
+      "page": "ecb-deposit-rate-december-2026.html",
+      "source": "assets/editorial/ecb-deposit-rate-december-2026-cover.webp",
+      "image": "assets/social/ecb-deposit-rate-december-2026-cover-4124002337e3.webp",
+      "sha256": "4124002337e30a731b094c2d75f38e1c6a93351776ff31d51192f4a2d0d40f36",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 437282,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/ecb-deposit-rate-december-2026.html"
     },
     {
       "page": "ecb-energy-resilience-october-21-2026.html",
@@ -3618,6 +3640,17 @@
       "bytes": 250710,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026.html"
+    },
+    {
+      "page": "kraken-europe-stablecoin-rewards-2026.html",
+      "source": "assets/editorial/kraken-europe-stablecoin-rewards-2026-cover.webp",
+      "image": "assets/social/kraken-europe-stablecoin-rewards-2026-cover-de3bf1bc1d1d.webp",
+      "sha256": "de3bf1bc1d1db6d08f8b512596baa489cd2faf8698864c40ee94c3f6bd6b2232",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 228012,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/kraken-europe-stablecoin-rewards-2026.html"
     },
     {
       "page": "kraken-hyperliquid-us-perpetuals-testnet-2026.html",

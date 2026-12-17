@@ -1288,3 +1288,10 @@ RELATED['apple-micron-virginia-5g-memory-deal-2026'] = ['apple-memory-margin-pre
 GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('anthropic-nvidia-17-billion-chip-financing-talks-2026')
 RELATED['anthropic-nvidia-17-billion-chip-financing-talks-2026'] = ['nscale-monarch-anthropic-financing-pause-2026', 'nvidia-vera-rubin-cloud-rental-2026', 'anthropic-macquarie-sydney-data-centre-lease-2026']
 RELATED['us-retail-sales-november-holiday-shopping-2026'] = ['us-inflation-retail-sales-september-2026', 'us-november-cpi-gasoline-core-december-2026', 'amazon-q3-2026-holiday-outlook-aws-cash-flow']
+
+# Approved ZIP auto-publication
+RELATED['ecb-deposit-rate-december-2026'] = ['ecb-energy-resilience-october-21-2026', 'swiss-national-bank-zero-rate-inflation-december-2026', 'uk-inflation-november-petrol-food-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('deepseek-cxmt-lutnick-export-controls-2026')
+RELATED['deepseek-cxmt-lutnick-export-controls-2026'] = ['deepseek-15-billion-financing-reports-october-2026', 'gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'nvidia-china-workstation-gpu-orders-october-20-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('kraken-europe-stablecoin-rewards-2026')
+RELATED['kraken-europe-stablecoin-rewards-2026'] = ['qivalis-37-european-banks-euro-stablecoin-launch-2026', 'crypto-eba-stablecoin-defi-mica-regulatory-risks-2026', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
