@@ -596,3 +596,6 @@ https://globtechco.github.io/ttn-finans/us-retail-sales-november-holiday-shoppin
 https://globtechco.github.io/ttn-finans/deepseek-cxmt-lutnick-export-controls-2026.html
 https://globtechco.github.io/ttn-finans/ecb-deposit-rate-december-2026.html
 https://globtechco.github.io/ttn-finans/kraken-europe-stablecoin-rewards-2026.html
+https://globtechco.github.io/ttn-finans/bank-of-japan-rate-hike-yen-december-18-2026.html
+https://globtechco.github.io/ttn-finans/bitcoin-44000-us-etf-outflows-december-18-2026.html
+https://globtechco.github.io/ttn-finans/micron-shares-fall-record-q1-2027-memory-sales.html

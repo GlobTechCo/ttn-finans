@@ -1295,3 +1295,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['deepseek-cxmt-lutnick-export-controls-2026'] = ['deepseek-15-billion-financing-reports-october-2026', 'gigabyte-traces-nvidia-ai-servers-china-malaysian-shipment-2026', 'nvidia-china-workstation-gpu-orders-october-20-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('kraken-europe-stablecoin-rewards-2026')
 RELATED['kraken-europe-stablecoin-rewards-2026'] = ['qivalis-37-european-banks-euro-stablecoin-launch-2026', 'crypto-eba-stablecoin-defi-mica-regulatory-risks-2026', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('micron-shares-fall-record-q1-2027-memory-sales')
+RELATED['micron-shares-fall-record-q1-2027-memory-sales'] = ['apple-micron-virginia-5g-memory-deal-2026', 'sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-automotive-lpddr6-memory-samples-2026']
+RELATED['bank-of-japan-rate-hike-yen-december-18-2026'] = ['bank-of-japan-yen-december-rate-decision-2026', 'dollar-central-bank-decisions-december-15-2026', 'ecb-deposit-rate-december-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-44000-us-etf-outflows-december-18-2026')
+RELATED['bitcoin-44000-us-etf-outflows-december-18-2026'] = ['bitcoin-rebound-47000-etf-flows-december-6-2026', 'bitcoin-etfs-lose-1-44-billion-five-day-outflow-streak-november-2026', 'goldman-bitcoin-premium-income-etf-withdrawal-2026']

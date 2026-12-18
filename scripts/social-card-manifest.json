@@ -848,6 +848,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/bank-of-japan-etf-sales-860-billion-yen-2026.html"
     },
     {
+      "page": "bank-of-japan-rate-hike-yen-december-18-2026.html",
+      "source": "assets/editorial/bank-of-japan-rate-hike-yen-december-18-2026-cover.webp",
+      "image": "assets/social/bank-of-japan-rate-hike-yen-december-18-2026-cover-43c9c4b423b4.webp",
+      "sha256": "43c9c4b423b4ab1e417d78b66b9c285ab70ad9d9b05ddfd25a58b1f783b464f3",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 618944,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bank-of-japan-rate-hike-yen-december-18-2026.html"
+    },
+    {
       "page": "bank-of-japan-yen-december-rate-decision-2026.html",
       "source": "assets/editorial/bank-of-japan-yen-december-rate-decision-2026-cover.webp",
       "image": "assets/social/bank-of-japan-yen-december-rate-decision-2026-cover-447b10e6b478.webp",
@@ -945,6 +956,17 @@
       "bytes": 376410,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/binance-withdrawal-flows-stabilise-november-2-2026.html"
+    },
+    {
+      "page": "bitcoin-44000-us-etf-outflows-december-18-2026.html",
+      "source": "assets/editorial/bitcoin-44000-us-etf-outflows-december-18-2026-cover.webp",
+      "image": "assets/social/bitcoin-44000-us-etf-outflows-december-18-2026-cover-f07540512879.webp",
+      "sha256": "f0754051287975c35baead29c1cf4f33be15cf8317f2c893819628edfd1c0975",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 538560,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bitcoin-44000-us-etf-outflows-december-18-2026.html"
     },
     {
       "page": "bitcoin-51-percent-attack-forks-explained.html",
@@ -3959,6 +3981,17 @@
       "bytes": 265074,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/micron-automotive-lpddr6-memory-samples-2026.html"
+    },
+    {
+      "page": "micron-shares-fall-record-q1-2027-memory-sales.html",
+      "source": "assets/editorial/micron-shares-fall-record-q1-2027-memory-sales-cover.webp",
+      "image": "assets/social/micron-shares-fall-record-q1-2027-memory-sales-cover-79d8155a4283.webp",
+      "sha256": "79d8155a4283e42da2c331a8a03041935cc08e8b39b1ab87b69307175c07fa51",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 316790,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/micron-shares-fall-record-q1-2027-memory-sales.html"
     },
     {
       "page": "micron-taichung-union-agreement-october-2026.html",
