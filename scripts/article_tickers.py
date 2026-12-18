@@ -259,6 +259,7 @@ def network_only_mention(label, copy):
     return True
 
 SUBJECT_TICKERS = {
+    'bitcoin-44000-us-etf-outflows-december-18-2026': [],
     # "Link" refers to settlement infrastructure or a hardware interconnect.
     'ecb-tokenized-securities-eurosystem-collateral-2027': [],
     'sk-hynix-mars-cxl-memory-pooling-ai-inference-2026': ['KRX:000660'],
