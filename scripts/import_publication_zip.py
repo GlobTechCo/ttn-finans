@@ -335,7 +335,7 @@ def publish(archive):
                 target_article_body.append(paragraph)
             word_count = 0
             for paragraph in body_nodes[0].xpath(".//p"):
-                paragraph_text = " ".join(paragraph.itertext()).strip()
+                paragraph_text = "".join(paragraph.itertext()).strip()
                 if paragraph_text.lower() == "sources" or paragraph_text.lower().startswith("related ttn coverage:"):
                     continue
                 if "Related context:" in paragraph_text:
@@ -388,7 +388,7 @@ def publish(archive):
                 ]
                 candidates = []
                 for paragraph in body_nodes[0].xpath(".//p"):
-                    paragraph_text = " ".join(paragraph.itertext()).lower()
+                    paragraph_text = "".join(paragraph.itertext()).lower()
                     score = sum(1 for word in set(keywords) if re.search(r"\b" + re.escape(word) + r"\b", paragraph_text))
                     candidates.append((score, paragraph))
                 if candidates:
@@ -539,7 +539,7 @@ def publish(archive):
                 structured["articleSection"] = m["section"]
                 structured["wordCount"] = word_count
                 structured["datePublished"] = m["date"]
-                structured["dateModified"] = datetime.datetime.now(ZoneInfo("America/New_York")).isoformat(timespec="seconds")
+                structured["dateModified"] = modified_nodes[0].get("content")
                 return match.group(1) + json.dumps(structured, ensure_ascii=False) + match.group(3)
 
             original_html = jsonld_pattern.sub(align_section, original_html)

@@ -258,7 +258,12 @@ def network_only_mention(label, copy):
             return False
     return True
 
+INSTRUMENTS['TSE:6723'] = ('TSE:6723', 'Renesas Electronics · Tokyo Stock Exchange')
+
 SUBJECT_TICKERS = {
+    'sp-500-three-day-rally-december-19-2026': ['SP:SPX', 'Nasdaq Composite', 'DJ:DJI'],
+    'renesas-aras-software-acquisition-2026': ['TSE:6723'],
+    'tether-usdt-tezos-kava-redemption-deadline': [],
     'bitcoin-44000-us-etf-outflows-december-18-2026': [],
     # "Link" refers to settlement infrastructure or a hardware interconnect.
     'ecb-tokenized-securities-eurosystem-collateral-2027': [],
