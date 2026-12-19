@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T05:42:18.375667+00:00",
+  "generatedAt": "2026-12-19T11:05:17.358113+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -34,6 +34,182 @@
     }
   ],
   "items": [
+    {
+      "title": "Bending Spoons: Berkshire Hathaway Bought In, But I Prefer These 3 Software Compounders",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979169-bending-spoons-berkshire-hathaway-bought-in-i-prefer-3-software-compounders?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T10:50:47+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "PLTY: The Tape That Should Suit It, And Why It Doesn't",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979167-plty-the-tape-that-should-suit-it-and-why-it-doesnt?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T10:34:21+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "desc": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "image": null,
+      "pubDate": "2026-12-19T09:46:52+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "High Yields, High Quality: Positioning For 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979168-high-yields-high-quality-positioning-for-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T09:45:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "XLV Vs. XHS: Higher Margins Win Healthcare In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979165-xlv-vs-xhs-higher-margins-win-healthcare-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T09:31:16+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "QQQM: Innovation For The Long Term",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979166-qqqm-innovation-for-long-term?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T09:25:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Optical Cable Corporation FY 2026: Stellar End To The Fiscal Year; I'm More Bullish Than Before",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979161-optical-cable-corporation-fy26-stellar-end-to-the-fiscal-year-i-m-more-bullish-than-before?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T08:46:06+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "CoreWeave: Burning Cash But Borrowing Smarter",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979159-coreweave-burning-cash-but-borrowing-smarter?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T08:27:47+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBI01B_L.jpg",
+      "pubDate": "2026-12-19T08:24:38+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Understanding QQQ's Performance Through Market Cycles",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979164-understanding-qqq-performance-through-market-cycles?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T08:15:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979163-week-in-review-dec-18-2026-ai-roars-back-oil-spikes-silver-merges?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T08:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "This Santa Rally Might Be Different",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979162-santa-rally-might-be-different?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T07:55:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Scholastic: Unremarkable Operations, But Heavy Buybacks",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979156-scholastic-unremarkable-operations-but-heavy-buybacks?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T07:49:35+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM521CX_L.jpg",
+      "pubDate": "2026-12-19T07:49:18+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Sterling Infrastructure: Expect Slower Growth In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979155-sterling-infrastructure-expect-slower-growth-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T07:34:02+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Taiwan’s record AI fundraising boom faces growing risks in 2027",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/taiwans-record-ai-fundraising-boom-faces-growing-risks-in-2027-5096286",
+      "image": "https://content-media.investing.com/news/TaiwanStockExchange_800x533_L_1659429835.jpg",
+      "pubDate": "2026-12-19T07:10:56+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "TCW Flexible Income ETF Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979157-tcw-flexible-income-etf-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T07:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Alphabet: Misconstrued, Unloved, And On Sale For Christmas",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979153-alphabet-misconstrued-unloved-and-on-sale-for-christmas?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T07:01:42+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Forward Industries, Inc. 2026 Q4 - Results - Earnings Call Presentation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979158-forward-industries-inc-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T07:00:50+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "BNY Mellon New York AMT-Free Municipal Bond Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979154-bny-mellon-new-york-amt-free-municipal-bond-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T06:15:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Allspring Short-Term Municipal Bond Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979152-allspring-short-term-municipal-bond-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-19T06:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "desc": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "image": null,
+      "pubDate": "2026-12-19T06:00:01+00:00",
+      "source": "CNBC Markets"
+    },
     {
       "title": "World August Oil Production Drops",
       "desc": "",
@@ -107,156 +283,12 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "BRT Apartments' Leverage Is A Problem As Market Conditions Weaken (Downgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979142-brt-apartments-leverage-is-a-problem-as-market-conditions-weaken-downgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:59:03+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Pullback Has Given Investors Opportunity With UMB Financial",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979143-pullback-has-given-investors-opportunity-with-umb-financial?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:58:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Knife River: Balancing Growth And Profitability",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979140-knife-river-balancing-growth-and-profitability?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:55:17+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Our 2027 Outlook: Where We See The AI Trade Heading Into 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979146-our-2027-outlook-where-we-see-ai-trade-heading-into-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:51:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "AI Spending, Rising Debt And Other Potential Risks Facing Markets In The Year Ahead",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979139-ai-spending-rising-debt-other-potential-risks-facing-markets-year-ahead?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:42:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Dividend Announcements: December 5-11, 2026 (Part 2 Of 2)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979137-dividend-announcements-december-5-11-2026-part-2-of-2?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:37:17+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Dividend Announcements: December 5-11, 2026 (Part 1 Of 2)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979136-dividend-announcements-december-5-11-2026-part-1-of-2?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:34:56+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "desc": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "image": null,
       "pubDate": "2026-12-19T04:28:46+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Anheuser-Busch Is A Sell, Earnings Are Weaker Than They First Seem",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979133-anheuser-busch-is-a-sell-earnings-are-weaker-than-they-first-seem?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:28:13+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Franklin Equity Income SMA Composite Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979145-franklin-equity-income-sma-composite-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:25:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Sportradar Sold A Business, The Leagues Still Set The Price",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979131-sportradar-sold-a-business-the-leagues-still-set-the-price?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:21:45+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "ASG: Good For Diversification, But Tech Could Weigh On Performance In 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979129-asg-good-for-diversification-but-tech-could-weigh-on-performance-in-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:06:46+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "The Big Four Recession Indicators: Industrial Production",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979141-big-four-recession-indicators-industrial-production?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Kohl's: Great Valuation As Comp Sales Rebound",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979127-kohls-great-valuation-as-comp-sales-rebound?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T04:03:14+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Harbor Mid Cap Value ETF Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979138-harbor-mid-cap-value-etf-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T03:40:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tracking John Paulson's Paulson & Company Portfolio - Q3 2026 Update",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979124-tracking-john-paulsons-paulson-and-company-portfolio-q3-2026-update?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T03:37:20+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Nomura Natural Resources Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979134-nomura-natural-resources-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T03:35:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBI01B_L.jpg",
-      "pubDate": "2026-12-19T03:30:24+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "QMOM: Recent Underlivery Reinforces Skeptical Stance, Hold Maintained",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979123-qmom-recent-underlivery-reinforces-skeptical-stance-hold-maintained?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T03:27:31+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Rising Cybersecurity spending: How much does Indian IT benefit?",
@@ -329,22 +361,6 @@
       "image": "https://images.mktw.net/im-45418197",
       "pubDate": "2026-12-18T23:32:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Nvidia board consulted US national security officials before Huang’s return",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH24Y_L.jpg",
-      "pubDate": "2026-12-18T23:30:37+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "US agrees to extend Trump tariff refunds for smaller importers",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH1XK_L.jpg",
-      "pubDate": "2026-12-18T23:19:15+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -441,14 +457,6 @@
       "image": "https://images.mktw.net/im-57267185",
       "pubDate": "2026-12-18T20:47:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "desc": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "image": null,
-      "pubDate": "2026-12-18T20:06:55+00:00",
-      "source": "CNBC Markets"
     },
     {
       "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
@@ -568,14 +576,6 @@
       "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
       "image": null,
       "pubDate": "2026-12-18T13:49:13+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-      "desc": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
-      "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "image": null,
-      "pubDate": "2026-12-18T11:51:24+00:00",
       "source": "CNBC Markets"
     },
     {
