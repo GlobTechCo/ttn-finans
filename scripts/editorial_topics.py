@@ -1302,3 +1302,11 @@ RELATED['micron-shares-fall-record-q1-2027-memory-sales'] = ['apple-micron-virgi
 RELATED['bank-of-japan-rate-hike-yen-december-18-2026'] = ['bank-of-japan-yen-december-rate-decision-2026', 'dollar-central-bank-decisions-december-15-2026', 'ecb-deposit-rate-december-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-44000-us-etf-outflows-december-18-2026')
 RELATED['bitcoin-44000-us-etf-outflows-december-18-2026'] = ['bitcoin-rebound-47000-etf-flows-december-6-2026', 'bitcoin-etfs-lose-1-44-billion-five-day-outflow-streak-november-2026', 'goldman-bitcoin-premium-income-etf-withdrawal-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('sp-500-three-day-rally-december-19-2026')
+RELATED['sp-500-three-day-rally-december-19-2026'] = ['micron-shares-fall-record-q1-2027-memory-sales', 'us-retail-sales-november-holiday-shopping-2026', 'wall-street-sell-off-deepens-dow-plunges-1100-points-ai-fears-spread-november-20-2026']
+GROUPS.setdefault('Mergers and acquisitions', []).append('renesas-aras-software-acquisition-2026')
+RELATED['renesas-aras-software-acquisition-2026'] = ['synopsys-q4-2026-earnings-ai-chip-design', 'apple-micron-virginia-5g-memory-deal-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('tether-usdt-tezos-kava-redemption-deadline')
+RELATED['tether-usdt-tezos-kava-redemption-deadline'] = ['tether-ethena-digital-dollar-defi-business-models-2026', 'kraken-europe-stablecoin-rewards-2026', 'matsuya-ginza-usdc-jpyc-checkout-pilot-2026']
