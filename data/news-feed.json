@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T19:47:21.618742+00:00",
+  "generatedAt": "2026-12-19T22:36:22.506290+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,6 +35,62 @@
   ],
   "items": [
     {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "desc": "“He’s promised to pay me back in full by the end of March.”",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-73075737",
+      "pubDate": "2026-12-19T22:00:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-87755380",
+      "pubDate": "2026-12-19T22:00:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "desc": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-45418197",
+      "pubDate": "2026-12-19T21:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5096574",
+      "image": "https://content-media.investing.com/news/MoscowExchange_800x533_L_1629374452.jpg",
+      "pubDate": "2026-12-19T21:20:03+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "desc": "“I cannot get my head around spending.”",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-38260927",
+      "pubDate": "2026-12-19T20:15:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "desc": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-38168048",
+      "pubDate": "2026-12-19T20:00:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Vietjet to take 14 new planes including first A330neo jets",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
+      "image": "https://content-media.investing.com/news/LYNXMPED0C0KP_M.jpg",
+      "pubDate": "2026-12-19T19:46:57+00:00",
+      "source": "Investing.com"
+    },
+    {
       "title": "MP Materials: Priced At The Floor, With Little Paid For The Upside",
       "desc": "",
       "link": "https://seekingalpha.com/article/4979197-mp-materials-priced-at-the-floor-with-little-paid-for-the-upside?source=feed_all_articles",
@@ -47,14 +103,6 @@
       "desc": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-771629",
-      "pubDate": "2026-12-19T19:31:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-87755380",
       "pubDate": "2026-12-19T19:31:00+00:00",
       "source": "MarketWatch"
     },
@@ -227,14 +275,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "desc": "“He’s promised to pay me back in full by the end of March.”",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-73075737",
-      "pubDate": "2026-12-19T15:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Columbia Select Mid Cap Growth Fund Q3 2026 Commentary",
       "desc": "",
       "link": "https://seekingalpha.com/article/4979204-columbia-select-mid-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
@@ -251,7 +291,7 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
       "desc": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
       "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-27939126",
@@ -279,14 +319,6 @@
       "desc": "“She makes $40,000 a year, and I make close to $150,000.”",
       "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-71332581",
-      "pubDate": "2026-12-19T15:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "desc": "“I cannot get my head around spending.”",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-38260927",
       "pubDate": "2026-12-19T15:00:00+00:00",
       "source": "MarketWatch"
     },
@@ -355,27 +387,11 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "desc": "“I’m referring to banks and other institutions being cyber attacked.”",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-45418197",
-      "pubDate": "2026-12-19T14:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
       "desc": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
       "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-27886616",
       "pubDate": "2026-12-19T14:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "desc": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-34464143",
-      "pubDate": "2026-12-19T13:31:00+00:00",
       "source": "MarketWatch"
     },
     {
@@ -440,22 +456,6 @@
       "link": "https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEI5D0BM_L.jpg",
       "pubDate": "2026-12-19T11:08:08+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBI01B_L.jpg",
-      "pubDate": "2026-12-19T08:24:38+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM521CX_L.jpg",
-      "pubDate": "2026-12-19T07:49:18+00:00",
       "source": "Investing.com"
     },
     {
