@@ -1310,3 +1310,11 @@ GROUPS.setdefault('Mergers and acquisitions', []).append('renesas-aras-software-
 RELATED['renesas-aras-software-acquisition-2026'] = ['synopsys-q4-2026-earnings-ai-chip-design', 'apple-micron-virginia-5g-memory-deal-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('tether-usdt-tezos-kava-redemption-deadline')
 RELATED['tether-usdt-tezos-kava-redemption-deadline'] = ['tether-ethena-digital-dollar-defi-business-models-2026', 'kraken-europe-stablecoin-rewards-2026', 'matsuya-ginza-usdc-jpyc-checkout-pilot-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('interactive-brokers-weekend-stock-trading-2026')
+RELATED['interactive-brokers-weekend-stock-trading-2026'] = ['how-does-trading-212-make-money', 'block-trades-dark-pools-explained', 'etf-creation-redemption-mechanism']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('amazon-ai-delivery-smart-glasses-expansion-2026')
+RELATED['amazon-ai-delivery-smart-glasses-expansion-2026'] = ['amazon-q3-2026-holiday-outlook-aws-cash-flow', 'robotics-ai-factory-roi-2026', 'ai-agents-enterprise-roi-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bullish-equiniti-digital-share-bridge-sec-2026')
+RELATED['bullish-equiniti-digital-share-bridge-sec-2026'] = ['dtcc-tokenization-service-live-october-2026', 'nyse-four-transfer-agents-tokenized-stocks-2026', 'hanwha-securitize-etf-tokenization-december-2026']
