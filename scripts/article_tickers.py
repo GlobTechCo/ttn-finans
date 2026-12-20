@@ -260,7 +260,12 @@ def network_only_mention(label, copy):
 
 INSTRUMENTS['TSE:6723'] = ('TSE:6723', 'Renesas Electronics · Tokyo Stock Exchange')
 
+INSTRUMENTS['IBKR'] = ('NASDAQ:IBKR', 'Interactive Brokers Group · Nasdaq')
+
 SUBJECT_TICKERS = {
+    'interactive-brokers-weekend-stock-trading-2026': ['IBKR'],
+    'amazon-ai-delivery-smart-glasses-expansion-2026': ['AMZN'],
+    'bullish-equiniti-digital-share-bridge-sec-2026': [],
     'sp-500-three-day-rally-december-19-2026': ['SP:SPX', 'Nasdaq Composite', 'DJ:DJI'],
     'renesas-aras-software-acquisition-2026': ['TSE:6723'],
     'tether-usdt-tezos-kava-redemption-deadline': [],
