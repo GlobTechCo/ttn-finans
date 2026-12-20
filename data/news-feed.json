@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T01:26:30.060598+00:00",
+  "generatedAt": "2026-12-20T07:03:53.807395+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,27 +35,235 @@
   ],
   "items": [
     {
+      "title": "Senate confirms Trump’s CFPB choice Johnson and other nominees",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ03J_L.jpg",
+      "pubDate": "2026-12-20T06:36:20+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Paccar: Stable Position Among Peers",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979255-paccar-stable-position-among-peers?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T06:35:13+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Rockwell Automation: Robots Are The Upcoming Demand Boost But Shares Are Slightly High",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979253-rockwell-automation-robots-are-the-upcoming-demand-boost-but-shares-are-slightly-high?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T06:17:59+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Politics And The Markets 12/20/26",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975293-politics-and-the-markets-122026?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T05:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ROCY: New Active Equity Call Option Spreads ETF, Solid Income, And Track Record",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979250-rocy-new-active-equity-call-option-spreads-etf-solid-income-and-track-record?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:59:48+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "TQQQ: Buy With An Exit Rule",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979251-tqqq-buy-with-an-exit-rule?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:59:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Celldex Therapeutics: The Bull Case Starts Where Xolair Falls Short",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979246-celldex-therapeutics-the-bull-case-starts-where-xolair-falls-short?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:49:11+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Recent Price Action For Southside Bancshares Does Not Reflect Its Quality",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979247-recent-price-action-for-southside-bancshares-does-not-reflect-its-quality?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:39:20+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Penguin Solutions Scored A 36,000-GPU Deal, But Wall Street Is Still Disrespecting It",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979244-penguin-solutions-scored-36000-gpu-deal-wall-street-is-still-disrespecting-it?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:30:53+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Vaalco Energy: Opportunities Abound For The Long-Term Investor",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979242-vaalco-energy-opportunities-abound-for-the-long-term-investor?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:21:53+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "TORM: Huge Yield, But Shares Fully Priced Amid A Strong Geopolitical Backdrop (Rating Downgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979240-torm-huge-yield-but-shares-fully-priced-amid-a-strong-geopolitical-backdrop-downgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T04:17:30+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "BrandywineGLOBAL - Global Income Opportunities Fund Inc. Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979248-brandywineglobal-global-income-opportunities-fund-inc-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:40:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Invesco Rochester Limited Term New York Municipal Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979245-invesco-rochester-limited-term-new-york-municipal-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:35:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "BlackRock New York Municipal Opportunities Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979243-blackrock-new-york-municipal-opportunities-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:25:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "John Hancock Income Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979241-john-hancock-income-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:20:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM741MS_1200_L.jpg",
+      "pubDate": "2026-12-20T03:14:31+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "LMP Capital And Income Fund Inc. Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979239-lmp-capital-and-income-fund-inc-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Abrdn Global Dynamic Dividend Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979237-abrdn-global-dynamic-dividend-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Diamond Hill Securitized Total Return Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979236-diamond-hill-securitized-total-return-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T03:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Hong Kong’s IPO boom stalls as more than 600 companies await listings",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6703X_M.jpg",
+      "pubDate": "2026-12-20T02:32:32+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Champion Homes Is Doing Well In A Tough Market, But An Upgrade Is Premature",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979230-champion-homes-is-doing-well-in-a-tough-market-but-an-upgrade-is-premature?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T02:20:11+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Lazard US Equity Focus Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979234-lazard-us-equity-focus-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T02:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "The Voya GPMM ETF Series Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979233-the-voya-gpmm-etf-series-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T02:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "BDC Weekly Review: Tax-Loss Selling Weighs On BDCs",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979226-bdc-weekly-review-tax-loss-selling-weighs-on-bdcs?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T01:50:45+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "PGIM Jennison Energy Infrastructure Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979232-pgim-jennison-energy-infrastructure-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T01:50:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+      "image": "https://content-media.investing.com/news/LYNXNPEB7U0BG_M.jpg",
+      "pubDate": "2026-12-20T01:45:52+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Franklin Small-Mid Cap Growth Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979231-franklin-small-mid-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T01:45:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Société Générale: Attractively Valued Amid French Macro Risks (Upgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979225-societe-generale-attractively-valued-amid-french-macro-risks?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T01:37:56+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
       "title": "Northern International Equity Index Fund Q3 2026 Commentary",
       "desc": "",
       "link": "https://seekingalpha.com/article/4979229-northern-international-equity-index-fund-q3-2026-commentary?source=feed_all_articles",
       "image": null,
       "pubDate": "2026-12-20T01:20:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Beyond Meat: CEO Change And Workforce Reductions Unlikely To Help Enough",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979224-beyond-meat-ceo-change-and-workforce-reductions-unlikely-to-help-enough?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T01:13:58+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Janus Henderson Developed World Bond Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979228-janus-henderson-developed-world-bond-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T01:10:00+00:00",
       "source": "Seeking Alpha"
     },
     {
@@ -67,84 +275,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "Sea: Risks Are Rising, But So Is The Valuation Appeal At 9x EBITDA",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979223-sea-risks-are-rising-but-so-is-the-valuation-appeal-at-9x-ebitda?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T00:53:48+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "RDVI: A 9% Yield Without The NAV Erosion",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979221-rdvi-a-9-percent-yield-without-the-nav-erosion?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T00:43:36+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Tech’s perfect storm isn’t over: Why Yorkville is still betting on AI",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
       "image": "https://content-media.investing.com/news/moved_LYNXMPEM7H0WP_L.jpg",
       "pubDate": "2026-12-19T23:55:00+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "Sapporo Breweries Limited (SOOBF) Shareholder/Analyst Call - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979220-sapporo-breweries-limited-soobf-shareholder-analyst-call-slideshow?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:16:29+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Krystal Biotech, Inc. (KRYS) Discusses HALITE-1 Results and Next Steps for KB111 in Hailey-Hailey Disease - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979219-krystal-biotech-inc-krys-discusses-haliteminus-1-results-and-next-steps-for-kb111-in-hailey?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:15:58+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Disc Medicine, Inc. (IRON) Reviews Pipeline Data and Development Plans for Bitopertin, Selcodabart and DISC-3405 - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979218-disc-medicine-inc-iron-reviews-pipeline-data-and-development-plans-for-bitopertin-selcodabart?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:15:35+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Metro AG 2026 Q4 - Results - Earnings Call Presentation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979217-metro-ag-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:13:31+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Filana Therapeutics, Inc. (FLNA) Discusses Simufilam Phase 2 Trial for TSC-Related Epilepsy - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979216-filana-therapeutics-inc-flna-discusses-simufilam-phase-2-trial-for-tsc-related-epilepsy?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:11:07+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Arrowhead Pharmaceuticals, Inc. (ARWR) ARO-ALK7 Combination Study Data and ARO-INHBE Obesity Trial Design - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979215-arrowhead-pharmaceuticals-inc-arwr-aro-alk7-combination-study-data-and-aro-inhbe-obesity?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:10:35+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Eli Lilly and Company (LLY) Innovation Day: Incretin Pipeline, Manufacturing Expansion and Growth Strategy - Slideshow",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979214-eli-lilly-and-company-lly-innovation-day-incretin-pipeline-manufacturing-expansion-and-growth?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T23:10:14+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -219,14 +355,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "MP Materials: Priced At The Floor, With Little Paid For The Upside",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979197-mp-materials-priced-at-the-floor-with-little-paid-for-the-upside?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T19:32:55+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
       "desc": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
       "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
@@ -243,116 +371,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "What Moved Markets This Week",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979213-what-moved-markets-this-week?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T19:00:28+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
       "desc": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
       "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
       "image": null,
       "pubDate": "2026-12-19T18:19:58+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "The More Gold And Silver Crash, The More I Buy",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979188-the-more-gold-and-silver-crash-the-more-i-buy?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T18:05:20+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "UPS: Half The Pricing Power Is Fuel",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979212-ups-half-the-pricing-power-is-fuel?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T17:45:27+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979211-metas-ai-business-is-taking-shape-im-still-waiting-for-a-better-price?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T17:37:15+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "First Internet Bancorp: Profit Acceleration Makes High-Yield Baby Bonds Attractive",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4978736-first-internet-bancorp-profit-acceleration-makes-high-yield-baby-bonds-attractive?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:35:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Virtus Seix High Yield Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979210-virtus-seix-high-yield-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Invesco Rochester AMT-Free New York Municipal Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979209-invesco-rochester-amt-free-new-york-municipal-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:20:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "BlackRock Mid-Cap Value Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979208-blackrock-mid-cap-value-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:10:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Shell: Falling Oil Prices Are Masking A Stronger Business (Rating Upgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979203-shell-falling-oil-prices-are-masking-a-stronger-business-rating-upgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:07:04+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "CGGR: The Active Growth ETF That Dodged The AI Crash, Ready For 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979202-cggr-the-active-growth-etf-that-dodged-the-ai-crash-ready-for-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:04:28+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL2D0VG_L.jpg",
-      "pubDate": "2026-12-19T16:02:42+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "GDP, Jobs Data In Focus On Christmas Week",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979076-gdp-jobs-data-in-focus-on-christmas-week?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T16:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "The Gabelli Utility Trust Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979207-the-gabelli-utility-trust-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-19T15:55:00+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
@@ -395,22 +419,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Fire breaks out at Safran Aerospace plant in high-risk French industrial zone",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/fire-breaks-out-at-safran-aerospace-plant-in-highrisk-french-industrial-zone-5096510",
-      "image": "https://content-media.investing.com/news/LYNXNPEC410J7_M.jpg",
-      "pubDate": "2026-12-19T14:54:00+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chile regulator seeks 30-day halt at Anglo American copper mine",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEK7J02V_L.jpg",
-      "pubDate": "2026-12-19T14:33:35+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
       "desc": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
       "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
@@ -441,14 +449,6 @@
       "image": null,
       "pubDate": "2026-12-19T13:00:01+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
-      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH119_L.jpg",
-      "pubDate": "2026-12-19T12:30:22+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
