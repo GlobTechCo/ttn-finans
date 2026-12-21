@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:59:55.043055+00:00",
+  "generatedAt": "2026-12-21T00:22:05.957891+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,12 +35,84 @@
   ],
   "items": [
     {
-      "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
-      "desc": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
+      "title": "Fidelity Freedom Retirement Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979306-fidelity-freedom-retirement-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-21T00:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+      "desc": "There are meaningless technical indicators, and there are meaningful ones.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+      "image": null,
+      "pubDate": "2026-12-20T23:45:53+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "OpenAI halts experimental AI model after agents develop their own goals",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/openai-halts-experimental-ai-model-after-agents-develop-their-own-goals-5097322",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6L16G_L.jpg",
+      "pubDate": "2026-12-20T23:42:40+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+      "image": "https://content-media.investing.com/trkd-images/LYNXNPEMBH0P1_L.jpg",
+      "pubDate": "2026-12-20T23:00:22+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "desc": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
       "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "image": null,
-      "pubDate": "2026-12-20T20:45:23+00:00",
+      "pubDate": "2026-12-20T22:39:30+00:00",
       "source": "CNBC Markets"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
+      "pubDate": "2026-12-20T22:36:24+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SPHQ: Dinged By Financials Fall Lately, AI Matters",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979304-sphq-dinged-by-financials-fall-lately-ai-matters?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T21:50:23+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "SpaceX postpones Starship test flight over launchpad glitch",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0FA_L.jpg",
+      "pubDate": "2026-12-20T21:42:19+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+      "image": "https://content-media.investing.com/news/LYNXNPEC1112Z_M.jpg",
+      "pubDate": "2026-12-20T21:20:03+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "S&P 500: The Last Rally Before The Fed Breaks The Market (Technical Analysis)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979280-s-and-p500-the-last-rally-before-the-fed-breaks-the-market?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-20T21:00:00+00:00",
+      "source": "Seeking Alpha"
     },
     {
       "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -49,14 +121,6 @@
       "image": null,
       "pubDate": "2026-12-20T20:06:14+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ0EF_L.jpg",
-      "pubDate": "2026-12-20T20:00:26+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
@@ -347,38 +411,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Nvidia: At 8.3x Multiple, This Is Opportunity Of A Lifetime",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979261-nvidia-at-8-3x-multiple-this-is-opportunity-of-a-lifetime?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T14:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Micron: Why I Welcome Its Rivals' HBM Expansion",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979268-micron-i-welcome-its-rivals-hbm-expansion?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T14:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "This December Rally Has One Major Problem",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979285-this-december-rally-has-one-major-problem?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-20T14:19:40+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Is Wall Street too bullish for 2027?",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
-      "image": "https://content-media.investing.com/news/LYNXMPEM5L0YH_1200_L.jpg",
-      "pubDate": "2026-12-20T14:01:42+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
       "desc": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
       "link": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
@@ -451,36 +483,12 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 1.29%",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
-      "image": "https://content-media.investing.com/news/LYNXNPED9015J_M.jpg",
-      "pubDate": "2026-12-20T12:45:04+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "New Berkshire buys push its Delta stake above 10%",
       "desc": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
       "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
       "image": null,
       "pubDate": "2026-12-20T12:30:21+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "OpenAI faces harsher demands from lenders, FT reports",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBJ05U_L.jpg",
-      "pubDate": "2026-12-20T12:06:23+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chinese AI hacking tool fuels surge in attacks on global banks - WSJ",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/chinese-ai-hacking-tool-fuels-surge-in-attacks-on-global-banks--wsj-5096982",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEMB80TO_L.jpg",
-      "pubDate": "2026-12-20T11:01:29+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -515,6 +523,14 @@
       "source": "MarketWatch"
     },
     {
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "desc": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "image": null,
+      "pubDate": "2026-12-19T15:30:01+00:00",
+      "source": "CNBC Markets"
+    },
+    {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "desc": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
       "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
@@ -531,9 +547,25 @@
       "source": "CNBC Markets"
     },
     {
+      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "desc": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "image": null,
+      "pubDate": "2026-12-19T13:10:02+00:00",
+      "source": "CNBC Markets"
+    },
+    {
       "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
       "desc": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
       "link": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "image": null,
+      "pubDate": "2026-12-19T13:00:01+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "desc": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "link": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
       "image": null,
       "pubDate": "2026-12-19T13:00:01+00:00",
       "source": "CNBC Markets"
@@ -560,38 +592,6 @@
       "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "image": null,
       "pubDate": "2026-12-19T04:28:46+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-      "desc": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-      "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-      "image": null,
-      "pubDate": "2026-12-18T23:14:06+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "desc": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "image": null,
-      "pubDate": "2026-12-18T22:13:40+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "desc": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "image": null,
-      "pubDate": "2026-12-18T21:27:34+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-      "desc": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "image": null,
-      "pubDate": "2026-12-18T21:26:06+00:00",
       "source": "CNBC Markets"
     }
   ]
