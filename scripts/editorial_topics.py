@@ -1325,3 +1325,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['cva-innovation-hong-kong-ipo-2026'] = ['micron-automotive-lpddr6-memory-samples-2026', 'china-embodied-ai-robotics-13-billion-investment-2026', 'synopsys-q4-2026-earnings-ai-chip-design']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-weekend-reversal-december-21-2026')
 RELATED['bitcoin-weekend-reversal-december-21-2026'] = ['bitcoin-44000-us-etf-outflows-december-18-2026', 'bitcoin-rebound-47000-etf-flows-december-6-2026', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+
+# Approved ZIP auto-publication
+RELATED['dupont-nelipak-medical-packaging-acquisition-2026'] = ['merger-arbitrage-deal-spread-explained', 'free-cash-flow-explained', 'astrazeneca-rhythm-acquisition-talks-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('trane-baltimore-aircoil-ai-data-center-cooling-2026')
+RELATED['trane-baltimore-aircoil-ai-data-center-cooling-2026'] = ['auras-technology-revenue-ai-liquid-cooling-december-2026', 'ai-data-center-boom-power-delivery-debt-2026', 'nvidia-dsx-europe-power-cooling-october-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('ice-futures-us-usdc-crypto-margin-collateral-2026')
+RELATED['ice-futures-us-usdc-crypto-margin-collateral-2026'] = ['dbs-circle-24-7-usdc-institutional-access-asia-november-18-2026', 'coinbase-derivatives-crypto-binary-market-makers-2026', 'circle-usdc-revenue-sharing-stablecoin-competition-2026']

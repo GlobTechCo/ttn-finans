@@ -608,3 +608,6 @@ https://globtechco.github.io/ttn-finans/interactive-brokers-weekend-stock-tradin
 https://globtechco.github.io/ttn-finans/bitcoin-weekend-reversal-december-21-2026.html
 https://globtechco.github.io/ttn-finans/china-loan-prime-rates-december-2026.html
 https://globtechco.github.io/ttn-finans/cva-innovation-hong-kong-ipo-2026.html
+https://globtechco.github.io/ttn-finans/dupont-nelipak-medical-packaging-acquisition-2026.html
+https://globtechco.github.io/ttn-finans/ice-futures-us-usdc-crypto-margin-collateral-2026.html
+https://globtechco.github.io/ttn-finans/trane-baltimore-aircoil-ai-data-center-cooling-2026.html
