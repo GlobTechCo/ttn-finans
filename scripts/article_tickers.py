@@ -262,7 +262,12 @@ INSTRUMENTS['TSE:6723'] = ('TSE:6723', 'Renesas Electronics · Tokyo Stock Excha
 
 INSTRUMENTS['IBKR'] = ('NASDAQ:IBKR', 'Interactive Brokers Group · Nasdaq')
 
+INSTRUMENTS['DD'] = ('NYSE:DD', 'DuPont de Nemours · NYSE')
+INSTRUMENTS['TT'] = ('NYSE:TT', 'Trane Technologies · NYSE')
 SUBJECT_TICKERS = {
+    'dupont-nelipak-medical-packaging-acquisition-2026': ['DD'],
+    'trane-baltimore-aircoil-ai-data-center-cooling-2026': ['TT'],
+    'ice-futures-us-usdc-crypto-margin-collateral-2026': [],
     'interactive-brokers-weekend-stock-trading-2026': ['IBKR'],
     'amazon-ai-delivery-smart-glasses-expansion-2026': ['AMZN'],
     'bullish-equiniti-digital-share-bridge-sec-2026': [],
