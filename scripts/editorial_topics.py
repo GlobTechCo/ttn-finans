@@ -1318,3 +1318,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['amazon-ai-delivery-smart-glasses-expansion-2026'] = ['amazon-q3-2026-holiday-outlook-aws-cash-flow', 'robotics-ai-factory-roi-2026', 'ai-agents-enterprise-roi-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bullish-equiniti-digital-share-bridge-sec-2026')
 RELATED['bullish-equiniti-digital-share-bridge-sec-2026'] = ['dtcc-tokenization-service-live-october-2026', 'nyse-four-transfer-agents-tokenized-stocks-2026', 'hanwha-securitize-etf-tokenization-december-2026']
+
+# Approved ZIP auto-publication
+RELATED['china-loan-prime-rates-december-2026'] = ['bank-of-japan-rate-hike-yen-december-18-2026', 'australia-rba-interest-rate-decision-december-2026', 'china-september-2026-export-surge']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('cva-innovation-hong-kong-ipo-2026')
+RELATED['cva-innovation-hong-kong-ipo-2026'] = ['micron-automotive-lpddr6-memory-samples-2026', 'china-embodied-ai-robotics-13-billion-investment-2026', 'synopsys-q4-2026-earnings-ai-chip-design']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-weekend-reversal-december-21-2026')
+RELATED['bitcoin-weekend-reversal-december-21-2026'] = ['bitcoin-44000-us-etf-outflows-december-18-2026', 'bitcoin-rebound-47000-etf-flows-december-6-2026', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
