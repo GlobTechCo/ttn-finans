@@ -1332,3 +1332,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['trane-baltimore-aircoil-ai-data-center-cooling-2026'] = ['auras-technology-revenue-ai-liquid-cooling-december-2026', 'ai-data-center-boom-power-delivery-debt-2026', 'nvidia-dsx-europe-power-cooling-october-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('ice-futures-us-usdc-crypto-margin-collateral-2026')
 RELATED['ice-futures-us-usdc-crypto-margin-collateral-2026'] = ['dbs-circle-24-7-usdc-institutional-access-asia-november-18-2026', 'coinbase-derivatives-crypto-binary-market-makers-2026', 'circle-usdc-revenue-sharing-stablecoin-competition-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('intel-nvidia-china-crescent-island-ai-chips-2026')
+RELATED['intel-nvidia-china-crescent-island-ai-chips-2026'] = ['ai-inference-unit-economics-2026', 'ai-data-center-electricity-demand-2026', 'nvidia-china-workstation-gpu-orders-october-20-2026']
+RELATED['spacex-cursor-60-billion-global-ma-2026'] = ['mergers-acquisitions-explained', 'crowdstrike-zscaler-43-9-billion-cybersecurity-deal-2026', 'merger-arbitrage-deal-spread-explained']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-irish-filing-coinbase-pretax-profit-2026')
+RELATED['binance-irish-filing-coinbase-pretax-profit-2026'] = ['coinbase-q3-2026-profit-investment-gains-trading', 'crypto-liquidation-leverage-explained', 'binance-withdrawal-flows-stabilise-november-2-2026']
