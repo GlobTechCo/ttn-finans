@@ -1339,3 +1339,10 @@ RELATED['intel-nvidia-china-crescent-island-ai-chips-2026'] = ['ai-inference-uni
 RELATED['spacex-cursor-60-billion-global-ma-2026'] = ['mergers-acquisitions-explained', 'crowdstrike-zscaler-43-9-billion-cybersecurity-deal-2026', 'merger-arbitrage-deal-spread-explained']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-irish-filing-coinbase-pretax-profit-2026')
 RELATED['binance-irish-filing-coinbase-pretax-profit-2026'] = ['coinbase-q3-2026-profit-investment-gains-trading', 'crypto-liquidation-leverage-explained', 'binance-withdrawal-flows-stabilise-november-2-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('anthropic-self-improving-ai-research-2027-forecast')
+RELATED['anthropic-self-improving-ai-research-2027-forecast'] = ['anthropic-895-billion-compute-commitments-ipo-2026', 'ai-inference-unit-economics-2026', 'anthropic-automated-ai-research-risk-update-december-2026']
+RELATED['sp-500-chip-stocks-export-vote-december-22-2026'] = ['sp-500-three-day-rally-december-19-2026', 'intel-nvidia-china-crescent-island-ai-chips-2026', 'market-cap-explained']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitmax-bitcoin-exit-usdt-share-sale-december-2026')
+RELATED['bitmax-bitcoin-exit-usdt-share-sale-december-2026'] = ['msci-removes-strategy-index-november-30-bitcoin-treasury-november-12-2026', 'stablecoins-explained-depeg-risk', 'secondary-stock-offerings-dilution-explained']
