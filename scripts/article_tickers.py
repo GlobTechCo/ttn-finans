@@ -265,6 +265,7 @@ INSTRUMENTS['IBKR'] = ('NASDAQ:IBKR', 'Interactive Brokers Group · Nasdaq')
 INSTRUMENTS['DD'] = ('NYSE:DD', 'DuPont de Nemours · NYSE')
 INSTRUMENTS['TT'] = ('NYSE:TT', 'Trane Technologies · NYSE')
 SUBJECT_TICKERS = {
+    'binance-irish-filing-coinbase-pretax-profit-2026': [],
     'dupont-nelipak-medical-packaging-acquisition-2026': ['DD'],
     'trane-baltimore-aircoil-ai-data-center-cooling-2026': ['TT'],
     'ice-futures-us-usdc-crypto-margin-collateral-2026': [],
