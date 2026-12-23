@@ -38,6 +38,8 @@ def ensure_footer_year_marker(footer_html):
 
 # Preserve established instruments; identify broker CFDs and quote currencies.
 INSTRUMENTS = {
+    'NYSE:UBER': ('NYSE:UBER', 'Uber Technologies · NYSE'),
+    'NASDAQ:PONY': ('NASDAQ:PONY', 'Pony.ai · Nasdaq'),
     'KRX:373220': ('KRX:373220', 'LG Energy Solution · Korea Exchange'),
     'GM': ('NYSE:GM', 'General Motors · NYSE'),
     'NDAQ': ('NASDAQ:NDAQ', 'Nasdaq Inc. · Nasdaq'),
