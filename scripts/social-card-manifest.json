@@ -2344,6 +2344,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/deutsche-bank-digital-asset-custody-paying-clients-november-2026.html"
     },
     {
+      "page": "deutsche-bank-stoxx-600-december-23-2026.html",
+      "source": "assets/editorial/deutsche-bank-stoxx-600-december-23-2026-cover.webp",
+      "image": "assets/social/deutsche-bank-stoxx-600-december-23-2026-cover-d453eb02eed2.webp",
+      "sha256": "d453eb02eed25c47238a65bda1b1a601e42bf70ecd25a2308e8e6de894663b1b",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 200948,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/deutsche-bank-stoxx-600-december-23-2026.html"
+    },
+    {
       "page": "deutsche-bank-upgrades-us-tech-after-nasdaq-selloff-november-2026.html",
       "source": "assets/editorial/deutsche-bank-upgrades-us-tech-after-nasdaq-selloff-november-2026-cover.webp",
       "image": "assets/social/deutsche-bank-upgrades-us-tech-after-nasdaq-selloff-november-2026-cover-9b2167c3efd2.webp",
@@ -2848,6 +2859,17 @@
       "bytes": 490878,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/europe-chip-design-platform-525-million-startups-2026.html"
+    },
+    {
+      "page": "europe-humanoid-robots-siemens-bmw-factory-trials.html",
+      "source": "assets/editorial/europe-humanoid-robots-siemens-bmw-factory-trials-cover.webp",
+      "image": "assets/social/europe-humanoid-robots-siemens-bmw-factory-trials-cover-6678d3806bf2.webp",
+      "sha256": "6678d3806bf2ca703f5b3c5753bef68805d0441b7809c4421ba1d4baf66243a4",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 204038,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/europe-humanoid-robots-siemens-bmw-factory-trials.html"
     },
     {
       "page": "europe-sovereign-cloud-push-us-tech-dominance-2026.html",
@@ -4619,6 +4641,17 @@
       "bytes": 335318,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026.html"
+    },
+    {
+      "page": "okx-withdrawal-deadline-five-tokens-december-23-2026.html",
+      "source": "assets/editorial/okx-withdrawal-deadline-five-tokens-december-23-2026-cover.webp",
+      "image": "assets/social/okx-withdrawal-deadline-five-tokens-december-23-2026-cover-b4d395ce55ea.webp",
+      "sha256": "b4d395ce55ea6e6c0b56e5c27d56f7974a37be40870193213df6dc36c28c6854",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 72552,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/okx-withdrawal-deadline-five-tokens-december-23-2026.html"
     },
     {
       "page": "okxice-stock-token-issuer-objections-2026.html",

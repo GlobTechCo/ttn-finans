@@ -1346,3 +1346,10 @@ RELATED['anthropic-self-improving-ai-research-2027-forecast'] = ['anthropic-895-
 RELATED['sp-500-chip-stocks-export-vote-december-22-2026'] = ['sp-500-three-day-rally-december-19-2026', 'intel-nvidia-china-crescent-island-ai-chips-2026', 'market-cap-explained']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitmax-bitcoin-exit-usdt-share-sale-december-2026')
 RELATED['bitmax-bitcoin-exit-usdt-share-sale-december-2026'] = ['msci-removes-strategy-index-november-30-bitcoin-treasury-november-12-2026', 'stablecoins-explained-depeg-risk', 'secondary-stock-offerings-dilution-explained']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('okx-withdrawal-deadline-five-tokens-december-23-2026')
+RELATED['okx-withdrawal-deadline-five-tokens-december-23-2026'] = ['kucoin-delists-monero-privacy-coins-trading-venue-2026', 'tether-usdt-tezos-kava-redemption-deadline', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('europe-humanoid-robots-siemens-bmw-factory-trials')
+RELATED['europe-humanoid-robots-siemens-bmw-factory-trials'] = ['agility-robotics-aglt-nasdaq-digit-orders-2026', 'china-embodied-ai-robotics-13-billion-investment-2026', 'robotics-ai-factory-roi-2026']
+RELATED['deutsche-bank-stoxx-600-december-23-2026'] = ['ecb-deposit-rate-december-2026', 'european-earnings-growth-stoxx-600-energy-2026', 'oil-shock-market-ripple']
