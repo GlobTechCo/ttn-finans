@@ -1353,3 +1353,10 @@ RELATED['okx-withdrawal-deadline-five-tokens-december-23-2026'] = ['kucoin-delis
 GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('europe-humanoid-robots-siemens-bmw-factory-trials')
 RELATED['europe-humanoid-robots-siemens-bmw-factory-trials'] = ['agility-robotics-aglt-nasdaq-digit-orders-2026', 'china-embodied-ai-robotics-13-billion-investment-2026', 'robotics-ai-factory-roi-2026']
 RELATED['deutsche-bank-stoxx-600-december-23-2026'] = ['ecb-deposit-rate-december-2026', 'european-earnings-growth-stoxx-600-energy-2026', 'oil-shock-market-ripple']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('kucoin-pay-revenue-growth-pix-2026')
+RELATED['kucoin-pay-revenue-growth-pix-2026'] = ['stablecoins-explained-depeg-risk', 'polygon-solana-stablecoin-bank-payments-2026', 'pnc-coinbase-usdc-corporate-payments-pilot-november-9-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('uber-verne-pony-ai-berlin-robotaxi-tests-2027')
+RELATED['uber-verne-pony-ai-berlin-robotaxi-tests-2027'] = ['waymo-toyota-bz4x-japan-robotaxi-tests-2027', 'waymo-amd-autonomous-driving-chips-partnership-2026', 'tesla-slovakia-assisted-driving-approval-2026']
+RELATED['us-new-home-sales-november-2026'] = ['us-homebuilder-confidence-october-2026-low', 'us-housing-starts-september-2026-decline', 'housing-starts-builder-confidence-explained']
