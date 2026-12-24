@@ -1360,3 +1360,11 @@ RELATED['kucoin-pay-revenue-growth-pix-2026'] = ['stablecoins-explained-depeg-ri
 GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('uber-verne-pony-ai-berlin-robotaxi-tests-2027')
 RELATED['uber-verne-pony-ai-berlin-robotaxi-tests-2027'] = ['waymo-toyota-bz4x-japan-robotaxi-tests-2027', 'waymo-amd-autonomous-driving-chips-partnership-2026', 'tesla-slovakia-assisted-driving-approval-2026']
 RELATED['us-new-home-sales-november-2026'] = ['us-homebuilder-confidence-october-2026-low', 'us-housing-starts-september-2026-decline', 'housing-starts-builder-confidence-explained']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Central banks and currencies', []).append('yuan-us-china-truce-2026-12-24')
+RELATED['yuan-us-china-truce-2026-12-24'] = ['china-loan-prime-rates-december-2026', 'intel-nvidia-china-crescent-island-ai-chips-2026', 'market-analysis-asian-stocks-us-tariff-threats-november-25-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('sk-hynix-ai-fund-2026-12-24')
+RELATED['sk-hynix-ai-fund-2026-12-24'] = ['sk-hynix-q3-2026-ai-memory-profit', 'sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-shares-fall-record-q1-2027-memory-sales']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-monitoring-tag-2026-12-24')
+RELATED['binance-monitoring-tag-2026-12-24'] = ['okx-withdrawal-deadline-five-tokens-december-23-2026', 'kucoin-delists-monero-privacy-coins-trading-venue-2026', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
