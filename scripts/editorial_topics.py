@@ -1368,3 +1368,9 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['sk-hynix-ai-fund-2026-12-24'] = ['sk-hynix-q3-2026-ai-memory-profit', 'sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-shares-fall-record-q1-2027-memory-sales']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('binance-monitoring-tag-2026-12-24')
 RELATED['binance-monitoring-tag-2026-12-24'] = ['okx-withdrawal-deadline-five-tokens-december-23-2026', 'kucoin-delists-monero-privacy-coins-trading-venue-2026', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('us-stocks-christmas-settlement-december-2026')
+RELATED['us-stocks-christmas-settlement-december-2026'] = ['interactive-brokers-weekend-stock-trading-2026', 'etf-creation-redemption-mechanism', 'how-does-trading-212-make-money']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('deribit-bitcoin-christmas-options-expiry-2026')
+RELATED['deribit-bitcoin-christmas-options-expiry-2026'] = ['options-calls-puts-explained', 'put-call-ratio-options-sentiment-explained', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
