@@ -1374,3 +1374,10 @@ GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('us-
 RELATED['us-stocks-christmas-settlement-december-2026'] = ['interactive-brokers-weekend-stock-trading-2026', 'etf-creation-redemption-mechanism', 'how-does-trading-212-make-money']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('deribit-bitcoin-christmas-options-expiry-2026')
 RELATED['deribit-bitcoin-christmas-options-expiry-2026'] = ['options-calls-puts-explained', 'put-call-ratio-options-sentiment-explained', 'kraken-bitcoin-flash-crash-fragmented-crypto-liquidity-2026']
+
+# Approved ZIP auto-publication
+RELATED['tokyo-core-inflation-december-2026'] = ['bank-of-japan-rate-hike-yen-december-18-2026', 'uk-inflation-november-petrol-food-2026', 'canada-inflation-bank-of-canada']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('xphor-shanghai-silicon-photonics-ipo-2026')
+RELATED['xphor-shanghai-silicon-photonics-ipo-2026'] = ['xfusion-1-2-billion-ai-server-ipo-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026', 'synopsys-q4-2026-earnings-ai-chip-design']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bybit-flexusdt-perpetual-delisting-2026')
+RELATED['bybit-flexusdt-perpetual-delisting-2026'] = ['deribit-bitcoin-christmas-options-expiry-2026', 'kucoin-delists-monero-privacy-coins-trading-venue-2026', 'okx-withdrawal-deadline-five-tokens-december-23-2026']
