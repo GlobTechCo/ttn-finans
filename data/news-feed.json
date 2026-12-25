@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T16:30:04.349078+00:00",
+  "generatedAt": "2026-12-25T21:34:16.671487+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 21
+      "count": 18
     },
     {
       "name": "MarketWatch",
@@ -34,6 +34,94 @@
     }
   ],
   "items": [
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg",
+      "pubDate": "2026-12-25T21:00:20+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88436405",
+      "pubDate": "2026-12-25T20:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "desc": "“Her employer does not offer any retirement plan.”",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-85577589",
+      "pubDate": "2026-12-25T20:12:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "desc": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-62481411",
+      "pubDate": "2026-12-25T19:15:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Goods trade balance and retail inventories among key data due Monday",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg",
+      "pubDate": "2026-12-25T19:00:52+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "desc": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-83833120",
+      "pubDate": "2026-12-25T18:33:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Micron: Don't Believe The Pricing Projections",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980323-micron-dont-believe-the-pricing-projections?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-25T17:04:40+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Power Solutions International: The Margin Recovery Changed My Mind (Upgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980318-power-solutions-international-the-margin-recovery-changed-my-mind-upgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-25T16:49:08+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Lazard U.S. High Yield Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980328-lazard-us-high-yield-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-25T16:40:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Vertex Pharmaceuticals: The Market Is Watching The Wrong Kidney Drug",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980316-vertex-pharmaceuticals-market-watching-wrong-kidney-drug?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-25T16:38:26+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg",
+      "pubDate": "2026-12-25T16:36:23+00:00",
+      "source": "Investing.com"
+    },
     {
       "title": "BNY Mellon Short Term Municipal Bond Fund Q3 2026 Commentary",
       "desc": "",
@@ -211,14 +299,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "desc": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-83833120",
-      "pubDate": "2026-12-25T14:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Kayne Anderson BDC: 13% Yielding BDC To Buy",
       "desc": "",
       "link": "https://seekingalpha.com/article/4980236-kayne-anderson-bdc-13-percent-yielding-bdc-to-buy?source=feed_all_articles",
@@ -235,59 +315,11 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "2027 Oil Market Outlook: Why The Big Surplus May Not Arrive",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980307-2027-oil-market-outlook-why-big-surplus-may-not-arrive?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-25T14:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Broadcom Could Miss My 2028 EPS Estimate By $3 And Still Be A $500 Stock",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980303-broadcom-could-miss-my-2028-eps-estimate-by-3-and-still-be-a-500-stock?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-25T14:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Merry Christmas! My 2 Favorite Gifts From Mr. Market Yield Up To 10%",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980304-merry-christmas-my-2-favorite-gifts-from-mr-market-yield-up-to-10-percent?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-25T13:47:18+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”",
       "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-81259084",
       "pubDate": "2026-12-25T13:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Own The Essentials, Collect The Income: 2 Monthly-Pay CEFs For Your Retirement",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980207-own-the-essentials-collect-the-income-2-monthly-pay-cefs-for-your-retirement?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-25T13:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg",
-      "pubDate": "2026-12-25T12:30:23+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "desc": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-62481411",
-      "pubDate": "2026-12-25T12:30:00+00:00",
       "source": "MarketWatch"
     },
     {
@@ -347,22 +379,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
-      "image": "https://content-media.investing.com/news/LYNXMPECAS0JP_M.jpg",
-      "pubDate": "2026-12-25T05:38:58+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Why is Japan Tobacco stock rising today?",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0D0AP_M.jpg",
-      "pubDate": "2026-12-25T05:32:11+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
       "desc": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
       "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
@@ -408,22 +424,6 @@
       "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-45176413",
       "pubDate": "2026-12-24T20:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "desc": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-87755380",
-      "pubDate": "2026-12-24T19:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-      "desc": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-      "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-99240166",
-      "pubDate": "2026-12-24T19:08:00+00:00",
       "source": "MarketWatch"
     },
     {
@@ -536,30 +536,6 @@
       "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
       "image": null,
       "pubDate": "2026-12-23T21:37:12+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "desc": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "image": null,
-      "pubDate": "2026-12-23T21:02:02+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-      "desc": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-      "image": null,
-      "pubDate": "2026-12-23T17:10:38+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "desc": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "image": null,
-      "pubDate": "2026-12-23T16:40:33+00:00",
       "source": "CNBC Markets"
     }
   ]
