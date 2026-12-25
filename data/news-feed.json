@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T21:41:24.833594+00:00",
+  "generatedAt": "2026-12-25T01:56:35.745131+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,6 +35,118 @@
   ],
   "items": [
     {
+      "title": "Goldman Sachs Alternatives to take control of South Korea’s TMAP Mobility in $449 million deal",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal-5103710",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0GC_L.jpg",
+      "pubDate": "2026-12-25T01:00:25+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg",
+      "pubDate": "2026-12-25T00:42:23+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0ZV_L.jpg",
+      "pubDate": "2026-12-25T00:30:27+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "desc": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "image": null,
+      "pubDate": "2026-12-25T00:22:25+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "MHP SE 2026 Q3 - Results - Earnings Call Presentation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980265-mhp-se-2026-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-24T23:03:34+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "GENDA Inc. 2027 Q3 - Results - Earnings Call Presentation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980264-genda-inc-2027-q3-results-earnings-call-presentation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-24T23:03:01+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ASKUL Corporation 2027 Q2 - Results - Earnings Call Presentation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980263-askul-corporation-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-24T23:01:22+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Worthington Enterprises, Inc. 2027 Q2 - Results - Earnings Call Presentation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980262-worthington-enterprises-inc-2027-q2-results-earnings-call-presentation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-24T23:00:54+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Business is booming in the year-round Christmas town",
+      "desc": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "image": null,
+      "pubDate": "2026-12-24T22:35:24+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Citi raises Celsius price target to $48, sees brand recovery and Alani Nu growth",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEL450ZT_L.jpg",
+      "pubDate": "2026-12-24T22:15:37+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "desc": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-62481411",
+      "pubDate": "2026-12-24T22:15:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "SoundHound Bought Growth, But Shareholders Got The Bill",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980257-soundhound-bought-growth-but-shareholders-got-the-bill?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-24T21:58:28+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Explainer-Here’s what’s in the China chip curbs bill Trump will sign",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMB21BA_L.jpg",
+      "pubDate": "2026-12-24T21:54:52+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0LK_L.jpg",
+      "pubDate": "2026-12-24T21:42:16+00:00",
+      "source": "Investing.com"
+    },
+    {
       "title": "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.07%",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
@@ -57,14 +169,6 @@
       "image": "https://content-media.investing.com/news/moved_LYNXMPEHAT0R7_L.jpg",
       "pubDate": "2026-12-24T21:25:06+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "desc": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "image": null,
-      "pubDate": "2026-12-24T21:23:37+00:00",
-      "source": "CNBC Markets"
     },
     {
       "title": "Russia stocks lower at close of trade; MOEX Russia Index down 0.35%",
@@ -115,14 +219,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg",
-      "pubDate": "2026-12-24T20:30:23+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "desc": "“If they can afford a $1,000 dog, they don’t need my help.”",
       "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
@@ -155,14 +251,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Ford warns gas leak tied to 2 deaths on Bronco, Escape SUVs can also occur while moving",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0XN_L.jpg",
-      "pubDate": "2026-12-24T20:00:19+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
       "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -187,51 +275,11 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Factbox-Major chip-gear makers facing revenue risks from tighter US curbs on China",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBM0RP_L.jpg",
-      "pubDate": "2026-12-24T19:12:38+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "KPMG global bosses approve bailout of Australian business, FT reports",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0ZV_L.jpg",
-      "pubDate": "2026-12-24T19:12:20+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
       "desc": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
       "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-99240166",
       "pubDate": "2026-12-24T19:08:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Dell, Generac among market cap stock movers on Thursday",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
-      "pubDate": "2026-12-24T19:05:07+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Anthropic stock soars past $2 trillion as its AI agents put each other to work",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/anthropic-stock-soars-past-2-trillion-as-its-ai-agents-put-each-other-to-work-5103968",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEMB610T_1200_L.jpg",
-      "pubDate": "2026-12-24T19:01:28+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "desc": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-62481411",
-      "pubDate": "2026-12-24T19:00:00+00:00",
       "source": "MarketWatch"
     },
     {
@@ -363,52 +411,12 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "The Missing Trigger For A Tripadvisor Short Squeeze",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980226-the-missing-trigger-for-a-tripadvisor-short-squeeze?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-24T17:08:18+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Park Aerospace: The Big Pullback Offers A Long-Term Buying Opportunity",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980225-park-aerospace-the-big-pullback-offers-a-long-term-buying-opportunity?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-24T17:05:10+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "A Geopolitical Year Ahead",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980235-geopolitical-year-ahead?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-24T17:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Solving For 2027: 5 Themes Shaping The Investment Outlook",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980230-solving-for-2027-5-themes-shaping-investment-outlook?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-24T16:50:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
       "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
       "image": null,
       "pubDate": "2026-12-24T16:44:04+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Ondas: The $835M Backlog Is Not Enough",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980224-ondas-the-835m-backlog-is-not-enough?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-24T16:41:47+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -424,14 +432,6 @@
       "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
       "image": null,
       "pubDate": "2026-12-24T16:11:59+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Business is booming in the year-round Christmas town",
-      "desc": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-      "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-      "image": null,
-      "pubDate": "2026-12-24T16:08:01+00:00",
       "source": "CNBC Markets"
     },
     {
