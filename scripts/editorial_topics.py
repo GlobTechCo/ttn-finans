@@ -1381,3 +1381,8 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['xphor-shanghai-silicon-photonics-ipo-2026'] = ['xfusion-1-2-billion-ai-server-ipo-2026', 'microchip-technology-pmc-solutions-spin-off-ipo-data-center-2026', 'synopsys-q4-2026-earnings-ai-chip-design']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bybit-flexusdt-perpetual-delisting-2026')
 RELATED['bybit-flexusdt-perpetual-delisting-2026'] = ['deribit-bitcoin-christmas-options-expiry-2026', 'kucoin-delists-monero-privacy-coins-trading-venue-2026', 'okx-withdrawal-deadline-five-tokens-december-23-2026']
+
+# Approved ZIP auto-publication
+RELATED['china-star-50-weekly-selloff-december-25-2026'] = ['xphor-shanghai-silicon-photonics-ipo-2026', 'sp-500-chip-stocks-export-vote-december-22-2026', 'etf-creation-redemption-mechanism']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-christmas-50000-us-etf-flows-2026')
+RELATED['bitcoin-christmas-50000-us-etf-flows-2026'] = ['deribit-bitcoin-christmas-options-expiry-2026', 'bitcoin-44000-us-etf-outflows-december-18-2026', 'bitcoin-rebound-47000-etf-flows-december-6-2026']
