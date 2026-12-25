@@ -38,6 +38,7 @@ def ensure_footer_year_marker(footer_html):
 
 # Preserve established instruments; identify broker CFDs and quote currencies.
 INSTRUMENTS = {
+    'STAR 50': ('SSE:000688', 'SSE Science and Technology Innovation Board 50 Index'),
     'NYSE:UBER': ('NYSE:UBER', 'Uber Technologies · NYSE'),
     'NASDAQ:PONY': ('NASDAQ:PONY', 'Pony.ai · Nasdaq'),
     'KRX:373220': ('KRX:373220', 'LG Energy Solution · Korea Exchange'),
@@ -267,6 +268,8 @@ INSTRUMENTS['IBKR'] = ('NASDAQ:IBKR', 'Interactive Brokers Group · Nasdaq')
 INSTRUMENTS['DD'] = ('NYSE:DD', 'DuPont de Nemours · NYSE')
 INSTRUMENTS['TT'] = ('NYSE:TT', 'Trane Technologies · NYSE')
 SUBJECT_TICKERS = {
+    'china-star-50-weekly-selloff-december-25-2026': ['STAR 50'],
+    'bitcoin-christmas-50000-us-etf-flows-2026': [],
     'binance-irish-filing-coinbase-pretax-profit-2026': [],
     'dupont-nelipak-medical-packaging-acquisition-2026': ['DD'],
     'trane-baltimore-aircoil-ai-data-center-cooling-2026': ['TT'],
