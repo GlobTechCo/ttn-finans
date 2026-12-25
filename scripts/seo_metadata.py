@@ -732,3 +732,6 @@ DESCRIPTIONS['bitcoin-below-42000-quantum-security-fears-crypto-crash-december-2
 TITLES['wall-street-23-5-trading-launch-december-2026'] = 'Wall Street 23/5 Trading: Liquidity Test'
 TITLES['sk-hynix-custom-ai-memory-global-strategy-december-2026'] = 'SK hynix Pivots to Custom AI Memory for Big Tech'
 TITLES['ncua-genius-act-stablecoin-final-rule-december-2026'] = 'NCUA Advances GENIUS Act Stablecoin Rule'
+TITLES['tokyo-core-inflation-december-2026'] = 'Tokyo Core Inflation Rises to 3.1% in December'
+TITLES['xphor-shanghai-silicon-photonics-ipo-2026'] = 'Xphor Opens 263% Above Shanghai IPO Price'
+TITLES['bybit-flexusdt-perpetual-delisting-2026'] = 'How Bybit Sets the Final FLEXUSDT Price'
