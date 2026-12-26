@@ -566,7 +566,10 @@ const TTNNews = (() => {
   }
 
   function bindSearch(input) {
-    const box = input.closest(".search-box") || input;
+    // A standalone feed can have a filter without the homepage header.
+    input.addEventListener("input", () => applySearch(input.value));
+    const box = input.closest?.(".search-box");
+    if (!box) return;
     const panel = document.createElement("div");
     panel.id = "search-results";
     panel.hidden = true;
@@ -617,7 +620,7 @@ const TTNNews = (() => {
       panel.scrollTop = 0;
       panel.hidden = false;
     }
-    input.addEventListener("input", () => { show(); applySearch(input.value); });
+    input.addEventListener("input", show);
     input.addEventListener("focus", show);
     input.addEventListener("click", show);
     document.addEventListener("ttn-news-updated", () => {
