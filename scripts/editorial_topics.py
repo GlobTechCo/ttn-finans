@@ -1393,3 +1393,10 @@ RELATED['byd-3000-highway-flash-charging-stations-2026'] = ['ansi-ev-charging-st
 RELATED['australia-boxing-day-retail-sales-2026'] = ['australia-rba-interest-rate-decision-december-2026', 'us-retail-sales-november-holiday-shopping-2026', 'retailer-earnings-consumer-bellwether-explained']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('ether-1568-us-etf-holiday-december-26-2026')
 RELATED['ether-1568-us-etf-holiday-december-26-2026'] = ['bitcoin-ethereum-etf-outflows-november-2026', 'bitmine-ethereum-treasury', 'us-stocks-christmas-settlement-december-2026']
+
+# Approved ZIP auto-publication
+RELATED['trump-canada-auto-tariff-deadline-ford-gm-2027'] = ['ford-q3-2026-profit-guidance-commodity-costs', 'tariffs-who-actually-pays-explained', 'canada-tariff-product-changes-october-30-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('tesla-cybercab-299-subscription-private-owners')
+RELATED['tesla-cybercab-299-subscription-private-owners'] = ['uber-verne-pony-ai-berlin-robotaxi-tests-2027', 'waymo-amd-autonomous-driving-chips-partnership-2026', 'tesla-spacex-merger-talks-collapse-december-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('coinbase-deposit-bug-corporate-funds-december-2026')
+RELATED['coinbase-deposit-bug-corporate-funds-december-2026'] = ['coinbase-paypal-crypto-quantum-security-roadmaps-december-2026', 'ice-futures-us-usdc-crypto-margin-collateral-2026', 'coinbase-derivatives-crypto-binary-market-makers-2026']
