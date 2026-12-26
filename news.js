@@ -532,13 +532,129 @@ const TTNNews = (() => {
     return allItems;
   }
 
+  // Search the local editorial catalog immediately, even with no external feeds.
+  const normalize = value => String(value || "").toLowerCase()
+    .normalize("NFKD").replace(/\p{M}/gu, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+  function searchRow(item, original) {
+    const words = normalize([item.title, item.dek || item.desc, item.section || item.source,
+      ...(item.tickers || [])].join(" "));
+    const tokens = " " + words + " ";
+    const aliases = TTN_CONFIG.TICKER_DICTIONARY.filter(entry =>
+      entry.match.some(key => tokens.includes(" " + normalize(key) + " ")))
+      .map(entry => normalize([entry.label, ...entry.match].join(" ")));
+    return { item, original, words: (words + " " + aliases.join(" ")).split(" ") };
+  }
+
+  let catalog;
+  let feedCache;
+  let feedRows;
+  function searchMatches(query) {
+    if (!catalog && typeof TTN_ARTICLES !== "undefined") {
+      catalog = TTN_ARTICLES.map(item => searchRow(item, true))
+        .sort((a,b) => Date.parse(b.item.date) - Date.parse(a.item.date));
+    }
+    if (feedCache !== allItems) {
+      feedRows = allItems.map(item => searchRow(item, false));
+      feedCache = allItems;
+    }
+    const terms = [...new Set(normalize(query).split(" ").filter(Boolean))];
+    if (!terms.length) return [];
+    const matches = row => terms.every(term => row.words.some(word =>
+      term.length <= 3 ? word === term : word.startsWith(term)));
+    return [...(catalog || []).filter(matches), ...feedRows.filter(matches)];
+  }
+
+  function bindSearch(input) {
+    const box = input.closest(".search-box") || input;
+    const panel = document.createElement("div");
+    panel.id = "search-results";
+    panel.hidden = true;
+    panel.setAttribute("role", "region");
+    panel.setAttribute("aria-label", "Search results");
+    input.setAttribute("aria-controls", panel.id);
+    input.type = "search";
+    input.setAttribute("autocomplete", "off");
+    input.setAttribute("enterkeyhint", "search");
+    const css = document.createElement("style");
+    css.textContent = `
+      #search-results{position:absolute;top:100%;right:12px;width:min(470px,calc(100vw - 24px));box-sizing:border-box;
+        max-height:55vh;max-height:55dvh;overflow:auto;overscroll-behavior:contain;z-index:100;
+        background:var(--surface);color:var(--text);border:1px solid var(--border);
+        border-radius:10px;box-shadow:0 10px 30px #0002;text-align:left}
+      #search-results a,#search-results div{display:block;padding:11px 15px;white-space:normal}
+      #search-results a{color:var(--text);border-top:1px solid var(--border);font:600 15px/1.35 var(--font-body)}
+      #search-results a:hover,#search-results a:focus{background:var(--surface-2);color:var(--accent)}
+      #search-results small,#search-results div{display:block;color:var(--text-dim);font:500 12px/1.5 var(--font-body)}
+    `;
+    document.head.append(css);
+    box.after(panel);
+
+    function show() {
+      if (!input.value.trim()) { panel.hidden = true; return; }
+      const rows = searchMatches(input.value);
+      const status = document.createElement("div");
+      status.setAttribute("role", "status");
+      status.textContent = rows.length ? rows.length + (rows.length === 1 ? " result" : " results") :
+        "No results. Try another company, topic or ticker.";
+      panel.replaceChildren(status);
+      for (const { item, original } of rows) {
+        const link = document.createElement("a");
+        const label = document.createElement("small");
+        if (original) {
+          link.href = encodeURIComponent(item.id) + ".html";
+          label.textContent = item.section + " · " + String(item.date || "").slice(0,10);
+        } else {
+          if (!/^https?:\/\//i.test(item.link)) continue;
+          link.href = item.link;
+          link.rel = "noopener";
+          link.target = "_blank";
+          label.textContent = item.source + " ↗";
+        }
+        link.append(label, item.title);
+        panel.append(link);
+      }
+      panel.scrollTop = 0;
+      panel.hidden = false;
+    }
+    input.addEventListener("input", () => { show(); applySearch(input.value); });
+    input.addEventListener("focus", show);
+    input.addEventListener("click", show);
+    document.addEventListener("ttn-news-updated", () => {
+      if (!panel.hidden && document.activeElement === input) { const offset = panel.scrollTop; show(); panel.scrollTop = offset; }
+    });
+    function dismiss(event) {
+      if (!box.contains(event.target) && !panel.contains(event.target)) panel.hidden = true;
+    }
+    document.addEventListener("pointerdown", dismiss);
+    document.addEventListener("focusin", dismiss);
+    box.addEventListener("click", event => {
+      if (event.target !== input) { input.focus(); show(); }
+    });
+    function keys(event) {
+      if (event.isComposing) return;
+      if (event.key === "Escape") {
+        input.focus();
+        panel.hidden = true;
+      } else if (event.target === input && ["Enter", "ArrowDown"].includes(event.key)) {
+        event.preventDefault();
+        if (panel.hidden) show();
+        if (!panel.hidden) panel.querySelector("a")?.focus();
+      } else if (panel.contains(event.target) && ["ArrowDown","ArrowUp"].includes(event.key)) {
+        event.preventDefault();
+        const next = event.key === "ArrowDown" ? event.target.nextElementSibling : event.target.previousElementSibling;
+        if (next?.tagName === "A") next.focus();
+        else if (event.key === "ArrowUp") input.focus();
+      }
+    }
+    input.addEventListener("keydown", keys);
+    panel.addEventListener("keydown", keys);
+  }
+
   function applySearch(query) {
-    const q = query.trim().toLowerCase();
-    const filtered = q ? allItems.filter((item) => {
-      const tickers = detectTickers(`${escapeAttr(item.title)} ${item.desc}`).map((t) => t.label.toLowerCase());
-      return item.title.toLowerCase().includes(q) || item.desc.toLowerCase().includes(q) || tickers.some((t) => t.includes(q));
-    }) : allItems;
-    renderFeed(q ? filtered : filtered.slice(0, 12));
+    const filtered = query.trim() ? searchMatches(query).filter(row => !row.original).map(row => row.item) : allItems.slice(0, 12);
+    renderFeed(filtered);
+    if (query.trim() && !filtered.length) document.getElementById("news-feed").textContent = "No matching external news.";
   }
 
   function renderCurrent() {
@@ -622,7 +738,7 @@ const TTNNews = (() => {
 
   async function init() {
     const searchInput = document.getElementById("search-input");
-    searchInput?.addEventListener("input", (e) => applySearch(e.target.value));
+    if (searchInput) bindSearch(searchInput);
     document.addEventListener("ttn-prices-updated", () => {
       if (allItems.length) renderCurrent();
     });
