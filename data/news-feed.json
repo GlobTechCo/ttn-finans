@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T21:34:16.671487+00:00",
+  "generatedAt": "2026-12-26T01:44:46.884376+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 18
+      "count": 13
     },
     {
       "name": "MarketWatch",
@@ -34,6 +34,30 @@
     }
   ],
   "items": [
+    {
+      "title": "TCW Transform Systems ETF Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980331-tcw-transform-systems-etf-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T01:40:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg",
+      "pubDate": "2026-12-26T01:18:39+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+      "image": "https://content-media.investing.com/news/LYNXMPEA7S070_M.jpg",
+      "pubDate": "2026-12-25T21:20:03+00:00",
+      "source": "Investing.com"
+    },
     {
       "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "desc": "",
@@ -307,14 +331,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Bunge: Cheap Earnings, Expensive Working Capital",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980305-bunge-cheap-earnings-expensive-working-capital?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-25T14:05:43+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”",
       "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
@@ -361,22 +377,6 @@
       "image": "https://images.mktw.net/im-09042543",
       "pubDate": "2026-12-25T10:05:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Japan stocks lower at close of trade; Nikkei 225 down 0.59%",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
-      "image": "https://content-media.investing.com/news/LYNXNPEB830BR_M.jpg",
-      "pubDate": "2026-12-25T07:05:04+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China plans higher fiscal spending in 2027 to support economic growth",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
-      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg",
-      "pubDate": "2026-12-25T06:18:36+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -496,46 +496,6 @@
       "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
       "image": null,
       "pubDate": "2026-12-24T06:00:02+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "desc": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "image": null,
-      "pubDate": "2026-12-24T00:27:47+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "desc": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "image": null,
-      "pubDate": "2026-12-23T22:19:53+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "desc": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "image": null,
-      "pubDate": "2026-12-23T22:12:49+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "desc": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "image": null,
-      "pubDate": "2026-12-23T21:55:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "desc": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-      "image": null,
-      "pubDate": "2026-12-23T21:37:12+00:00",
       "source": "CNBC Markets"
     }
   ]
