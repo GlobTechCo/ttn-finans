@@ -1386,3 +1386,10 @@ RELATED['bybit-flexusdt-perpetual-delisting-2026'] = ['deribit-bitcoin-christmas
 RELATED['china-star-50-weekly-selloff-december-25-2026'] = ['xphor-shanghai-silicon-photonics-ipo-2026', 'sp-500-chip-stocks-export-vote-december-22-2026', 'etf-creation-redemption-mechanism']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-christmas-50000-us-etf-flows-2026')
 RELATED['bitcoin-christmas-50000-us-etf-flows-2026'] = ['deribit-bitcoin-christmas-options-expiry-2026', 'bitcoin-44000-us-etf-outflows-december-18-2026', 'bitcoin-rebound-47000-etf-flows-december-6-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('byd-3000-highway-flash-charging-stations-2026')
+RELATED['byd-3000-highway-flash-charging-stations-2026'] = ['ansi-ev-charging-standards-gaps-october-2026', 'lg-energy-solution-cyberattack-battery-production-december-2026', 'tesla-q3-2026-cash-flow-results']
+RELATED['australia-boxing-day-retail-sales-2026'] = ['australia-rba-interest-rate-decision-december-2026', 'us-retail-sales-november-holiday-shopping-2026', 'retailer-earnings-consumer-bellwether-explained']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('ether-1568-us-etf-holiday-december-26-2026')
+RELATED['ether-1568-us-etf-holiday-december-26-2026'] = ['bitcoin-ethereum-etf-outflows-november-2026', 'bitmine-ethereum-treasury', 'us-stocks-christmas-settlement-december-2026']
