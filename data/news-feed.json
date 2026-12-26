@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T07:52:13.580103+00:00",
+  "generatedAt": "2026-12-26T14:39:55.284361+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 12
+      "count": 9
     },
     {
       "name": "MarketWatch",
@@ -35,6 +35,270 @@
   ],
   "items": [
     {
+      "title": "Lumentum: With Or Without Marvell, This Is Not The End",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980396-lumentum-with-or-without-marvell-this-is-not-end?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:31:40+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980395-sangdong-goes-24-7-almonty-strong-buy-reaffirmed-after-40-percent-drop?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:26:42+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980394-calix-software-is-delivering-now-earnings-need-to-catch-up?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:25:49+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980366-spacex-scarcity-premium-is-fading-capex-risks-heighten-amid-tight-funding?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:20:02+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "KPMG approves funding package for Australian business amid audit scandal",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0ZV_L.jpg",
+      "pubDate": "2026-12-26T14:18:19+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "VIG: Superior To SCHD In Terms Of Dividend Growth",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980393-vig-superior-to-schd-in-terms-of-dividend-growth?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:17:49+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "One Detail Made Me Rethink Every BDC I Own",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980397-one-detail-made-me-rethink-every-bdc-i-own?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:15:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Follow The Insiders: The Williams Companies Has An Excellent Future",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980392-follow-the-insiders-wmb-has-an-excellent-future?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:06:30+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "desc": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
+      "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "image": null,
+      "pubDate": "2026-12-26T14:06:01+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Celestica Leads The AI Ethernet Switch Market",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980391-celestica-leads-ai-ethernet-switch-market?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:04:29+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "SPHQ: Buy For Reliability And Resilience In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980390-sphq-buy-for-reliability-and-resilience-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:04:28+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "desc": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-76392454",
+      "pubDate": "2026-12-26T14:04:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Lumentum: The Market Is Mispricing 2027 Earnings",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980377-lumentum-market-mispricing-2027-earnings?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T14:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "FITZ: High-Quality Strategy Worth Shortlisting, A Hold",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980389-fitz-high-quality-strategy-worth-shortlisting-a-hold?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:57:45+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Asbury Automotive Is Cheap, But Conditions Warrant A Downgrade",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980388-asbury-automotive-cheap-conditions-warrant-downgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:56:03+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "desc": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "image": null,
+      "pubDate": "2026-12-26T13:52:10+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "RELX: A Strong Business With Much Of Its Growth Priced In",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980387-relx-a-strong-business-with-much-of-its-growth-priced-in?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:48:18+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Essent Group: The Premiums Are Growing Faster Than The Profits",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980386-essent-group-the-premiums-are-growing-faster-than-the-profits?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:44:33+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "NMAI: A Unique CEF With Low Tech Exposure And A High Yield",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980385-nmai-a-unique-cef-with-low-tech-exposure-and-a-high-yield?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:39:55+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Caterpillar: I'm Downgrading, Though Gas Compression Has My Attention",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980384-caterpillar-im-downgrading-though-gas-compression-has-my-attention?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:36:59+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "How To Invest For A Potential 2027 Downturn: 8 Funds With $5,000 Income",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979951-how-to-invest-for-potential-2027-downturn-8-funds-with-5000-income?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+      "desc": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-54187033",
+      "pubDate": "2026-12-26T13:01:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "How I Use Capital-Efficient ETFs Like NTSX And RSST",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980038-how-i-use-capital-efficient-etfs-like-ntsx-and-rsst?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T13:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980383-trump-struck-twice-on-a-saturday-a-cuba-weekend-could-be-coming-next?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:49:39+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Visa: A Never-Sell Stock, But I'd Wait For A Pullback (Rating Downgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979968-visa-a-never-sell-stock-but-id-wait-for-a-pullback-rating-downgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:45:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+      "desc": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
+      "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-43624261",
+      "pubDate": "2026-12-26T12:35:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980368-peak-inflation-doesnt-mean-weve-seen-the-low-of-this-correction?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Best Dividend Aristocrats For 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980381-best-dividend-aristocrats-for-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:24:09+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "My 2027 Outlook: A Major Market Pivot Is Coming",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980380-my-2027-outlook-major-market-pivot-coming?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:18:57+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Why REIT ETFs Are Surprisingly Easy To Beat",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979745-why-reit-etfs-are-surprisingly-easy-to-beat?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:15:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg",
+      "pubDate": "2026-12-26T12:12:17+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T12:11:19+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+      "image": "https://content-media.investing.com/news/LYNXNPEE4D04B_M.jpg",
+      "pubDate": "2026-12-26T08:14:01+00:00",
+      "source": "Investing.com"
+    },
+    {
       "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
@@ -43,212 +307,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "The Long-Term Strong Buy Bull Case For Meta",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980362-meta-long-term-strong-buy-bull-case?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T07:11:12+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
       "desc": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
       "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "image": null,
       "pubDate": "2026-12-26T06:00:01+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Neste: After A 36% Drop, The Normalized Case Is Back In Buy Territory",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980360-neste-after-a-36-percent-drop-the-normalized-case-is-back-in-buy-territory?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T05:30:16+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tunnels Could Be The Premium Tier Of Autonomous Mobility",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980358-tunnels-could-be-premium-tier-of-autonomous-mobility?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T05:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Economy And Stock Market Outlook For 2027 (Upgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980359-economy-and-stock-market-outlook-for-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T05:17:29+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Politics And The Markets 12/26/26",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4975300-politics-and-the-markets-122626?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T05:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "DGRO: Looking Beyond The 2% Yield For Long-Term Retirement Income",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980356-dgro-looking-beyond-the-2-percent-yield-for-long-term-retirement-income?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:59:45+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Home Depot: Building A Stronger Business In A Weak Housing Market",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980357-home-depot-building-a-stronger-business-in-a-weak-housing-market?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:58:08+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "IAI: AI Risks Keep Mounting, But Brokers Are Turning Cheap",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980355-iai-ai-risks-keep-mounting-but-brokers-are-turning-cheap?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:54:06+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "AIBF: Robust Start, Unusual Exposures Make The ETF Worth Shortlisting",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980353-aibf-robust-start-unusual-exposures-make-the-etf-worth-shortlisting?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:50:39+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "FRDM: A Better Way To Invest In Emerging Markets",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980352-frdm-a-better-way-to-invest-in-emerging-markets?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:44:58+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Broadcom's Earnings Growth Is Spectacular, But How Much Is Already Priced In?",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980350-broadcoms-earnings-growth-is-spectacular-but-how-much-is-already-priced-in?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:39:16+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Stellantis: Contrarian Value, Large Upside, Not For The Risk-Averse",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980349-stellantis-contrarian-value-large-upside-not-for-the-risk-averse?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:27:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "SentinelOne: Margin Expansion And Agentic AI Could Fuel A 2027 Re-Rating",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980348-sentinelone-margin-expansion-and-agentic-ai-could-fuel-a-2027-re-rating?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:21:03+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Erie Indemnity Is Winning New Customers, But Can It Keep Them?",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980347-erie-indemnity-is-winning-new-customers-but-can-it-keep-them?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:13:42+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Henry Schein Keeps Giving Investors Something To Smile About",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980345-henry-schein-keeps-giving-investors-something-to-smile-about?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T04:00:20+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Santa Claus Rally As 2026 Comes To A Close",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980354-santa-claus-rally-as-2026-comes-to-close?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:55:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Gabelli Closed-End Funds: Q3 2026 Insights From Value Portfolio Managers",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980351-gabelli-closed-end-funds-q3-2026-insights-from-value-portfolio-managers?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:50:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "NNN REIT: Pick Up This High-Yielding REIT Deal",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980342-nnn-reit-pick-up-this-high-yielding-reit-deal?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:48:07+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "PCN: Positioned For Rate Hikes, But Returns Will Likely Still Disappoint",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980338-pcn-positioned-for-rate-hikes-but-returns-will-likely-still-disappoint?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:27:40+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Best Buy: Comps Soar To Five-Year High",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980337-best-buy-comps-soar-to-five-year-high?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:24:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Arista Networks: Ride The Data Center Networking Boom",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980335-arista-networks-ride-the-data-center-networking-boom?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:18:43+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "PGIM Quant Solutions International Equity Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980344-pgim-quant-solutions-international-equity-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T03:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "ClearBridge Large Cap Value Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980343-clearbridge-large-cap-value-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T02:50:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Invesco Real Estate Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980341-invesco-real-estate-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T02:45:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "BlackRock International V.I. Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980340-blackrock-international-vi-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T02:40:00+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
@@ -307,14 +371,6 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Hackers stole payment data in cyber incident at Italy’s Nexi, company blog says",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg",
-      "pubDate": "2026-12-25T16:36:23+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
@@ -347,36 +403,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "desc": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "image": null,
-      "pubDate": "2026-12-25T12:00:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
       "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-88436405",
       "pubDate": "2026-12-25T11:30:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Uzbek president promises banking privatisations and IPOs in 2027",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-5104083",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0AP_L.jpg",
-      "pubDate": "2026-12-25T11:12:39+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China Merchants Bank says leaked data claim is fake- Caixin Global Investing.com",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/china-merchants-bank-says-leaked-data-claim-is-fake-caixin-global---investingcom-5104079",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEL04053_L.jpg",
-      "pubDate": "2026-12-25T10:18:56+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
@@ -419,30 +451,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-      "desc": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-29429589",
-      "pubDate": "2026-12-24T21:03:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "desc": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-84333710",
-      "pubDate": "2026-12-24T21:00:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "desc": "“If they can afford a $1,000 dog, they don’t need my help.”",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-45176413",
-      "pubDate": "2026-12-24T20:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
       "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
       "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
@@ -451,43 +459,11 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "desc": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "image": null,
-      "pubDate": "2026-12-24T16:34:28+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
       "desc": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
       "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
       "image": null,
       "pubDate": "2026-12-24T16:11:59+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-      "desc": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-      "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-      "image": null,
-      "pubDate": "2026-12-24T14:18:35+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-      "desc": "Bitmine is down about 51% this year, while ether has fallen 48%.",
-      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-      "image": null,
-      "pubDate": "2026-12-24T13:43:10+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-      "desc": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
-      "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
-      "image": null,
-      "pubDate": "2026-12-24T13:15:01+00:00",
       "source": "CNBC Markets"
     }
   ]
