@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T14:39:55.284361+00:00",
+  "generatedAt": "2026-12-26T19:09:01.881304+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "name": "MarketWatch",
@@ -34,6 +34,182 @@
     }
   ],
   "items": [
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88436405",
+      "pubDate": "2026-12-26T18:45:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+      "desc": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-58821547",
+      "pubDate": "2026-12-26T18:38:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "desc": "“We’re both married, and over the decades we’ve raised children.”",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-00924947",
+      "pubDate": "2026-12-26T18:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "desc": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-62481411",
+      "pubDate": "2026-12-26T18:15:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "desc": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-71332581",
+      "pubDate": "2026-12-26T18:12:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88436405",
+      "pubDate": "2026-12-26T18:00:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "desc": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-76967397",
+      "pubDate": "2026-12-26T17:56:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980404-fidelity-emerging-markets-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T17:20:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "desc": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "image": null,
+      "pubDate": "2026-12-26T17:15:53+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Franklin High Income Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980403-franklin-high-income-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T17:15:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+      "desc": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
+      "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-73090214",
+      "pubDate": "2026-12-26T17:10:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Janus Henderson Global Multi-Asset Capital Preservation Managed Account Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980402-janus-henderson-global-multi-asset-capital-preservation-managed-account-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T17:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Columbia Small Cap Growth Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980401-columbia-small-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T17:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Banc of California: Expect The High-Yield Preferred Shares To Be Called In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4979963-banc-of-california-expect-the-high-yield-preferred-shares-to-be-called-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T16:35:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "FDHY: Factor Screening Beats HYG And Peers",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T16:17:22+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "A Quiet Close To The Year On Wall Street",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980258-a-quiet-close-to-the-year-on-wall-street?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T16:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ClearBridge Small Cap Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980400-clearbridge-small-cap-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T16:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+      "image": "https://content-media.investing.com/news/LYNXNPEE9L14S_M.jpg",
+      "pubDate": "2026-12-26T15:46:22+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+      "desc": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-85477992",
+      "pubDate": "2026-12-26T15:42:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Two Hot +12% Yields To Heat Up Your Portfolio",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980346-two-hot-plus-12-percent-yields-to-heat-up-your-portfolio?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T15:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Northern Small Cap Index Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980399-northern-small-cap-index-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T15:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "desc": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
+      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-41093362",
+      "pubDate": "2026-12-26T15:10:00+00:00",
+      "source": "MarketWatch"
+    },
     {
       "title": "Lumentum: With Or Without Marvell, This Is Not The End",
       "desc": "",
@@ -123,14 +299,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-      "desc": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-76392454",
-      "pubDate": "2026-12-26T14:04:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Lumentum: The Market Is Mispricing 2027 Earnings",
       "desc": "",
       "link": "https://seekingalpha.com/article/4980377-lumentum-market-mispricing-2027-earnings?source=feed_all_articles",
@@ -187,108 +355,12 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Caterpillar: I'm Downgrading, Though Gas Compression Has My Attention",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980384-caterpillar-im-downgrading-though-gas-compression-has-my-attention?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T13:36:59+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "How To Invest For A Potential 2027 Downturn: 8 Funds With $5,000 Income",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979951-how-to-invest-for-potential-2027-downturn-8-funds-with-5000-income?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T13:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-      "desc": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
-      "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-54187033",
-      "pubDate": "2026-12-26T13:01:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "How I Use Capital-Efficient ETFs Like NTSX And RSST",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980038-how-i-use-capital-efficient-etfs-like-ntsx-and-rsst?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T13:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980383-trump-struck-twice-on-a-saturday-a-cuba-weekend-could-be-coming-next?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:49:39+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Visa: A Never-Sell Stock, But I'd Wait For A Pullback (Rating Downgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979968-visa-a-never-sell-stock-but-id-wait-for-a-pullback-rating-downgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:45:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-      "desc": "Vijay Govindarajan and Amos Winter, authors of ‘Global by Design,’ explain why products built for poor countries can disrupt rich ones",
-      "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-43624261",
-      "pubDate": "2026-12-26T12:35:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Peak Inflation Doesn't Mean We've Seen The Low Of This Correction",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980368-peak-inflation-doesnt-mean-weve-seen-the-low-of-this-correction?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Best Dividend Aristocrats For 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980381-best-dividend-aristocrats-for-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:24:09+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "My 2027 Outlook: A Major Market Pivot Is Coming",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980380-my-2027-outlook-major-market-pivot-coming?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:18:57+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Why REIT ETFs Are Surprisingly Easy To Beat",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979745-why-reit-etfs-are-surprisingly-easy-to-beat?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:15:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg",
       "pubDate": "2026-12-26T12:12:17+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "ASML: Chip Controls Vs. Rare Earth Metallica, And Why Nothing Else Matters",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980379-asml-chip-controls-vs-rare-earth-metallica-nothing-else-matters?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T12:11:19+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
@@ -331,44 +403,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-88436405",
-      "pubDate": "2026-12-25T20:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "desc": "“Her employer does not offer any retirement plan.”",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-85577589",
-      "pubDate": "2026-12-25T20:12:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "desc": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-62481411",
-      "pubDate": "2026-12-25T19:15:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Goods trade balance and retail inventories among key data due Monday",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
       "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg",
       "pubDate": "2026-12-25T19:00:52+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "desc": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-83833120",
-      "pubDate": "2026-12-25T18:33:00+00:00",
-      "source": "MarketWatch"
     },
     {
       "title": "Israel stocks lower at close of trade; TA 35 down 0.82%",
@@ -385,38 +425,6 @@
       "image": "https://content-media.investing.com/news/Istanbul_Stock_Exchange_M_1440056250.jpg",
       "pubDate": "2026-12-25T15:30:03+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.35%",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
-      "image": "https://content-media.investing.com/news/LYNXMPEM3E1BM_1200_L.jpg",
-      "pubDate": "2026-12-25T15:10:03+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-81259084",
-      "pubDate": "2026-12-25T13:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-88436405",
-      "pubDate": "2026-12-25T11:30:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
-      "desc": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
-      "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-09042543",
-      "pubDate": "2026-12-25T10:05:00+00:00",
-      "source": "MarketWatch"
     },
     {
       "title": "Copper faces a $332 billion mining investment gap even as prices slide",
@@ -448,22 +456,6 @@
       "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
       "image": null,
       "pubDate": "2026-12-24T22:35:24+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-      "desc": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-      "link": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-      "image": null,
-      "pubDate": "2026-12-24T16:44:04+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-      "desc": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "image": null,
-      "pubDate": "2026-12-24T16:11:59+00:00",
       "source": "CNBC Markets"
     }
   ]
