@@ -1,7 +1,7 @@
 {
   "sources": {
     "BEA": {
-      "checkedAt": "2026-12-27T05:57:29.734328Z",
+      "checkedAt": "2026-12-27T13:34:31.851917Z",
       "events": [
         {
           "title": "Personal Income and Outlays, December 2026",
@@ -32,11 +32,17 @@
           "time": "2027-05-27T12:30:00Z",
           "source": "BEA",
           "url": "https://www.bea.gov/news/schedule"
+        },
+        {
+          "title": "Personal Income and Outlays, May 2027",
+          "time": "2027-06-25T12:30:00Z",
+          "source": "BEA",
+          "url": "https://www.bea.gov/news/schedule"
         }
       ]
     },
     "Federal Reserve": {
-      "checkedAt": "2026-12-27T05:57:29.734328Z",
+      "checkedAt": "2026-12-27T13:34:31.851917Z",
       "events": [
         {
           "title": "FOMC meeting",
