@@ -1407,3 +1407,10 @@ RELATED['amazon-leo-spacex-starlink-launch-gap-december-2026'] = ['amazon-global
 RELATED['china-industrial-profits-electronics-november-2026'] = ['china-loan-prime-rates-december-2026', 'intel-nvidia-china-crescent-island-ai-chips-2026', 'yuan-us-china-truce-2026-12-24']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('zcash-sapling-withdrawal-pause-miner-poll-december-2026')
 RELATED['zcash-sapling-withdrawal-pause-miner-poll-december-2026'] = ['zcash-nu7-upgrade-faster-blocks-fee-reserve-2026', 'zcash-bowe-grants-subsidy-reserve-proposal-2026', 'sec-crypto-custody-broker-dealer-rules-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('broadcom-ai-rack-lease-guarantees-anthropic-2026')
+RELATED['broadcom-ai-rack-lease-guarantees-anthropic-2026'] = ['broadcom-ai-networking-ocp-2026', 'nscale-monarch-anthropic-financing-pause-2026', 'anthropic-nvidia-17-billion-chip-financing-talks-2026']
+RELATED['uk-construction-hiring-housing-target-2035'] = ['uk-state-investment-capital-budget-october-2026', 'uk-october-gdp-flat-services-2026', 'uk-inflation-november-petrol-food-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('us-government-bitcoin-transfers-reserve-coinbase-prime-2026')
+RELATED['us-government-bitcoin-transfers-reserve-coinbase-prime-2026'] = ['doj-seize-1-2-billion-binance-hack-2026', 'sec-crypto-custody-broker-dealer-rules-2026', 'deutsche-bank-digital-asset-custody-paying-clients-november-2026']
