@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T02:29:36.006947+00:00",
+  "generatedAt": "2026-12-27T09:24:24.680771+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "MarketWatch",
@@ -35,36 +35,268 @@
   ],
   "items": [
     {
-      "title": "Allspring Diversified Capital Builder Fund Q3 2026 Commentary",
+      "title": "CareDx: TAM Isn't As High As Suggested. Initiated At Sell",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980416-allspring-diversified-capital-builder-fund-q3-2026-commentary?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4980447-caredx-tam-isnt-as-high-as-suggested-initiated-at-sell?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-12-27T02:10:00+00:00",
+      "pubDate": "2026-12-27T09:08:22+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Nomura Value Fund Q3 2026 Commentary",
+      "title": "SEPQ: The Middle Ground Between QQQI And GPIQ",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980415-nomura-value-fund-q3-2026-commentary?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4980446-sepq-the-middle-ground-between-qqqi-and-gpiq?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-12-27T02:00:00+00:00",
+      "pubDate": "2026-12-27T08:57:24+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Northern Small Cap Value Fund Q3 2026 Commentary",
+      "title": "Amphenol Continues To Fire On All Cylinders: Upgrading To Strong Buy",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980414-northern-small-cap-value-fund-q3-2026-commentary?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4980445-amphenol-continues-to-fire-on-all-cylinders-upgrading-to-strong-buy?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-12-27T01:55:00+00:00",
+      "pubDate": "2026-12-27T08:26:18+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "John Hancock 529 Enrollment-Based Portfolio Q3 2026 Commentary",
+      "title": "UBS names top small- and mid-cap biotech picks for 2027",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980413-john-hancock-529-enrollment-based-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
+      "image": "https://content-media.investing.com/news/BioNTech_800x533_L_1622636705.jpg",
+      "pubDate": "2026-12-27T08:04:11+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Micron: My Main Bet Is On Physical AI By 2030",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980444-micron-my-main-bet-is-on-physical-ai-by-2030?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-12-27T01:30:00+00:00",
+      "pubDate": "2026-12-27T07:32:25+00:00",
       "source": "Seeking Alpha"
+    },
+    {
+      "title": "Amphenol Is A Buy: Reasonable Value For Capturing AI Upside In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980443-amphenol-is-a-buy-reasonable-value-for-capturing-ai-upside-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T07:27:46+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Equinor: Why My Rating Was Good And Remains At 280 NOK",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980442-equinor-why-my-rating-was-good-and-remains-at-280-nok?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T07:13:07+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "AMN Healthcare Services: After +100% Share Price Run Over 1 Year, Downgrade To Hold",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980440-amn-healthcare-services-downgrade-to-hold-after-plus-100-percent-share-price-run?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T06:45:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "China securities group urges coordinated support to stabilize stock market: report",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+      "image": "https://content-media.investing.com/news/ShanghaiStockExchange_800x533_L_1615895351.jpg",
+      "pubDate": "2026-12-27T06:41:51+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "desc": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-81259084",
+      "pubDate": "2026-12-27T06:27:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "desc": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "image": null,
+      "pubDate": "2026-12-27T06:00:01+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ02M_L.jpg",
+      "pubDate": "2026-12-27T05:36:19+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Weekend Commentary: Just The Facts For Now",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980438-weekend-commentary-just-the-facts-for-now?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T05:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Israel kills Hezbollah military commander near Beirut",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
+      "pubDate": "2026-12-27T05:28:25+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Politics And The Markets 12/27/26",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4975302-politics-and-the-markets-122726?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T05:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "VFLO: Index FCF Yield ETF, Cheap Valuation, Strong Performance, And Momentum",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980437-vflo-index-fcf-yield-etf-cheap-valuation-strong-performance-and-momentum?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:59:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "LVHI: How A Portfolio Of Boring Dividend Stocks Returned 17% A Year",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980436-lvhi-how-a-portfolio-of-boring-dividend-stocks-returned-17-percent-a-year?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:57:27+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "UTEN: Not Our Preferred Way To Revisit Duration Bets, Anyway Out Of Favor",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980435-uten-not-our-preferred-way-to-revisit-duration-bets-anyway-out-of-favour?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:53:40+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "GPIQ Currently Yields Around 10%, But The Income Has A Cost",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980433-gpiq-currently-yields-around-10-percent-but-the-income-has-a-cost?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:37:03+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "FDLO: More Defensive AI Exposure",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980431-fdlo-more-defensive-ai-exposure?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:18:56+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "EUSA: Broadening Beyond Mega Cap Tech Likely To Continue In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980427-eusa-broadening-beyond-mega-cap-tech-likely-to-continue-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:08:32+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "MVLL: Bullish On Marvell, Cautious On Holding The 2x ETF",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980425-marvells-selloff-looks-overdone-buy-into-the-lumentum-acquisition?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T04:03:01+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Bending Spoons: A Big Bet On Future Acquisitions",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980423-bending-spoons-a-big-bet-on-future-acquisitions?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:55:35+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "I Will Give Kohl's The Benefit Of The Doubt, Upgrading To A Speculative Buy",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980420-give-kohls-the-benefit-of-doubt-upgrading-to-speculative-buy?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:41:43+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Putnam U.S. Large Cap Value Equity Concentrated SMA Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980434-putnam-us-large-cap-value-equity-concentrated-sma-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:40:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "IHF: Healthcare Policy Unknowns, But A Low Valuation And Alpha Keep Me Bullish",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980419-ihf-healthcare-policy-unknowns-but-a-low-valuation-and-alpha-keep-me-bullish?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:37:16+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Invesco Income Allocation Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980432-invesco-income-allocation-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:35:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "EYLD: Emerging Shareholder Yield Should Keep Working In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980418-eyld-emerging-shareholder-yield-should-keep-working-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:27:48+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "BlackRock Floating Rate Income Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980430-blackrock-floating-rate-income-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:20:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "QQQM: Potential Outperformance Candidate In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980417-qqqm-potential-outperformance-candidate-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:15:54+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Fidelity Select Communication Services Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980428-fidelity-select-communication-services-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T03:15:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Musk says SpaceX to give two shares to newly claimed child accounts",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM1C17Y_L.jpg",
+      "pubDate": "2026-12-27T03:09:24+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ012_L.jpg",
+      "pubDate": "2026-12-27T02:30:25+00:00",
+      "source": "Investing.com"
     },
     {
       "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
@@ -83,38 +315,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-27T00:20:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-27T00:10:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980410-invesco-balanced-risk-allocation-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-27T00:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T23:55:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Coinbase says hackers exploited bug to steal corporate cash",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
@@ -131,36 +331,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "Ford: Cutting Costs With Earnings Stuck In Neutral",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980406-ford-cutting-costs-with-earnings-stuck-in-neutral?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T21:16:15+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Weekly Indicators: Little Change On The Surface",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980405-weekly-indicators-little-change-on-the-surface?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T21:08:31+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
       "desc": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
       "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
       "image": null,
       "pubDate": "2026-12-26T21:04:40+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "China’s lab-grown diamond boom, fading demand squeeze global industry",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP00H_L.jpg",
-      "pubDate": "2026-12-26T20:48:22+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
@@ -185,14 +361,6 @@
       "image": "https://images.mktw.net/im-38260927",
       "pubDate": "2026-12-26T19:15:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Canada’s Rogers Communications says cyber incident hit some internet, TV customers",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/canadas-rogers-communications-says-cyber-incident-hit-some-internet-tv-customers-5104164",
-      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
-      "pubDate": "2026-12-26T18:53:05+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -243,150 +411,6 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-      "desc": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-76967397",
-      "pubDate": "2026-12-26T17:56:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Fidelity Emerging Markets Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980404-fidelity-emerging-markets-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T17:20:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Franklin High Income Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980403-franklin-high-income-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T17:15:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Janus Henderson Global Multi-Asset Capital Preservation Managed Account Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980402-janus-henderson-global-multi-asset-capital-preservation-managed-account-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T17:05:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Columbia Small Cap Growth Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980401-columbia-small-cap-growth-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T17:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Banc of California: Expect The High-Yield Preferred Shares To Be Called In 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4979963-banc-of-california-expect-the-high-yield-preferred-shares-to-be-called-in-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T16:35:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "FDHY: Factor Screening Beats HYG And Peers",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980398-fdhy-factor-screening-beats-hyg-and-peers?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T16:17:22+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "A Quiet Close To The Year On Wall Street",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980258-a-quiet-close-to-the-year-on-wall-street?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T16:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "ClearBridge Small Cap Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980400-clearbridge-small-cap-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T16:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
-      "image": "https://content-media.investing.com/news/LYNXNPEE9L14S_M.jpg",
-      "pubDate": "2026-12-26T15:46:22+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Two Hot +12% Yields To Heat Up Your Portfolio",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980346-two-hot-plus-12-percent-yields-to-heat-up-your-portfolio?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T15:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Northern Small Cap Index Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980399-northern-small-cap-index-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T15:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Lumentum: With Or Without Marvell, This Is Not The End",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980396-lumentum-with-or-without-marvell-this-is-not-end?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:31:40+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Sangdong Goes 24/7: Almonty Strong Buy Reaffirmed After 40% Drop",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980395-sangdong-goes-24-7-almonty-strong-buy-reaffirmed-after-40-percent-drop?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:26:42+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Calix: Software Is Delivering; Now Earnings Need To Catch Up",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980394-calix-software-is-delivering-now-earnings-need-to-catch-up?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:25:49+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980366-spacex-scarcity-premium-is-fading-capex-risks-heighten-amid-tight-funding?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:20:02+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "KPMG approves funding package for Australian business amid audit scandal",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0ZV_L.jpg",
-      "pubDate": "2026-12-26T14:18:19+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "VIG: Superior To SCHD In Terms Of Dividend Growth",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980393-vig-superior-to-schd-in-terms-of-dividend-growth?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:17:49+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
       "desc": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
       "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
@@ -401,22 +425,6 @@
       "image": null,
       "pubDate": "2026-12-26T13:52:10+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBO0FV_L.jpg",
-      "pubDate": "2026-12-26T12:12:17+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Japan Airlines, ANA cancel 117 flights amid Japan snowstorm",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
-      "image": "https://content-media.investing.com/news/LYNXNPEE4D04B_M.jpg",
-      "pubDate": "2026-12-26T08:14:01+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
