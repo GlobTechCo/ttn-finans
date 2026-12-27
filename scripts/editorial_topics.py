@@ -1400,3 +1400,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['tesla-cybercab-299-subscription-private-owners'] = ['uber-verne-pony-ai-berlin-robotaxi-tests-2027', 'waymo-amd-autonomous-driving-chips-partnership-2026', 'tesla-spacex-merger-talks-collapse-december-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('coinbase-deposit-bug-corporate-funds-december-2026')
 RELATED['coinbase-deposit-bug-corporate-funds-december-2026'] = ['coinbase-paypal-crypto-quantum-security-roadmaps-december-2026', 'ice-futures-us-usdc-crypto-margin-collateral-2026', 'coinbase-derivatives-crypto-binary-market-makers-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('amazon-leo-spacex-starlink-launch-gap-december-2026')
+RELATED['amazon-leo-spacex-starlink-launch-gap-december-2026'] = ['amazon-globalstar-fcc-acquisition-approval-2026', 'spacex-80000-cell-sites-wireless-talks-2026', 'amazon-q3-2026-holiday-outlook-aws-cash-flow']
+RELATED['china-industrial-profits-electronics-november-2026'] = ['china-loan-prime-rates-december-2026', 'intel-nvidia-china-crescent-island-ai-chips-2026', 'yuan-us-china-truce-2026-12-24']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('zcash-sapling-withdrawal-pause-miner-poll-december-2026')
+RELATED['zcash-sapling-withdrawal-pause-miner-poll-december-2026'] = ['zcash-nu7-upgrade-faster-blocks-fee-reserve-2026', 'zcash-bowe-grants-subsidy-reserve-proposal-2026', 'sec-crypto-custody-broker-dealer-rules-2026']
