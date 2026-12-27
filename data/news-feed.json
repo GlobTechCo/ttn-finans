@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T22:52:53.377729+00:00",
+  "generatedAt": "2026-12-27T02:29:36.006947+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 7
+      "count": 4
     },
     {
       "name": "MarketWatch",
@@ -34,6 +34,94 @@
     }
   ],
   "items": [
+    {
+      "title": "Allspring Diversified Capital Builder Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980416-allspring-diversified-capital-builder-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T02:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Nomura Value Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980415-nomura-value-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T02:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Northern Small Cap Value Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980414-northern-small-cap-value-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T01:55:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "John Hancock 529 Enrollment-Based Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980413-john-hancock-529-enrollment-based-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T01:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ002_L.jpg",
+      "pubDate": "2026-12-27T00:42:15+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SK Hynix begins mass production of next-generation HBM4E chips",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMA21PI_L.jpg",
+      "pubDate": "2026-12-27T00:25:33+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Gabelli CEFs: Q3 2026 Insights From Growth Portfolio Managers",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980412-gabelli-cefs-q3-2026-insights-from-growth-portfolio-managers?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T00:20:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Western Asset Diversified Income Fund Inc. Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980411-western-asset-diversified-income-fund-inc-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T00:10:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Invesco Balanced-Risk Allocation Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980410-invesco-balanced-risk-allocation-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-27T00:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "BlackRock Multi-Asset Income Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4980409-blackrock-multi-asset-income-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-26T23:55:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg",
+      "pubDate": "2026-12-26T23:30:24+00:00",
+      "source": "Investing.com"
+    },
     {
       "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
       "desc": "",
@@ -299,22 +387,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "One Detail Made Me Rethink Every BDC I Own",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980397-one-detail-made-me-rethink-every-bdc-i-own?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:15:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Follow The Insiders: The Williams Companies Has An Excellent Future",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980392-follow-the-insiders-wmb-has-an-excellent-future?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:06:30+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
       "desc": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
       "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
@@ -323,60 +395,12 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Celestica Leads The AI Ethernet Switch Market",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980391-celestica-leads-ai-ethernet-switch-market?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:04:29+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "SPHQ: Buy For Reliability And Resilience In 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980390-sphq-buy-for-reliability-and-resilience-in-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:04:28+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Lumentum: The Market Is Mispricing 2027 Earnings",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980377-lumentum-market-mispricing-2027-earnings?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T14:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "FITZ: High-Quality Strategy Worth Shortlisting, A Hold",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980389-fitz-high-quality-strategy-worth-shortlisting-a-hold?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T13:57:45+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Asbury Automotive Is Cheap, But Conditions Warrant A Downgrade",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980388-asbury-automotive-cheap-conditions-warrant-downgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T13:56:03+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Buffett's children remain in control at Berkshire... for now",
       "desc": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
       "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
       "image": null,
       "pubDate": "2026-12-26T13:52:10+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "RELX: A Strong Business With Much Of Its Growth Priced In",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980387-relx-a-strong-business-with-much-of-its-growth-priced-in?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-26T13:48:18+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Italy’s Nexi says card data relating to 42,000 transactions affected in hack",
@@ -400,54 +424,6 @@
       "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "image": null,
       "pubDate": "2026-12-26T06:00:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Russia stocks higher at close of trade; MOEX Russia Index up 1.08%",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
-      "image": "https://content-media.investing.com/news/LYNXMPEA7S070_M.jpg",
-      "pubDate": "2026-12-25T21:20:03+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBN0YM_L.jpg",
-      "pubDate": "2026-12-25T21:00:20+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Goods trade balance and retail inventories among key data due Monday",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
-      "image": "https://content-media.investing.com/news/LYNXMPEBBR0PM_M.jpg",
-      "pubDate": "2026-12-25T19:00:52+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "desc": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "image": null,
-      "pubDate": "2026-12-25T02:26:05+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-      "desc": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-      "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-      "image": null,
-      "pubDate": "2026-12-25T01:00:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "desc": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "image": null,
-      "pubDate": "2026-12-25T00:22:25+00:00",
       "source": "CNBC Markets"
     }
   ]
