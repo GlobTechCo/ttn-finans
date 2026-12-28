@@ -105,6 +105,41 @@ def reliable_lastmod(root, page, existing=''):
     return existing
 
 
+
+def write_section_sitemaps(root, text):
+    """Derive disjoint section feeds from the verified URL list on every build."""
+    filenames = {'Market Analysis': 'ttn-markets.xml',
+                 'Tech & AI': 'ttn-technology.xml', 'Crypto': 'ttn-crypto.xml'}
+    catalog = (root / 'articles.js').read_text(encoding='utf-8')
+    articles = json.loads(catalog.split('=', 1)[1].strip().removesuffix(';'))
+    section = {BASE + item['id'] + '.html': filenames[item['section']] for item in articles}
+    assert len(section) == len(articles), 'Duplicate article identifier'
+    feeds = {name: ET.Element('urlset', xmlns=NS['s']) for name in ['ttn-pages.xml', *filenames.values()]}
+    seen = set()
+    for entry in ET.fromstring(text).findall('s:url', NS):
+        url = entry.findtext('s:loc', namespaces=NS)
+        assert url.startswith(BASE) and url not in seen and url != BASE + 'index.html', url
+        seen.add(url)
+        row = ET.SubElement(feeds[section.get(url, 'ttn-pages.xml')], 'url')
+        ET.SubElement(row, 'loc').text = url
+        stamp = entry.findtext('s:lastmod', namespaces=NS)
+        if stamp:
+            ET.SubElement(row, 'lastmod').text = stamp
+    assert section.keys() <= seen and BASE in seen, 'Incomplete canonical sitemap'
+    index = ET.Element('sitemapindex', xmlns=NS['s'])
+    for name, feed in feeds.items():
+        assert 0 < len(feed) <= 50000, name
+        ET.SubElement(ET.SubElement(index, 'sitemap'), 'loc').text = BASE + name
+    for name, doc in {**feeds, 'sitemap-index.xml': index}.items():
+        ET.indent(doc, space='  ')
+        data = ET.tostring(doc, encoding='utf-8', xml_declaration=True) + b'\n'
+        assert len(data) < 50 * 1024 * 1024 and len(ET.fromstring(data)) == len(doc)
+        path = root / name
+        if not path.exists() or path.read_bytes() != data:
+            path.write_bytes(data)
+        print(f'{name}: {len(doc)} entries')
+
+
 def refresh_sitemap(root=ROOT):
     root = Path(root)
     path = root / 'sitemap.xml'
@@ -156,6 +191,7 @@ def refresh_sitemap(root=ROOT):
     if not companion.exists() or companion.read_text() != listing:
         companion.write_text(listing, encoding='utf-8')
     print(f'Sitemap: added {len(additions)} canonical pages; corrected {len(updates)} modification dates; corrected {repaired} field orders; {len(existing) + len(additions)} total URLs.')
+    write_section_sitemaps(root, text)
     return len(additions)
 
 
