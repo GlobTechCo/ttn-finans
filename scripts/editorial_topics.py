@@ -1414,3 +1414,10 @@ RELATED['broadcom-ai-rack-lease-guarantees-anthropic-2026'] = ['broadcom-ai-netw
 RELATED['uk-construction-hiring-housing-target-2035'] = ['uk-state-investment-capital-budget-october-2026', 'uk-october-gdp-flat-services-2026', 'uk-inflation-november-petrol-food-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('us-government-bitcoin-transfers-reserve-coinbase-prime-2026')
 RELATED['us-government-bitcoin-transfers-reserve-coinbase-prime-2026'] = ['doj-seize-1-2-billion-binance-hack-2026', 'sec-crypto-custody-broker-dealer-rules-2026', 'deutsche-bank-digital-asset-custody-paying-clients-november-2026']
+
+# Approved ZIP auto-publication
+RELATED['gold-below-3600-fed-rate-hike-december-28-2026'] = ['gold-hedge-explainer', 'dxy-dollar-index-explained', 'us-dollar-21-month-high-fed-rate-expectations-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('asml-shares-europe-us-ai-chip-bill-december-2026')
+RELATED['asml-shares-europe-us-ai-chip-bill-december-2026'] = ['asml-q3-2026-ai-demand', 'nvidia-h200-china-procurement-export-controls-november-2026', 'ai-chips-bottlenecks-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('turbos-finance-sui-shutdown-withdrawal-february-2027')
+RELATED['turbos-finance-sui-shutdown-withdrawal-february-2027'] = ['defi-basics-explained', 'etherfi-zeal-assets-wallet-migration-october-2026', 'babylon-kraken-staking-value-locked-2026']
