@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T21:01:39.751195+00:00",
+  "generatedAt": "2026-12-28T00:57:45.052195+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "name": "MarketWatch",
@@ -34,6 +34,150 @@
     }
   ],
   "items": [
+    {
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ012_L.jpg",
+      "pubDate": "2026-12-28T00:42:18+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104224",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBP0DM_L.jpg",
+      "pubDate": "2026-12-28T00:37:13+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ002_L.jpg",
+      "pubDate": "2026-12-28T00:36:38+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ02M_L.jpg",
+      "pubDate": "2026-12-28T00:36:25+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88436405",
+      "pubDate": "2026-12-28T00:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Japan’s SMFG to acquire India’s Yes Bank in $8.1 bln deal, Nikkei reports",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/japans-smfg-to-acquire-indias-yes-bank-in-81-bln-deal-nikkei-reports-5104221",
+      "image": "https://content-media.investing.com/news/YesBank_800x533_L_1598543794.jpg",
+      "pubDate": "2026-12-28T00:18:16+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "desc": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-56326553",
+      "pubDate": "2026-12-28T00:15:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "desc": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "image": null,
+      "pubDate": "2026-12-27T23:54:57+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "U.S. stock futures dip as Trump lets China AI chip bill become law",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+      "image": "https://content-media.investing.com/news/LYNXMPEM531LT_1200_L.jpg",
+      "pubDate": "2026-12-27T23:42:02+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "desc": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "image": null,
+      "pubDate": "2026-12-27T22:58:31+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "desc": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-29492890",
+      "pubDate": "2026-12-27T22:56:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "desc": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "image": null,
+      "pubDate": "2026-12-27T22:45:36+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "desc": "The Federal Reserve's December meeting minutes are the main event.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "image": null,
+      "pubDate": "2026-12-27T22:30:10+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM7C1HU_L.jpg",
+      "pubDate": "2026-12-27T22:30:09+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Trump says he won’t sign China chip bill but will let it become law",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "image": "https://content-media.investing.com/news/moved_LYNXNPEMAP0XO_1200_L.jpg",
+      "pubDate": "2026-12-27T22:16:04+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "desc": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-55163284",
+      "pubDate": "2026-12-27T21:54:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ0DX_L.jpg",
+      "pubDate": "2026-12-27T21:42:39+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+      "image": "https://content-media.investing.com/news/LYNXMPECB40LZ_M.jpg",
+      "pubDate": "2026-12-27T21:20:04+00:00",
+      "source": "Investing.com"
+    },
     {
       "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18%",
       "desc": "",
@@ -123,14 +267,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg",
-      "pubDate": "2026-12-27T17:34:52+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
       "desc": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
       "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
@@ -155,14 +291,6 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Why Piper Sandler thinks a surprise housing rebound could play out in 2027",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-piper-sandler-thinks-a-surprise-housing-rebound-could-play-out-in-2027-5104204",
-      "image": "https://content-media.investing.com/news/LYNXMPEB4J0G2_M.jpg",
-      "pubDate": "2026-12-27T16:35:15+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "AST SpaceMobile: This Is Not A Golden Buying Opportunity",
       "desc": "",
       "link": "https://seekingalpha.com/article/4980455-ast-spacemobile-this-is-not-a-golden-buying-opportunity?source=feed_all_articles",
@@ -179,35 +307,11 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/bank-of-america-picks-top-us-consumer-staples-stocks-for-2027-5104203",
-      "image": "https://content-media.investing.com/news/LYNXMPEB0Q0L6_M.jpg",
-      "pubDate": "2026-12-27T16:26:26+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
       "desc": "“My career was in finance, so I am savvier than many about money.”",
       "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-49276467",
       "pubDate": "2026-12-27T16:25:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ06B_L.jpg",
-      "pubDate": "2026-12-27T15:42:23+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-88436405",
-      "pubDate": "2026-12-27T15:30:00+00:00",
       "source": "MarketWatch"
     },
     {
@@ -267,22 +371,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Switzerland’s Rieter to cut 100 jobs at Heinsberg plant in Germany",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ084_L.jpg",
-      "pubDate": "2026-12-27T14:30:54+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ03S_L.jpg",
-      "pubDate": "2026-12-27T14:30:25+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Netlist: A Promising Second Act, But A Complicated Valuation",
       "desc": "",
       "link": "https://seekingalpha.com/article/4980471-netlist-a-promising-second-act-but-a-complicated-valuation?source=feed_all_articles",
@@ -299,22 +387,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-      "desc": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-      "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
-      "image": null,
-      "pubDate": "2026-12-27T14:17:41+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
-      "desc": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
-      "link": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
-      "image": null,
-      "pubDate": "2026-12-27T14:15:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "desc": "“If they can afford a $1,000 dog, they don’t need my help.”",
       "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
@@ -329,14 +401,6 @@
       "image": null,
       "pubDate": "2026-12-27T14:15:00+00:00",
       "source": "Seeking Alpha"
-    },
-    {
-      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "desc": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
-      "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-04397955",
-      "pubDate": "2026-12-27T14:00:00+00:00",
-      "source": "MarketWatch"
     },
     {
       "title": "A Rally Before The Ball Drops",
@@ -371,67 +435,11 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-      "desc": "“Her employer does not offer any retirement plan.”",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-85577589",
-      "pubDate": "2026-12-27T13:15:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-      "desc": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
-      "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-30282472",
-      "pubDate": "2026-12-27T13:15:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.66%",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEHB70FT_L.jpg",
-      "pubDate": "2026-12-27T12:45:04+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "UBS names top small- and mid-cap biotech picks for 2027",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/ubs-names-top-small-and-midcap-biotech-picks-for-2027-5104186",
-      "image": "https://content-media.investing.com/news/BioNTech_800x533_L_1622636705.jpg",
-      "pubDate": "2026-12-27T08:04:11+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "China securities group urges coordinated support to stabilize stock market: report",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-      "image": "https://content-media.investing.com/news/ShanghaiStockExchange_800x533_L_1615895351.jpg",
-      "pubDate": "2026-12-27T06:41:51+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
       "desc": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
       "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
       "image": null,
       "pubDate": "2026-12-27T06:00:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBQ02M_L.jpg",
-      "pubDate": "2026-12-27T05:36:19+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-      "desc": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-      "image": null,
-      "pubDate": "2026-12-26T21:04:40+00:00",
       "source": "CNBC Markets"
     },
     {
