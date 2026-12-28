@@ -2,7 +2,7 @@
 """Check published HTML, complete static discovery and generated card integrity."""
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import urlparse, unquote
+from urllib.parse import urlparse, unquote, urljoin
 from datetime import datetime, timezone
 import hashlib,json,re,xml.etree.ElementTree as ET
 from lxml import html
@@ -81,6 +81,9 @@ def verify():
         for image in doc.xpath('//img'):assert image.get('alt') is not None,(name,'image alt')
         for element in doc.xpath('//*[@href or @src]'):
             attr='href' if element.get('href') is not None else 'src';value=element.get(attr);u=urlparse(value)
+            if element.tag == 'a' and attr == 'href' and u.path:
+                resolved = urlparse(urljoin(BASE + name, value))
+                assert (resolved.netloc, unquote(resolved.path)) != ('globtechco.github.io', '/ttn-finans/index.html'), (name, 'Use canonical homepage link instead of index.html', value)
             if u.scheme in {'mailto','tel','data','javascript'}:continue
             if u.netloc and not value.startswith(BASE):continue
             if u.netloc:path=unquote(u.path.removeprefix('/ttn-finans/'))
