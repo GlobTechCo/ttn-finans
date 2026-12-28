@@ -1421,3 +1421,10 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['asml-shares-europe-us-ai-chip-bill-december-2026'] = ['asml-q3-2026-ai-demand', 'nvidia-h200-china-procurement-export-controls-november-2026', 'ai-chips-bottlenecks-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('turbos-finance-sui-shutdown-withdrawal-february-2027')
 RELATED['turbos-finance-sui-shutdown-withdrawal-february-2027'] = ['defi-basics-explained', 'etherfi-zeal-assets-wallet-migration-october-2026', 'babylon-kraken-staking-value-locked-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('singapore-megaspeed-nvidia-servers-december-28-2026')
+RELATED['singapore-megaspeed-nvidia-servers-december-28-2026'] = ['tech-ai-dell-ai-server-backlog-132-billion-q3-2026', 'nvidia-vera-rubin-cloud-rental-2026', 'intel-nvidia-china-crescent-island-ai-chips-2026']
+RELATED['us-oil-reserve-record-low-december-28-2026'] = ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'opec-plus-oil-output-2027-iran-war-supply-policy', 'iraq-weighs-opec-suspension-oil-quota-dispute-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('strategy-strc-buyback-bitcoin-december-28-2026')
+RELATED['strategy-strc-buyback-bitcoin-december-28-2026'] = ['strategy-q3-2026-bitcoin-profit-cfo-transition', 'msci-removes-strategy-index-november-30-bitcoin-treasury-november-12-2026', 'bitcoin-christmas-50000-us-etf-flows-2026']
