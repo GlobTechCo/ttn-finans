@@ -12,6 +12,29 @@ from html.parser import HTMLParser
 from editorial_topics import GROUPS, ANCHORS, RELATED
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# GitHub Pages serves both /ttn-finans/ and /ttn-finans/index.html.
+# Keep the file on disk but point navigation at the same URL as rel=canonical.
+_HOME_ALIAS = re.compile(
+    r"""(<a\b[^>]*?\s+href\s*=\s*["'])(?:(https://globtechco\.github\.io/ttn-finans/|/ttn-finans/)|\./)?index\.html(?=["'?#])""",
+    re.I,
+)
+
+
+def canonical_home_links(source):
+    return _HOME_ALIAS.sub(lambda m: m[1] + (m[2] or './'), source)
+
+
+def normalize_home_links(root):
+    changed = 0
+    for page in root.glob('*.html'):
+        original = page.read_bytes()
+        updated = canonical_home_links(original.decode('utf-8')).encode('utf-8')
+        if updated != original:
+            page.write_bytes(updated)
+            changed += 1
+    print(f'Canonical homepage links updated on {changed} pages.')
+
 class Links(HTMLParser):
     def __init__(self):super().__init__();self.links=[]
     def handle_starttag(self,tag,attrs):
@@ -364,6 +387,7 @@ def refresh():
     # Ensure full, accessible GA4 opt-in on every historical and new article.
     from repair_analytics_consent import repair as repair_analytics_consent
     repair_analytics_consent(ROOT)
+    normalize_home_links(ROOT)
     from refresh_sitemap import refresh_sitemap
     refresh_sitemap(ROOT)
     print(f'Refreshed {len(articles)} article links, three full topic archives and homepage fallbacks.')
