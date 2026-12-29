@@ -6,6 +6,7 @@ from html import escape
 from zoneinfo import ZoneInfo
 from audit_article_lengths import extract_article_text
 from article_tickers import expected_tickers
+from publication_history import RELEASES
 
 NY = ZoneInfo("America/New_York")
 SCHEMA = re.compile(r'(<script[^>]*type="application/ld\+json"[^>]*>)(.*?)(</script>)', re.S)
@@ -33,6 +34,19 @@ def normalize(root, articles):
         words = sum(len(p.split()) for p in paragraphs)
         assert words > 0, page
         stamp = article['date']
+        release = RELEASES.get(article['id'])
+        if release and stamp == release[0]:
+            stamp = release[1]
+
+        def modified(value):
+            instant = eastern(value)
+            if release and stamp == release[1]:
+                # An initial, pre-release edit becomes public at first deployment.
+                if instant == stamp[:10] or (len(instant) > 10 and
+                        datetime.fromisoformat(instant) < datetime.fromisoformat(stamp)):
+                    return stamp
+            return instant
+
         for block in SCHEMA.finditer(original):
             obj = json.loads(block[2])
             if not isinstance(obj, dict) or obj.get('@type') not in ('Article', 'NewsArticle'):
@@ -56,7 +70,7 @@ def normalize(root, articles):
                 return match[0]
             revised = dict(record, datePublished=stamp, wordCount=words)
             if record.get('dateModified'):
-                revised['dateModified'] = eastern(record['dateModified'])
+                revised['dateModified'] = modified(record['dateModified'])
             if revised == record:
                 return match[0]
             data = json.dumps(revised, ensure_ascii=False).replace('<', r'\u003c')
@@ -64,7 +78,7 @@ def normalize(root, articles):
 
         def date_tag(match):
             return re.sub(r'content="([^"]+)"', lambda v: 'content="' + (
-                stamp if match[1] == 'published' else eastern(v[1])) + '"', match[0])
+                stamp if match[1] == 'published' else modified(v[1])) + '"', match[0])
 
         text = DATE_META.sub(date_tag, SCHEMA.sub(schema, original))
         if len(stamp) > 10:

@@ -219,6 +219,9 @@ def verify():
         assert doc.xpath('//h1')[0].text_content()==a['title']
         schema=json.loads(doc.xpath('//script[@type="application/ld+json"]/text()')[0])
         from publication_integrity import eastern
+        assert len(a["date"]) > 10, (a["id"], "missing publication time")
+        byline = doc.xpath('//time[@datetime][1]/@datetime')
+        assert byline and byline[0] == a["date"], (a["id"], "incorrect publication byline")
         assert schema.get("wordCount", 0) > 0, (a["id"], "missing wordCount")
         for stamp in [a["date"], schema["datePublished"], schema.get("dateModified", a["date"])]:
             assert eastern(stamp) == stamp, (a["id"], "expected New York timestamp", stamp)
