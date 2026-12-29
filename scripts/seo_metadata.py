@@ -735,3 +735,38 @@ TITLES['ncua-genius-act-stablecoin-final-rule-december-2026'] = 'NCUA Advances G
 TITLES['tokyo-core-inflation-december-2026'] = 'Tokyo Core Inflation Rises to 3.1% in December'
 TITLES['xphor-shanghai-silicon-photonics-ipo-2026'] = 'Xphor Opens 263% Above Shanghai IPO Price'
 TITLES['bybit-flexusdt-perpetual-delisting-2026'] = 'How Bybit Sets the Final FLEXUSDT Price'
+
+# Complete search titles, including the December 29 archive review.
+TITLES.update({
+    "european-earnings-growth-stoxx-600-energy-2026": "Europe’s Earnings Growth Hits a Four-Year High",
+    "wall-street-week-ai-rout-jobs-report-fed-hike-bets": "Wall Street Weighs AI Selloff and Strong Jobs",
+    "ether-etf-outflows-bitmine-6-million-eth-liquidations-november-10": "Ether Near $2,120 as BitMine Adds to Holdings",
+    "bitcoin-reclaims-60000-weekend-rebound-november-21-2026": "Bitcoin Reclaims $60,000 After Sell-Off",
+    "apple-intelligence-china-alibaba-qwen-october-2026": "Apple Intelligence Plans China Launch With Qwen",
+    "bitcoin-etf-outflows-october-30-2026": "Bitcoin ETF Outflows Reported at $643 Million",
+    "korea-bank-blockchain-stablecoin-exclusion-2026": "Korea Excludes Stablecoins From Blockchain Trials",
+    "trump-canada-auto-tariff-deadline-ford-gm-2027": "Trump’s Canada Tariff Threat Puts Ford, GM on Edge",
+    "pnc-coinbase-usdc-corporate-payments-pilot-november-9-2026": "PNC and Coinbase Pilot USDC Corporate Payments",
+    "rba-november-2026-rate-hike-485": "Australia Raises Interest Rates to 4.85%",
+    "google-tpu-8tx-8i-max-ai-chips-cloud-november-9-2026": "Google Adds TPU 8tx and 8i Max to AI Chip Lineup",
+    "bitcoin-ether-etfs-1-65-billion-weekly-outflows": "Bitcoin and Ether ETFs Lose $1.65 Billion in a Week",
+    "openai-funding-target-cut-october-2026": "OpenAI Cuts Funding Target to $20 Billion, FT Says",
+    "binance-preliminary-bhutan-approval-asia-regulatory-hub-2026": "Binance Wins Preliminary Approval in Bhutan",
+    "uk-ai-ransomware-critical-infrastructure-2028": "UK Cyber Agency Warns of AI Ransomware Risk",
+    "goldman-bitcoin-premium-income-etf-withdrawal-2026": "Goldman Sachs Shelves Bitcoin Income ETF",
+    "binance-withdrawal-flows-stabilise-november-2-2026": "Binance Says Withdrawal Flows Are Stabilising",
+    "coinbase-kalshi-cftc-stock-perpetual-futures-lawsuit-november-10-2026": "Coinbase and Kalshi Back CFTC on Stock Futures",
+    "visa-monad-stablecoin-settlement-network-november-10-2026": "Visa Adds Monad to Stablecoin Settlement",
+    "oil-iran-diplomacy-market-risks-november-2026": "Oil Falls on Hopes for Iran Supply Relief",
+    "ansi-ev-charging-standards-gaps-october-2026": "ANSI Flags Gaps in EV Charging Reliability",
+    "us-retail-sales-november-holiday-shopping-2026": "US Retail Sales Stall as Holiday Shopping Picks Up",
+    "eba-explores-alternatives-eu-deposit-insurance-cross-border-banking-november-2026": "EU Watchdog Weighs Deposit Insurance Alternatives",
+    "binance-security-investigation-stablecoin-freezes-2026": "Binance Probes Incident as Issuers Freeze Billions",
+    "xrpl-token-permission-security-update-november-2026": "XRP Ledger Plans Fix After Validator Delay",
+    "nasdaq-correction-india-nifty-oil-crash-week-review": "India’s Nifty Surges as Oil Prices Slide",
+    "unicredit-germany-commerzbank-takeover-november-19-2026": "UniCredit and Germany Narrow Commerzbank Divide",
+    "msci-removes-strategy-index-november-30-bitcoin-treasury-november-12-2026": "MSCI to Drop Strategy at November 30 Close",
+    "helsing-clarity-military-ai-platform-palantir-november-2026": "Helsing Unveils Military AI Platform",
+    "openai-coding-agents-research-november-19-2026": "OpenAI Agents Complete 46% of Selected Tasks",
+    "sk-hynix-samsung-memory-rebound-december-29-2026": "SK Hynix Gains 2% as Samsung Rebounds"
+})

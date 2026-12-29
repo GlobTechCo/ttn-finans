@@ -70,3 +70,11 @@ Run checks appropriate to the actual change: skill validation for rules; `python
 Publish against the latest expected remote head without overwriting concurrent work. If ordinary push is unavailable, use authenticated GitHub blob/tree/commit/ref tools; compare uploaded blobs and use an expected-head lease. Do not change repository visibility as a workaround. Distinguish local changes, a saved remote commit, successful deployment and live verification in status reports.
 
 After a content/image/UI deployment, inspect the actual live article, image, homepage, relevant archive and social metadata; verify the affected interactive behavior. A remote commit alone is not proof of live publication. For rules-only changes, confirm the saved repository files without claiming a new article or UI deployment. Report the result, validation and any real blocker concisely in Ukrainian; complete authorized work without repeated confirmations, while honoring explicit image approval requirements.
+
+## Search titles, timestamps and article charts
+
+Write a complete, unique English seoTitle of 13–51 characters including spaces and punctuation. The site appends ` | TTN Finance` (14 characters). Validate the final 65-character limit before approval and before packaging. Rewrite overlong titles for meaning, keeping attribution and material qualifiers. Never cut a title mid-thought. The visible H1 and social headline are independent.
+
+Use America/New_York with the actual EST or EDT offset for all timed preparation, publication and modification fields. Preserve the instant when converting historical timestamps. Keep a historical calendar date alone if no reliable time exists. Never infer midnight. Use a 12-hour Eastern clock for readers.
+
+Crypto articles have no inline TradingView ticker controls. Keep site-wide market widgets. For Market Analysis and Tech & AI, verify the company, exchange and instrument for each ticker before publishing.

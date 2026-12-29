@@ -82,7 +82,8 @@ def publish(archive):
                 check(isinstance(requested_topic, str) and requested_topic in GROUPS, "Invalid editorial topic: " + slug)
             topic_assignments[slug] = requested_topic or topic.get(m["section"])
             parsed_date = datetime.datetime.fromisoformat(m["date"].replace("Z", "+00:00"))
-            check((len(m["date"]) == 10 and parsed_date.tzinfo is None) or parsed_date.tzinfo is not None, "Date must be date-only or include a timezone offset")
+            check(parsed_date.tzinfo is not None, "A new publication requires a verified timestamp with timezone")
+            m["date"] = parsed_date.astimezone(ZoneInfo("America/New_York")).isoformat()
             sources = m.get("sources", [])
             check(isinstance(sources, list) and len(sources) >= 1, "Every article needs at least one source")
             for source in sources:
@@ -488,15 +489,8 @@ def publish(archive):
             seo_title = str(m.get("seoTitle") or SEO_TITLES.get(slug) or m["title"]).strip()
             if seo_title.endswith(seo_suffix):
                 seo_title = seo_title[:-len(seo_suffix)].rstrip()
-            if len(seo_title + seo_suffix) > 65:
-                available = 65 - len(seo_suffix)
-                seo_title = seo_title[:available].rsplit(" ", 1)[0].rstrip(" ,:;-")
-                # Do not leave a dangling conjunction, article or preposition
-                # immediately before the site-name suffix.
-                trailing_stopwords = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "into", "of", "on", "or", "the", "to", "with"}
-                while seo_title.split() and seo_title.split()[-1].lower() in trailing_stopwords:
-                    seo_title = " ".join(seo_title.split()[:-1]).rstrip(" ,:;-")
-            check(len(seo_title) > 12, "SEO title cannot be shortened: " + slug)
+            check(13 <= len(seo_title) <= 65 - len(seo_suffix),
+                  f"{slug}: write a complete 13–51 character seoTitle before import (65 with site name)")
             new_title = html_std.escape(seo_title + seo_suffix)
             # Keep the single canonical Article JSON-LD block in the document head.
             # Some complete Gemini HTML pages also carry an embedded schema block in the body.

@@ -165,6 +165,15 @@ INSTRUMENTS.update({
     'ETHA': ('NASDAQ:ETHA', 'iShares Ethereum Trust ETF · Nasdaq'),
     'TVC:TWII': ('TVC:TWII', 'Taiwan Weighted Index · TVC'),
     'TVC:NI225': ('TVC:NI225', 'Nikkei 225 · TVC'),
+    'ASX:CBA': ('ASX:CBA', 'Commonwealth Bank · ASX'),
+    'ASX:WBC': ('ASX:WBC', 'Westpac · ASX'),
+    'FX:AUDUSD': ('FX:AUDUSD', 'Australian dollar / US dollar · FX'),
+    'TPEX:3324': ('TPEX:3324', 'Auras Technology · Taipei Exchange'),
+    'NYSE:AZO': ('NYSE:AZO', 'AutoZone · NYSE'),
+    'NYSE:MOD': ('NYSE:MOD', 'Modine Manufacturing · NYSE'),
+    'XETR:SIE': ('XETR:SIE', 'Siemens · Xetra'),
+    'SSE:688815': ('SSE:688815', 'Shanghai · SSE'),
+    'NYSE:DELL': ('NYSE:DELL', 'Dell Technologies · NYSE'),
     'TVC:UKOIL': ('TVC:UKOIL', 'Brent Crude Oil · TVC'),
     'FX_IDC:USDJPY': ('FX_IDC:USDJPY', 'U.S. Dollar / Japanese Yen · IDC'),
     'BITSTAMP:BTCUSD': ('BITSTAMP:BTCUSD', 'Bitcoin / U.S. Dollar · Bitstamp'),
@@ -301,6 +310,10 @@ SUBJECT_TICKERS = {
 }
 
 def expected_tickers(article, doc):
+    if article["section"] == "Crypto":
+        return []
+    if article["id"] == "bp-shell-ftse-100-december-29-2026":
+        return ["BP", "SHEL", "TVC:UKOIL"]
     body = doc.xpath('//section[@class="editorial-body"]')
     assert len(body) == 1, article['id']
     article_copy = body[0].xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," article-body ")]')
@@ -312,11 +325,15 @@ def expected_tickers(article, doc):
             link.drop_tree()
         body_text = body_copy.text_content()
     else:
-        body_text = body[0].text_content()
+        prose = html.fromstring(html.tostring(body[0], encoding="unicode"))
+        for node in prose.xpath('.//*[@class="article-tickers" or @class="editorial-sources" or @class="editorial-related" or @class="related-reading"]'):
+            node.drop_tree()
+        body_text = prose.text_content()
     copy = ' '.join([article['title'], article.get('dek',''), body_text])
     if article['id'] in SUBJECT_TICKERS:
         return SUBJECT_TICKERS[article['id']]
-    labels = list(dict.fromkeys(ALIASES.get(t,t) for t in article.get('tickers',[])))
+    symbols = {v[0]: k for k,v in INSTRUMENTS.items()}
+    labels = list(dict.fromkeys(ALIASES.get(t, symbols.get(t,t)) for t in article.get('tickers',[])))
     for label, pattern in MENTIONS.items():
         if re.search(pattern, copy, re.I) and label not in labels:
             if network_only_mention(label, copy):
@@ -332,7 +349,11 @@ def expected_tickers(article, doc):
     unknown = [label for label in labels if label not in INSTRUMENTS]
     if unknown:
         print(f"WARNING: {article['id']}: unmapped tickers {unknown}; retain article and process supported tickers")
-    return [label for label in labels if label in INSTRUMENTS]
+    unique = {}
+    for label in labels:
+        if label in INSTRUMENTS:
+            unique.setdefault(INSTRUMENTS[label][0], label)
+    return list(unique.values())
 
 def matching_section_close(source, start):
     depth=0
@@ -380,6 +401,10 @@ def refresh_article_tickers(root=ROOT):
     shared_footer=html.tostring(template_footers[0],encoding='unicode',method='html')
     for article in articles:
         page=root/(article['id']+'.html');text=page.read_text();before=text
+        # Remove stale year updaters before the footer. Keep the one after it.
+        start = text.find('<footer')
+        if start >= 0:
+            text = re.sub(r'<script>\s*document\.getElementById\("year"\)\.textContent\s*=\s*new Date\(\)\.getFullYear\(\);\s*</script>', '', text[:start]) + text[start:]
         # Collapse duplicate shared footers and keep the sole footer after </main>.
         footer_pattern=r'<footer\b[^>]*>.*?</footer>'
         footer_matches=list(re.finditer(footer_pattern,text,flags=re.S|re.I))

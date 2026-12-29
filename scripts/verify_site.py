@@ -154,6 +154,9 @@ def verify():
         site_footers=doc.xpath('//footer')
         assert len(site_footers)==1 and not doc.xpath('//main//footer'),(a['id'],'duplicate or misplaced site footer')
         ticker_labels=expected_tickers(a,doc)
+        assert a.get("tickers", []) == ticker_labels, (a["id"], "catalog tickers differ from article")
+        if a["section"] == "Crypto":
+            assert not ticker_labels, a["id"]
         ticker_tags=doc.xpath(TAG_XPATH)
         ticker_blocks=doc.xpath('//main//div[contains(concat(" ",normalize-space(@class)," ")," article-tickers ")]')
         expected_symbols=sorted(INSTRUMENTS[label][0] for label in ticker_labels)
@@ -215,6 +218,11 @@ def verify():
             assert not doc.xpath('//main/p[contains(concat(" ",normalize-space(@class)," ")," article-kicker ")]//time'), (a['id'], 'date must not appear beside the category kicker')
         assert doc.xpath('//h1')[0].text_content()==a['title']
         schema=json.loads(doc.xpath('//script[@type="application/ld+json"]/text()')[0])
+        from publication_integrity import eastern
+        assert schema.get("wordCount", 0) > 0, (a["id"], "missing wordCount")
+        for stamp in [a["date"], schema["datePublished"], schema.get("dateModified", a["date"])]:
+            assert eastern(stamp) == stamp, (a["id"], "expected New York timestamp", stamp)
+        assert not doc.xpath("""//script[contains(., 'getElementById("year").textContent') and not(preceding::*[@id='year'])]"""), (a["id"], "premature footer year script")
         assert schema['articleSection']==a['section'],(a['id'],'article section')
         assert same_timestamp(schema['datePublished'], a['date']) and same_timestamp(a['date'], cards_by_id[a['id']]['date']),(a['id'],'publication date')
         published=doc.xpath('//meta[@property="article:published_time"]/@content')

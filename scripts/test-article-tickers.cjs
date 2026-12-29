@@ -6,6 +6,8 @@ const fs = require('node:fs');
 const base = process.env.TTN_TEST_BASE || 'http://127.0.0.1:8765/';
 const shots = process.env.TTN_SCREENSHOT_DIR || '/tmp/ttn-crypto-browser';
 fs.mkdirSync(shots, { recursive: true });
+const catalog = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'articles.js'), 'utf8').split(/^[^=]+=/)[1].trim().replace(/;$/, ''));
+const cryptoIds = new Set(catalog.filter(a => a.section === 'Crypto').map(a => a.id));
 const cases = [
   ['entain-australia-austrac-185-million-aml-settlement-2026', 'LSE:ENT'],
   ['sap-10000-job-cuts-ai-restructuring-2026', 'NYSE:SAP'],
@@ -156,7 +158,10 @@ const cases = [
             id + ': cover must remain inside the article column');
         }
         const control = page.locator('.static-page .article-ticker-tag[data-tv="' + symbol + '"]');
-        await control.waitFor();
+        const cryptoArticle = cryptoIds.has(id);
+        if (cryptoArticle) {
+          assert.equal(await page.locator('.article-ticker-tag, .article-tickers').count(), 0, id);
+        } else await control.waitFor();
         if ([
           'chinese-automakers-uk-market-share-2027',
           'waymo-amd-autonomous-driving-chips-partnership-2026',
@@ -196,7 +201,7 @@ const cases = [
           assert.equal(audit.leadingWhitespace, false, id + ': paragraph begins with whitespace');
           assert.equal(audit.related, 1, id + ': expected one related-reading block');
           assert.equal(audit.legacyRelated, 0, id + ': duplicate legacy related block remains');
-          assert.equal(audit.tickerAfterLastParagraph, true, id + ': ticker must immediately follow article text');
+          assert.equal(audit.tickerAfterLastParagraph, !cryptoArticle, id + ': ticker must immediately follow article text');
           assert(audit.titleLength <= 65, id + ': SEO title exceeds 65 characters');
         }
         if ([
@@ -211,9 +216,10 @@ const cases = [
           'xrp-ledger-lending-protocol-delay-security-review-december-2026',
         ].includes(id)) {
           const lastParagraph = page.locator('.article-body > p').last();
-          assert(await lastParagraph.evaluate(p => p.nextElementSibling?.classList.contains('article-tickers')),
+          if (!cryptoArticle) assert(await lastParagraph.evaluate(p => p.nextElementSibling?.classList.contains('article-tickers')),
             id + ': TradingView must immediately follow the final article paragraph');
         }
+        if (cryptoArticle) continue;
         assert.equal(new URL(await control.getAttribute('href')).searchParams.get('symbol'), symbol);
         await control.scrollIntoViewIfNeeded();
         assert(await control.evaluate(e => e.getBoundingClientRect().top > 300), 'Start at article-end control');
@@ -274,15 +280,15 @@ const cases = [
       assert.equal(await tata.getAttribute('target'), '_blank');
       assert.equal(await tata.getAttribute('role'), null);
       assert.equal(await page.locator('#chart-panel').count(), 0);
-      await page.goto(base + 'bitcoin-two-year-low-55830-ai-market-selloff-november-21-2026.html');
+      await page.goto(base + 'bp-shell-ftse-100-december-29-2026.html');
       // A second instrument must replace the first chart rather than keep a stale symbol.
-      await page.locator('.article-ticker-tag[data-tv="BINANCE:BTCUSDT"]').click();
-      await page.locator('#tv-chart-container [data-chart-symbol="BINANCE:BTCUSDT"]').waitFor();
-      await page.locator('.article-ticker-tag[data-tv="BINANCE:ETHUSDT"]').click();
-      await page.locator('#tv-chart-container [data-chart-symbol="BINANCE:ETHUSDT"]').waitFor();
+      await page.locator('.article-ticker-tag[data-tv="NYSE:BP"]').click();
+      await page.locator('#tv-chart-container [data-chart-symbol="NYSE:BP"]').waitFor();
+      await page.locator('.article-ticker-tag[data-tv="NYSE:SHEL"]').click();
+      await page.locator('#tv-chart-container [data-chart-symbol="NYSE:SHEL"]').waitFor();
       assert.deepEqual(errors, [], name + ' article JavaScript errors');
       await context.close();
-      console.log('PASS:', name, 'Analysis/Tech/Crypto ticker activation, symbol switching, keyboard, focus and layout');
+      console.log('PASS:', name, 'Crypto exclusion, stock ticker activation, symbol switching, keyboard, focus and layout');
     }
     const nojs = await browser.newContext({ javaScriptEnabled: false });
     const page = await nojs.newPage();

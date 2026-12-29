@@ -161,7 +161,8 @@ def refresh():
         'kucoin-delists-monero-privacy-coins-trading-venue-2026':
             'KuCoin’s Monero delisting removes another major trading venue as privacy-focused cryptocurrencies face mounting exchange restrictions.',
     }
-    catalogue_changed = False
+    from publication_integrity import normalize
+    catalogue_changed = normalize(ROOT, articles)
     for article in articles:
         approved_deck = approved_decks.get(article.get('id'))
         if approved_deck and article.get('dek') != approved_deck:

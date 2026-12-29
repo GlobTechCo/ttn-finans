@@ -19,7 +19,7 @@ Apply alongside `.agents/skills/ttn-editorial/SKILL.md`, the project-wide rules.
 
 - Source breadth, reaffirmed October 22: search widely across financial, economic, technology and crypto reporting, including major international publications, specialist outlets and direct primary sources. Any outlet, company, network, tool or plugin named by the owner is an additional lead, never an exhaustive whitelist or a boundary on discovery. Follow the direct-source discovery and candidate-review requirements below. This changes editorial research, not the News Aggregator provider configuration.
 - For a three-article package, aim for one relevant current story each in Market Analysis, Tech & AI and Crypto. Investigate all three broadly. Freshness, significance and verification still take precedence over filling a quota; explain any section gap before substituting another topic.
-- Preserve active TradingView ticker controls below an article when it mentions supported instruments. Build them from reviewed catalog tickers and explicit instrument names in the editorial text; do not confuse a publisher or exchange company with a stock index. Include the chart controller, verify the actual instrument/provider, and check mouse/keyboard activation. The shared refresh and site checks enforce coverage for new and existing articles.
+- For Market Analysis and Tech & AI, preserve active TradingView ticker controls below an article when it mentions supported instruments. Build them from reviewed catalog tickers and explicit instrument names in the editorial text; do not confuse a publisher or exchange company with a stock index. Include the chart controller, verify the actual instrument/provider, and check mouse/keyboard activation. The shared refresh and site checks enforce coverage for new and existing articles.
 - Keep working notes, prompts and technical logs internal. Do not send the owner MD files or technical-artifact links unless explicitly requested; report completed results and relevant article links concisely.
 
 - A request to find and analyze news topics includes source verification, original article writing, distinct generated covers, relevant internal links, search/social metadata, publication and live verification. Do not require the user to repeat these steps. Audience-interest analysis is an internal selection aid and must not appear as scores or popularity claims in articles.
@@ -78,3 +78,11 @@ Follow aggregator and community links to the original publication, announcement,
 ### Historical length review, November 4, 2026
 
 The owner explicitly commissioned a review and shortening of the 85 articles published October 29–November 4. Their reviewed paragraph text is recorded in `editorial_length_reviews.py` with a SHA-256 digest, count, date and editorial rationale. These exact versions may be shorter than 700 words where the reporting does not warrant additional length. This is not a general reduction of the publication minimum: any subsequent body edit invalidates that article’s exception and restores the normal gate. Headlines, decks, sources, related links and site furniture do not count toward body length.
+
+## Search titles, timestamps and article charts
+
+Write a complete, unique English seoTitle of 13–51 characters including spaces and punctuation. The site appends ` | TTN Finance` (14 characters). Validate the final 65-character limit before approval and before packaging. Rewrite overlong titles for meaning, keeping attribution and material qualifiers. Never cut a title mid-thought. The visible H1 and social headline are independent.
+
+Use America/New_York with the actual EST or EDT offset for all timed preparation, publication and modification fields. Preserve the instant when converting historical timestamps. Keep a historical calendar date alone if no reliable time exists. Never infer midnight. Use a 12-hour Eastern clock for readers.
+
+Crypto articles have no inline TradingView ticker controls. Keep site-wide market widgets. For Market Analysis and Tech & AI, verify the company, exchange and instrument for each ticker before publishing.
