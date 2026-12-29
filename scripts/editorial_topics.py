@@ -1435,3 +1435,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['sk-hynix-samsung-memory-rebound-december-29-2026'] = ['sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-shares-fall-record-q1-2027-memory-sales', 'asml-shares-europe-us-ai-chip-bill-december-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('korea-bank-blockchain-stablecoin-exclusion-2026')
 RELATED['korea-bank-blockchain-stablecoin-exclusion-2026'] = ['pnc-coinbase-usdc-corporate-payments-pilot-november-9-2026', 'qivalis-37-european-banks-euro-stablecoin-launch-2026', 'uk-tokenised-securities-sandbox-2032-december-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Mergers and acquisitions', []).append('kingdom-holding-share-sales-riyad-bank-2026')
+RELATED['kingdom-holding-share-sales-riyad-bank-2026'] = ['credit-agricole-banco-bpm-merger-proposal-european-banks-rally-november-9', 'unicredit-germany-commerzbank-takeover-november-19-2026', 'stock-buybacks-explained']
+GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('tesla-2026-delivery-record-fourth-quarter')
+RELATED['tesla-2026-delivery-record-fourth-quarter'] = ['tesla-q3-2026-cash-flow-results', 'tesla-cybercab-299-subscription-private-owners', 'byd-3000-highway-flash-charging-stations-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('marex-nomura-laser-digital-crypto-prime-brokerage')
+RELATED['marex-nomura-laser-digital-crypto-prime-brokerage'] = ['b2c2-new-york-bitlicense-institutional-crypto-trading-2026', 'sec-crypto-custody-broker-dealer-rules-2026', 'ecb-tokenized-securities-eurosystem-collateral-2027']
