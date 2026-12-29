@@ -1428,3 +1428,10 @@ RELATED['singapore-megaspeed-nvidia-servers-december-28-2026'] = ['tech-ai-dell-
 RELATED['us-oil-reserve-record-low-december-28-2026'] = ['oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'opec-plus-oil-output-2027-iran-war-supply-policy', 'iraq-weighs-opec-suspension-oil-quota-dispute-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('strategy-strc-buyback-bitcoin-december-28-2026')
 RELATED['strategy-strc-buyback-bitcoin-december-28-2026'] = ['strategy-q3-2026-bitcoin-profit-cfo-transition', 'msci-removes-strategy-index-november-30-bitcoin-treasury-november-12-2026', 'bitcoin-christmas-50000-us-etf-flows-2026']
+
+# Approved ZIP auto-publication
+RELATED['bp-shell-ftse-100-december-29-2026'] = ['european-earnings-growth-stoxx-600-energy-2026', 'oil-surges-tanker-attacks-strait-of-hormuz-supply-fears-december-2026', 'uk-construction-hiring-housing-target-2035']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('sk-hynix-samsung-memory-rebound-december-29-2026')
+RELATED['sk-hynix-samsung-memory-rebound-december-29-2026'] = ['sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-shares-fall-record-q1-2027-memory-sales', 'asml-shares-europe-us-ai-chip-bill-december-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('korea-bank-blockchain-stablecoin-exclusion-2026')
+RELATED['korea-bank-blockchain-stablecoin-exclusion-2026'] = ['pnc-coinbase-usdc-corporate-payments-pilot-november-9-2026', 'qivalis-37-european-banks-euro-stablecoin-launch-2026', 'uk-tokenised-securities-sandbox-2032-december-2026']

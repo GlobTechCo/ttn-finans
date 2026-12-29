@@ -1519,6 +1519,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/bp-q3-2026-profit-debt-deepwater-horizon.html"
     },
     {
+      "page": "bp-shell-ftse-100-december-29-2026.html",
+      "source": "assets/editorial/bp-shell-ftse-100-december-29-2026-cover.webp",
+      "image": "assets/social/bp-shell-ftse-100-december-29-2026-cover-da57eb5ad635.webp",
+      "sha256": "da57eb5ad635860c988fabf7c8b2da319d7e0995f5bd645e4696ff78374893b7",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 394180,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bp-shell-ftse-100-december-29-2026.html"
+    },
+    {
       "page": "brazil-election-lula-etf-real-selloff-2026.html",
       "source": "assets/editorial/brazil-election-lula-etf-real-selloff-2026-cover-v1.webp",
       "image": "assets/social/brazil-election-lula-etf-real-selloff-2026-cover-v1-4053e21a3c9a.webp",
@@ -3950,6 +3961,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/kirkbi-legoland-merlin-acquisition-2026.html"
     },
     {
+      "page": "korea-bank-blockchain-stablecoin-exclusion-2026.html",
+      "source": "assets/editorial/korea-bank-blockchain-stablecoin-exclusion-2026-cover.webp",
+      "image": "assets/social/korea-bank-blockchain-stablecoin-exclusion-2026-cover-fac13a4db3f2.webp",
+      "sha256": "fac13a4db3f23d27fbc3f9f8b6f530aac71fd41bcf154d86847e251415ce5f07",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 187454,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/korea-bank-blockchain-stablecoin-exclusion-2026.html"
+    },
+    {
       "page": "kotak-q2-2027-profit-margin-pressure.html",
       "source": "assets/editorial/kotak-q2-2027-profit-margin-pressure-cover-v1.webp",
       "image": "assets/social/kotak-q2-2027-profit-margin-pressure-cover-v1-14cf28ec34de.webp",
@@ -5554,6 +5576,17 @@
       "bytes": 245710,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/sk-hynix-q3-2026-ai-memory-profit.html"
+    },
+    {
+      "page": "sk-hynix-samsung-memory-rebound-december-29-2026.html",
+      "source": "assets/editorial/sk-hynix-samsung-memory-rebound-december-29-2026-cover.webp",
+      "image": "assets/social/sk-hynix-samsung-memory-rebound-december-29-2026-cover-ca00bf779b12.webp",
+      "sha256": "ca00bf779b129172f4190294fbc7b6c6882facecb92dbad9f4d2db28c50ebf8b",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 396108,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/sk-hynix-samsung-memory-rebound-december-29-2026.html"
     },
     {
       "page": "slb-q3-2026-revenue-middle-east-recovery.html",
