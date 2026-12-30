@@ -1443,3 +1443,11 @@ GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('tes
 RELATED['tesla-2026-delivery-record-fourth-quarter'] = ['tesla-q3-2026-cash-flow-results', 'tesla-cybercab-299-subscription-private-owners', 'byd-3000-highway-flash-charging-stations-2026']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('marex-nomura-laser-digital-crypto-prime-brokerage')
 RELATED['marex-nomura-laser-digital-crypto-prime-brokerage'] = ['b2c2-new-york-bitlicense-institutional-crypto-trading-2026', 'sec-crypto-custody-broker-dealer-rules-2026', 'ecb-tokenized-securities-eurosystem-collateral-2027']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Bonds, credit and public finances', []).append('treasury-yields-fed-minutes-january-hike-december-30-2026')
+RELATED['treasury-yields-fed-minutes-january-hike-december-30-2026'] = ['bond-duration-explained', 'yield-curve-inversion-recession-signal', 'us-dollar-21-month-high-fed-rate-expectations-december-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('asml-sk-hynix-duv-scanners-2028')
+RELATED['asml-sk-hynix-duv-scanners-2028'] = ['asml-q3-2026-ai-demand', 'sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-shares-fall-record-q1-2027-memory-sales']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-etf-outflows-7-billion-december-30-2026')
+RELATED['bitcoin-etf-outflows-7-billion-december-30-2026'] = ['etf-creation-redemption-mechanism', 'crypto-bitcoin-etf-outflows-record-november-2026', 'bitcoin-etf-institutional-adoption']

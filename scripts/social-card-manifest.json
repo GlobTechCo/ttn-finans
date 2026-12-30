@@ -738,6 +738,17 @@
       "shareUrl": "https://globtechco.github.io/ttn-finans/asml-shares-europe-us-ai-chip-bill-december-2026.html"
     },
     {
+      "page": "asml-sk-hynix-duv-scanners-2028.html",
+      "source": "assets/editorial/asml-sk-hynix-duv-scanners-2028-cover.webp",
+      "image": "assets/social/asml-sk-hynix-duv-scanners-2028-cover-632186070a1e.webp",
+      "sha256": "632186070a1e326b1f23ffbe1e147feb201daf8bc4231032ef640eb622a77730",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 153176,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/asml-sk-hynix-duv-scanners-2028.html"
+    },
+    {
       "page": "astrazeneca-rhythm-acquisition-talks-2026.html",
       "source": "assets/editorial/astrazeneca-rhythm-acquisition-talks-2026-cover.webp",
       "image": "assets/social/astrazeneca-rhythm-acquisition-talks-2026-cover-494881135c03.webp",
@@ -1132,6 +1143,17 @@
       "bytes": 278912,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/bitcoin-etf-institutional-adoption.html"
+    },
+    {
+      "page": "bitcoin-etf-outflows-7-billion-december-30-2026.html",
+      "source": "assets/editorial/bitcoin-etf-outflows-7-billion-december-30-2026-cover.webp",
+      "image": "assets/social/bitcoin-etf-outflows-7-billion-december-30-2026-cover-295fc8918d79.webp",
+      "sha256": "295fc8918d797f5f8282bcbd662c2c2967b1ed559d604b271c87452ac0da4dab",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 207520,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/bitcoin-etf-outflows-7-billion-december-30-2026.html"
     },
     {
       "page": "bitcoin-etf-outflows-october-30-2026.html",
@@ -6291,6 +6313,17 @@
       "bytes": 464300,
       "type": "image/webp",
       "shareUrl": "https://globtechco.github.io/ttn-finans/treasury-general-account-liquidity-explained.html"
+    },
+    {
+      "page": "treasury-yields-fed-minutes-january-hike-december-30-2026.html",
+      "source": "assets/editorial/treasury-yields-fed-minutes-january-hike-december-30-2026-cover.webp",
+      "image": "assets/social/treasury-yields-fed-minutes-january-hike-december-30-2026-cover-5a6b73370576.webp",
+      "sha256": "5a6b73370576d55889f904338e197001aceaa2100ec96b1749c4e997c5aa39c1",
+      "width": 2576,
+      "height": 1438,
+      "bytes": 654776,
+      "type": "image/webp",
+      "shareUrl": "https://globtechco.github.io/ttn-finans/treasury-yields-fed-minutes-january-hike-december-30-2026.html"
     },
     {
       "page": "treasury-yields-spike-2026.html",
