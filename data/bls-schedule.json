@@ -1,0 +1,198 @@
+{
+  "url": "https://www.bls.gov/schedule/2027/home.htm",
+  "verifiedAt": "2026-12-30T10:44:24.357098Z",
+  "releases": [
+    {
+      "eastern": "2027-01-05T10:00",
+      "title": "Job Openings and Labor Turnover Survey for November 2026"
+    },
+    {
+      "eastern": "2027-01-08T08:30",
+      "title": "Employment Situation for December 2026"
+    },
+    {
+      "eastern": "2027-01-13T08:30",
+      "title": "Consumer Price Index for December 2026"
+    },
+    {
+      "eastern": "2027-01-14T08:30",
+      "title": "Producer Price Index for December 2026"
+    },
+    {
+      "eastern": "2027-02-02T10:00",
+      "title": "Job Openings and Labor Turnover Survey for December 2026"
+    },
+    {
+      "eastern": "2027-02-05T08:30",
+      "title": "Employment Situation for January 2027"
+    },
+    {
+      "eastern": "2027-02-11T08:30",
+      "title": "Consumer Price Index for January 2027"
+    },
+    {
+      "eastern": "2027-02-12T08:30",
+      "title": "Producer Price Index for January 2027"
+    },
+    {
+      "eastern": "2027-03-05T08:30",
+      "title": "Employment Situation for February 2027"
+    },
+    {
+      "eastern": "2027-03-09T10:00",
+      "title": "Job Openings and Labor Turnover Survey for January 2027"
+    },
+    {
+      "eastern": "2027-03-10T08:30",
+      "title": "Consumer Price Index for February 2027"
+    },
+    {
+      "eastern": "2027-03-12T08:30",
+      "title": "Producer Price Index for February 2027"
+    },
+    {
+      "eastern": "2027-03-30T10:00",
+      "title": "Job Openings and Labor Turnover Survey for February 2027"
+    },
+    {
+      "eastern": "2027-04-02T08:30",
+      "title": "Employment Situation for March 2027"
+    },
+    {
+      "eastern": "2027-04-13T08:30",
+      "title": "Consumer Price Index for March 2027"
+    },
+    {
+      "eastern": "2027-04-14T08:30",
+      "title": "Producer Price Index for March 2027"
+    },
+    {
+      "eastern": "2027-05-04T10:00",
+      "title": "Job Openings and Labor Turnover Survey for March 2027"
+    },
+    {
+      "eastern": "2027-05-07T08:30",
+      "title": "Employment Situation for April 2027"
+    },
+    {
+      "eastern": "2027-05-12T08:30",
+      "title": "Consumer Price Index for April 2027"
+    },
+    {
+      "eastern": "2027-05-13T08:30",
+      "title": "Producer Price Index for April 2027"
+    },
+    {
+      "eastern": "2027-06-02T10:00",
+      "title": "Job Openings and Labor Turnover Survey for April 2027"
+    },
+    {
+      "eastern": "2027-06-04T08:30",
+      "title": "Employment Situation for May 2027"
+    },
+    {
+      "eastern": "2027-06-10T08:30",
+      "title": "Consumer Price Index for May 2027"
+    },
+    {
+      "eastern": "2027-06-11T08:30",
+      "title": "Producer Price Index for May 2027"
+    },
+    {
+      "eastern": "2027-06-29T10:00",
+      "title": "Job Openings and Labor Turnover Survey for May 2027"
+    },
+    {
+      "eastern": "2027-07-02T08:30",
+      "title": "Employment Situation for June 2027"
+    },
+    {
+      "eastern": "2027-07-14T08:30",
+      "title": "Consumer Price Index for June 2027"
+    },
+    {
+      "eastern": "2027-07-15T08:30",
+      "title": "Producer Price Index for June 2027"
+    },
+    {
+      "eastern": "2027-08-03T10:00",
+      "title": "Job Openings and Labor Turnover Survey for June 2027"
+    },
+    {
+      "eastern": "2027-08-06T08:30",
+      "title": "Employment Situation for July 2027"
+    },
+    {
+      "eastern": "2027-08-10T08:30",
+      "title": "Producer Price Index for July 2027"
+    },
+    {
+      "eastern": "2027-08-11T08:30",
+      "title": "Consumer Price Index for July 2027"
+    },
+    {
+      "eastern": "2027-08-31T10:00",
+      "title": "Job Openings and Labor Turnover Survey for July 2027"
+    },
+    {
+      "eastern": "2027-09-03T08:30",
+      "title": "Employment Situation for August 2027"
+    },
+    {
+      "eastern": "2027-09-10T08:30",
+      "title": "Producer Price Index for August 2027"
+    },
+    {
+      "eastern": "2027-09-14T08:30",
+      "title": "Consumer Price Index for August 2027"
+    },
+    {
+      "eastern": "2027-10-05T10:00",
+      "title": "Job Openings and Labor Turnover Survey for August 2027"
+    },
+    {
+      "eastern": "2027-10-08T08:30",
+      "title": "Employment Situation for September 2027"
+    },
+    {
+      "eastern": "2027-10-14T08:30",
+      "title": "Consumer Price Index for September 2027"
+    },
+    {
+      "eastern": "2027-10-15T08:30",
+      "title": "Producer Price Index for September 2027"
+    },
+    {
+      "eastern": "2027-11-02T10:00",
+      "title": "Job Openings and Labor Turnover Survey for September 2027"
+    },
+    {
+      "eastern": "2027-11-05T08:30",
+      "title": "Employment Situation for October 2027"
+    },
+    {
+      "eastern": "2027-11-10T08:30",
+      "title": "Consumer Price Index for October 2027"
+    },
+    {
+      "eastern": "2027-11-12T08:30",
+      "title": "Producer Price Index for October 2027"
+    },
+    {
+      "eastern": "2027-12-01T10:00",
+      "title": "Job Openings and Labor Turnover Survey for October 2027"
+    },
+    {
+      "eastern": "2027-12-03T08:30",
+      "title": "Employment Situation for November 2027"
+    },
+    {
+      "eastern": "2027-12-10T08:30",
+      "title": "Consumer Price Index for November 2027"
+    },
+    {
+      "eastern": "2027-12-15T08:30",
+      "title": "Producer Price Index for November 2027"
+    }
+  ]
+}

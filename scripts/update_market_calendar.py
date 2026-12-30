@@ -28,7 +28,7 @@ def parse(text, source, link):
         key,value=start
         try:
             if value.endswith('Z'): date=dt.datetime.strptime(value,'%Y%m%dT%H%M%SZ').replace(tzinfo=dt.timezone.utc)
-            elif re.search(r'TZID="?(:?America/New_York|US/Eastern|Eastern Standard Time)"?$',key): date=dt.datetime.strptime(value,'%Y%m%dT%H%M%S').replace(tzinfo=ZoneInfo('America/New_York')).astimezone(dt.timezone.utc)
+            elif re.search(r'TZID="?(?:America/New_York|US/Eastern|Eastern Standard Time)"?$',key): date=dt.datetime.strptime(value,'%Y%m%dT%H%M%S').replace(tzinfo=ZoneInfo('America/New_York')).astimezone(dt.timezone.utc)
             else: continue
         except ValueError: continue
         if date > NOW and date < NOW+dt.timedelta(days=180):
@@ -110,6 +110,11 @@ def bls_events():
         if items: return items
     except Exception as exc: print('BLS calendar:',exc)
     items=[]
+    for year in sorted({month.year for month in MONTHS}):
+        url=f'{BLS}/{year}/home.htm'
+        try: items.extend(bls_page(fetch(url),url))
+        except Exception as exc: print(url,exc)
+    if items: return items
     for month in MONTHS:
         url=BLS+month.strftime('/%Y/%m_sched_list.htm')
         try: items.extend(bls_page(fetch(url),url))
@@ -154,7 +159,19 @@ def main():
             sources[name]={'checkedAt':NOW.isoformat().replace('+00:00','Z'),'events':items}
             success+=1
             print(name,len(items),'events',[(e['title'],e['time']) for e in items[:4]])
-        except Exception as exc: print('::warning::',name,'unavailable:',str(exc),file=sys.stderr)
+        except Exception as exc: print('::notice::' if name=='BLS' else '::warning::',name,'unavailable:',str(exc),file=sys.stderr)
+    # The published BLS annual schedule remains separate from live freshness checks.
+    # Use it only during outages, never mark a cached date as newly verified.
+    if 'BLS' not in sources or sources['BLS'].get('annual') or NOW-dt.datetime.fromisoformat(sources['BLS']['checkedAt'].replace('Z','+00:00'))>=dt.timedelta(hours=48):
+        annual=json.loads((DEST.parent/'bls-schedule.json').read_text())
+        events=[]
+        for row in annual['releases']:
+            when=dt.datetime.fromisoformat(row['eastern']).replace(tzinfo=ET)
+            if NOW<when and selected(row['title'],'BLS'):
+                events.append(event('BLS',row['title'],when,annual['url']))
+        if events:
+            sources['BLS']={'checkedAt':annual['verifiedAt'],'annual':True,'events':events}
+            print('BLS annual schedule:',len(events),'future releases')
     if not success: raise SystemExit('All calendar sources failed; previous snapshot retained')
     DEST.parent.mkdir(parents=True,exist_ok=True)
     DEST.write_text(json.dumps({'sources':sources},indent=2)+'\n')
