@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T03:28:35.317201+00:00",
+  "generatedAt": "2026-12-30T11:13:36.250395+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
@@ -35,115 +35,363 @@
   ],
   "items": [
     {
+      "title": "Petrobras: Lula Panic Has Run Its Course",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981027-petrobras-lula-panic-has-run-its-course?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T11:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Fidelity Select Utilities Portfolio Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981051-fidelity-select-utilities-portfolio-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T11:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients ’crazies’",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBT0CE_L.jpg",
+      "pubDate": "2026-12-30T10:48:18+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Twin Disc: Jump In Global Defence Spending To Keep Shares Elevated",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981037-twin-disc-jump-in-global-defence-spending-to-keep-shares-elevated?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:47:21+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "USA Rare Earth: A Geopolitical Speculative Play",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981036-usa-rare-earth-a-geopolitical-speculative-play?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:43:18+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "NexPoint Real Estate: Diversified Platform To Watch For, But Not A Buy Yet",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981035-nexpoint-real-estate-diversified-platform-to-watch-for-but-not-a-buy-yet?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:42:05+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Touchstone Value Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981044-touchstone-value-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:40:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Critical Metals Corp. (CRML) Shareholder/Analyst Call Prepared Remarks Transcript",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981041-critical-metals-corp-crml-shareholder-analyst-call-prepared-remarks-transcript?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:38:19+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI’s Jalapeño chips, the Information reports",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBT04F_L.jpg",
+      "pubDate": "2026-12-30T10:36:28+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "NGL Energy Partners Sells Oil Logistics To Deleverage And Become Almost Pure Play",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981033-ngl-energy-partners-sells-oil-logistics-to-deleverage-and-become-almost-pure-play?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:34:49+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
       "desc": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
       "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "image": null,
-      "pubDate": "2026-12-30T03:26:36+00:00",
+      "pubDate": "2026-12-30T10:31:09+00:00",
       "source": "CNBC Markets"
     },
     {
-      "title": "Nvidia: A 51% Drop Is Not A Buy Signal",
+      "title": "Ford names new China president to accelerate transformation",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980974-nvidia-a-51-percent-drop-is-not-a-buy-signal?source=feed_all_articles",
+      "link": "https://www.investing.com/news/stock-market-news/ford-names-new-china-president-to-accelerate-transformation-5107185",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBT0KH_L.jpg",
+      "pubDate": "2026-12-30T10:30:31+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "India stocks lower at close of trade; Nifty 50 down 0.51%",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-051-5107184",
+      "image": "https://content-media.investing.com/news/MumbaiStockExchange_800x533_L_1630394918.jpg",
+      "pubDate": "2026-12-30T10:30:05+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "desc": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "image": null,
-      "pubDate": "2026-12-30T03:23:26+00:00",
+      "pubDate": "2026-12-30T10:15:02+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "desc": "“I don’t like the idea of him being retired while I’m still working.”",
+      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-35585606",
+      "pubDate": "2026-12-30T10:15:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "desc": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "image": null,
+      "pubDate": "2026-12-30T10:13:40+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/samsung-sdi-to-take-full-control-of-us-battery-venture-with-stellantis-5107130",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBT0D2_L.jpg",
+      "pubDate": "2026-12-30T10:12:20+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Progressive: The Economics Behind The $1.2 Billion Fetch Acquisition",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981032-progressive-the-economics-behind-1-2-billion-fetch-acquisition?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:10:31+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+      "title": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/reckitt-to-pay-up-to-425-million-to-settle-major-us-baby-formula-claims-5107116",
+      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBT0BK_L.jpg",
+      "pubDate": "2026-12-30T10:06:26+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Starwood Property Trust Cuts The Dividend (Rating Upgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981031-starwood-property-trust-cuts-the-dividend-rating-upgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:05:56+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Goldman Sachs Dynamic Global Equity Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981040-goldman-sachs-dynamic-global-equity-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T10:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "After a 140% return: A new list of AI-picks for January is COMING FRIDAY",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/after-a-140-return-a-new-list-of-aipicks-for-january-is-coming-friday-5107159",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEM6N180_L.jpg",
+      "pubDate": "2026-12-30T10:03:17+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+      "desc": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
+      "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-62827806",
+      "pubDate": "2026-12-30T10:03:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
       "desc": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
       "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "image": null,
-      "pubDate": "2026-12-30T03:07:50+00:00",
+      "pubDate": "2026-12-30T09:57:05+00:00",
       "source": "CNBC Markets"
     },
     {
-      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+      "title": "Hartford AAA CLO ETF Q3 2026 Commentary",
       "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS14K_L.jpg",
-      "pubDate": "2026-12-30T03:06:25+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
-      "image": "https://content-media.investing.com/news/LYNXMPEB2H0Q1_M.jpg",
-      "pubDate": "2026-12-30T03:06:12+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBS0PZ_L.jpg",
-      "pubDate": "2026-12-30T03:00:23+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Oracle borrowing up to $16 billion to buy OpenAI’s jalapeño chips, the Information reports",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBT04F_L.jpg",
-      "pubDate": "2026-12-30T02:54:19+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Chinese chip designers CVA, XTX jump in Hong Kong trading debuts",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/chinese-chip-designers-cva-xtx-jump-in-hong-kong-trading-debuts-5107038",
-      "image": "https://content-media.investing.com/news/moved_LYNXNPEM9T1B5_L.jpg",
-      "pubDate": "2026-12-30T02:42:28+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Cuba And China: 3 Stocks That May Win",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980970-cuba-and-china-3-stocks-that-may-win?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4981038-hartford-aaa-clo-etf-q3-2026-commentary?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-12-30T02:18:54+00:00",
+      "pubDate": "2026-12-30T09:52:00+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "POET Technologies: Offers Some Promise, But The Overall Investment Case Is Not Sound",
+      "title": "MDU Resources: Growing The Business Without Diluting The Returns",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980969-poet-technologies-offers-some-promise-but-the-overall-investment-case-is-not-sound?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4981029-mdu-resources-growing-the-business-without-diluting-the-returns?source=feed_all_articles",
       "image": null,
-      "pubDate": "2026-12-30T02:16:16+00:00",
+      "pubDate": "2026-12-30T09:49:17+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Koppers Outlook Is Not Improving, But The Stock Is More Discounted",
+      "title": "Will the Santa Claus rally show up for Wall Street this year?",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4980966-koppers-stock-outlook-not-improving-but-stock-is-more-discounted?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T02:07:28+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Morgan Stanley Series A Now Offers Increased Yields And Higher Coupon Potential (Rating Upgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980965-morgan-stanley-series-a-now-offer-increased-yields-and-higher-coupon-potential-upgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:59:45+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "HKMA demands report from Standard Chartered after widespread outage",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEIAK072_L.jpg",
-      "pubDate": "2026-12-30T01:57:05+00:00",
+      "link": "https://www.investing.com/news/stock-market-news/will-the-santa-claus-rally-show-up-for-wall-street-this-year-5107155",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEFAL1M9_L.jpg",
+      "pubDate": "2026-12-30T09:44:23+00:00",
       "source": "Investing.com"
     },
     {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "title": "Harbor Multi-Asset Explorer ETF Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981034-harbor-multi-asset-explorer-etf-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:40:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Rocket Lab: The Neutron-Iridium Combination Scenario",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981028-rocket-lab-the-neutron-iridium-combination-scenario?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:39:28+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Indonesia stocks higher at close of trade; IDX Composite Index up 0.60%",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
+      "image": "https://content-media.investing.com/news/LYNXNPEE310G7_M.jpg",
+      "pubDate": "2026-12-30T09:35:03+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Citi downgrades Mitsui Chemicals stock rating on JSR deal concerns",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/citi-downgrades-mitsui-chemicals-stock-rating-on-jsr-deal-concerns-93CH-5107152",
+      "image": "https://content-media.investing.com/news/LYNXNPEB7Q0U9_M.jpg",
+      "pubDate": "2026-12-30T09:31:14+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Pre-Christmas Rally Soothes Jolted Nerves For Now",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981011-pre-christmas-rally-soothes-jolted-nerves-for-now?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:30:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Annaly Capital: A 16.5% Yield Isn't Enough At This Price",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981025-annaly-capital-a-16-5-percent-yield-isnt-enough-at-this-price?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:29:08+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Etsy: An Overlooked Compounding Opportunity",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981024-etsy-an-overlooked-compounding-opportunity?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:19:43+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Vertiv: Bet On Data Center Power And Cooling In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981023-vertiv-bet-on-data-center-power-and-cooling-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:16:19+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "CRF: I'd Take The Cash Now",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981022-crf-id-take-the-cash-now?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:15:07+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "GoGold Resources: A Quality Silver Mining Company With A Rock-Solid Balance Sheet",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981021-gogold-resources-a-quality-silver-mining-company-with-a-rock-solid-balance-sheet?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:05:09+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Ooma: An Explosive Growth Story With More Room To Run - Strong Buy",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981020-ooma-an-explosive-growth-story-with-more-room-to-run-strong-buy?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:04:07+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Calamos Strategic Total Return Fund Q3 2026 Commentary",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981030-calamos-strategic-total-return-fund-q3-2026-commentary?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T09:00:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Slide Insurance: Slower Growth Does Not Undermine Earnings, And Capital Returns Offer Additional Upside",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981019-slide-insurance-slower-growth-does-not-undermine-earnings-capital-returns-offer-additional-upside?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T08:56:47+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "WESCO: Data Center Expansion, Improving Margins And An Attractive Valuation",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981018-wesco-data-center-expansion-improving-margins-and-an-attractive-valuation?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2026-12-30T08:41:04+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
       "desc": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
       "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
       "image": null,
-      "pubDate": "2026-12-30T01:46:12+00:00",
+      "pubDate": "2026-12-30T07:50:23+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "desc": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "image": null,
+      "pubDate": "2026-12-30T06:44:35+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "desc": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "image": null,
+      "pubDate": "2026-12-30T06:23:11+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "desc": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "image": null,
+      "pubDate": "2026-12-30T04:51:27+00:00",
       "source": "CNBC Markets"
     },
     {
@@ -155,116 +403,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Enghouse Systems: Is The Market Being Too Pessimistic?",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980964-enghouse-systems-stock-market-being-too-pessimistic?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:41:03+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Fidelity Select Materials Portfolio Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980972-fidelity-select-materials-portfolio-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:35:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "DMG Blockchain Solutions Inc. (DMGI:CA) Q4 2026 Earnings Call Transcript",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980957-dmg-blockchain-solutions-inc-dmgi-ca-q4-2026-earnings-call-transcript?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:33:40+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
       "desc": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
       "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-01060620",
       "pubDate": "2026-12-30T01:33:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Keel Infrastructure: Why I Would Welcome A 68% Increase In Its Share Count",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980963-keel-stock-why-i-welcome-68-percent-increase-in-share-count?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:31:29+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Allspring Index Asset Allocation Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980971-allspring-index-asset-allocation-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Virtus Newfleet Multi-Sector Short-Term Bond Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980968-virtus-newfleet-multi-sector-short-term-bond-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:20:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Lam Research: A Buy Despite The Export Bill",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980962-lam-research-stock-buy-despite-export-bill?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:18:01+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Tracking Polen Capital Management's 13F Portfolio - Q3 2026 Update",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980961-tracking-polen-capital-managements-13f-portfolio-q3-2026-update?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:14:58+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Invesco Global Opportunities Fund Q3 2026 Commentary",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980967-invesco-global-opportunities-fund-q3-2026-commentary?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T01:10:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Anavex Life Sciences Corp. (AVXL) Q4 2026 Earnings Call Prepared Remarks Transcript",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980954-anavex-life-sciences-corp-avxl-q4-2026-earnings-call-prepared-remarks-transcript?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T00:13:42+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "SpaceX: Debt Fears Should Fade As 2027 Profits Surge",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980959-spacex-debt-fears-should-fade-as-2027-profits-surge?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T00:11:36+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "JetBlue Descends To Holding Pattern Again As Cash Flow And Profit Issues Continue",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980958-jetblue-descends-to-holding-pattern-again-as-cashflow-and-profit-issues-continue?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-30T00:11:22+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "image": "https://content-media.investing.com/news/LYNXMPEM4D1J3_1200_L.jpg",
-      "pubDate": "2026-12-30T00:05:00+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
@@ -275,52 +419,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-      "desc": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "image": null,
-      "pubDate": "2026-12-29T23:59:49+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Royal Caribbean: Bigger Than The Cuba Headlines",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980956-royal-caribbean-bigger-than-the-cuba-headlines?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T23:55:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
       "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "image": "https://images.mktw.net/im-88436405",
       "pubDate": "2026-12-29T23:45:00+00:00",
       "source": "MarketWatch"
-    },
-    {
-      "title": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
-      "image": "https://content-media.investing.com/news/LYNXNPEB6J0AJ_M.jpg",
-      "pubDate": "2026-12-29T23:24:04+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "First Horizon Corporation's Transformation Will Yield Upside",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980953-first-horizon-corporations-transformation-will-yield-upside?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T23:17:07+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "GCT Semiconductor: Story Is Getting Interesting, But Leverage Is A Big Risk For Now",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980952-gct-semiconductor-story-is-getting-interesting-but-leverage-is-a-big-risk-for-now?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T23:12:27+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
@@ -331,60 +435,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Diagonal Therapeutics Launches IPO On Positive Early Trial Results",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980950-diagonal-therapeutics-launches-ipo-on-positive-early-trial-results?source=feed_all_articles",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "desc": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
       "image": null,
-      "pubDate": "2026-12-29T22:50:05+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Illumina: Strong Clinical Demand, But Valuation Limits Upside",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980949-illumina-strong-clinical-demand-but-valuation-limits-upside?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T22:43:11+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Lionsgate: Studio Hits Are Driving Rapid Profit Growth (Upgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980948-lionsgate-studio-hits-are-driving-rapid-profit-growth-upgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T22:41:30+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Small-cap financials screen: Pathward leads on value and buybacks",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/smallcap-financials-screen-pathward-leads-on-value-and-buybacks-93CH-5106809",
-      "image": "https://content-media.investing.com/news/moved_LYNXMPEM8O0Y3_L.jpg",
-      "pubDate": "2026-12-29T22:39:35+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/five-reit-etfs-worth-tracking-yields-returns-and-costs-compared-93CH-5106808",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q0MJ_M.jpg",
-      "pubDate": "2026-12-29T22:39:05+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "NovoCure: Japan Is Changing The Economics Of Its Cancer Treatment Business",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980947-novocure-japan-is-changing-the-economics-of-its-cancer-treatment-business?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T22:30:27+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "S&P 500 Outlook For 2027: Don't Count The Bull Market Out Yet",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980945-s-and-p-500-outlook-for-2027-dont-count-the-bull-market-out-yet?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2026-12-29T22:28:11+00:00",
-      "source": "Seeking Alpha"
+      "pubDate": "2026-12-29T22:24:58+00:00",
+      "source": "CNBC Markets"
     },
     {
       "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
@@ -451,22 +507,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-      "desc": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
-      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-78457548",
-      "pubDate": "2026-12-29T17:52:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
-      "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
-      "desc": "Aptiv’s stock selloff this year just got it booted from the S&P 500 — it is going all the way down to the S&P SmallCap 600.",
-      "link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-22117393",
-      "pubDate": "2026-12-29T17:26:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
       "desc": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
       "link": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
@@ -480,14 +520,6 @@
       "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
       "image": null,
       "pubDate": "2026-12-29T16:55:33+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "desc": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-      "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-      "image": null,
-      "pubDate": "2026-12-29T14:51:07+00:00",
       "source": "CNBC Markets"
     },
     {
@@ -507,22 +539,6 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
-      "desc": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "image": null,
-      "pubDate": "2026-12-29T13:11:50+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "desc": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
-      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "image": null,
-      "pubDate": "2026-12-29T13:00:11+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "desc": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
       "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
@@ -539,27 +555,11 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-      "desc": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
-      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-      "image": null,
-      "pubDate": "2026-12-29T03:44:43+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
       "desc": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
       "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
       "image": null,
       "pubDate": "2026-12-28T22:02:35+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "The housing market is still struggling, but prices keep rising. Here's why",
-      "desc": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-      "image": null,
-      "pubDate": "2026-12-28T19:56:55+00:00",
       "source": "CNBC Markets"
     },
     {
@@ -571,19 +571,19 @@
       "source": "CNBC Markets"
     },
     {
-      "title": "Here's when it may make sense to reduce your 401(k) contributions",
-      "desc": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
-      "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
-      "image": null,
-      "pubDate": "2026-12-28T15:15:10+00:00",
-      "source": "CNBC Markets"
-    },
-    {
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "desc": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
       "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "image": null,
       "pubDate": "2026-12-28T14:33:25+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Trump says he will let export control bill become law without his signature",
+      "desc": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "image": null,
+      "pubDate": "2026-12-28T14:21:13+00:00",
       "source": "CNBC Markets"
     },
     {
