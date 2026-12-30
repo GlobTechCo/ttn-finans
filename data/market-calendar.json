@@ -1,7 +1,7 @@
 {
   "sources": {
     "BEA": {
-      "checkedAt": "2026-12-30T10:43:29.660044Z",
+      "checkedAt": "2026-12-30T10:45:02.739566Z",
       "events": [
         {
           "title": "GDP (Advance Estimate), 4th Quarter and Year 2026",
@@ -78,7 +78,7 @@
       ]
     },
     "Federal Reserve": {
-      "checkedAt": "2026-12-30T10:43:29.660044Z",
+      "checkedAt": "2026-12-30T10:45:02.739566Z",
       "events": [
         {
           "title": "FOMC meeting",
@@ -147,13 +147,307 @@
       ]
     },
     "FOMC Minutes": {
-      "checkedAt": "2026-12-30T10:43:29.660044Z",
+      "checkedAt": "2026-12-30T10:45:02.739566Z",
       "events": [
         {
           "source": "FOMC Minutes",
           "title": "FOMC meeting minutes",
           "time": "2026-12-30T19:00:00Z",
           "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+        }
+      ]
+    },
+    "BLS": {
+      "checkedAt": "2026-12-30T10:44:24.357098Z",
+      "annual": true,
+      "events": [
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for November 2026",
+          "time": "2027-01-05T15:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for December 2026",
+          "time": "2027-01-08T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for December 2026",
+          "time": "2027-01-13T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for December 2026",
+          "time": "2027-01-14T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for December 2026",
+          "time": "2027-02-02T15:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for January 2027",
+          "time": "2027-02-05T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for January 2027",
+          "time": "2027-02-11T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for January 2027",
+          "time": "2027-02-12T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for February 2027",
+          "time": "2027-03-05T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for January 2027",
+          "time": "2027-03-09T15:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for February 2027",
+          "time": "2027-03-10T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for February 2027",
+          "time": "2027-03-12T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for February 2027",
+          "time": "2027-03-30T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for March 2027",
+          "time": "2027-04-02T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for March 2027",
+          "time": "2027-04-13T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for March 2027",
+          "time": "2027-04-14T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for March 2027",
+          "time": "2027-05-04T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for April 2027",
+          "time": "2027-05-07T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for April 2027",
+          "time": "2027-05-12T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for April 2027",
+          "time": "2027-05-13T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for April 2027",
+          "time": "2027-06-02T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for May 2027",
+          "time": "2027-06-04T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for May 2027",
+          "time": "2027-06-10T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for May 2027",
+          "time": "2027-06-11T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for May 2027",
+          "time": "2027-06-29T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for June 2027",
+          "time": "2027-07-02T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for June 2027",
+          "time": "2027-07-14T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for June 2027",
+          "time": "2027-07-15T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for June 2027",
+          "time": "2027-08-03T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for July 2027",
+          "time": "2027-08-06T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for July 2027",
+          "time": "2027-08-10T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for July 2027",
+          "time": "2027-08-11T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for July 2027",
+          "time": "2027-08-31T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for August 2027",
+          "time": "2027-09-03T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for August 2027",
+          "time": "2027-09-10T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for August 2027",
+          "time": "2027-09-14T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for August 2027",
+          "time": "2027-10-05T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for September 2027",
+          "time": "2027-10-08T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for September 2027",
+          "time": "2027-10-14T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for September 2027",
+          "time": "2027-10-15T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for September 2027",
+          "time": "2027-11-02T14:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for October 2027",
+          "time": "2027-11-05T12:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for October 2027",
+          "time": "2027-11-10T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for October 2027",
+          "time": "2027-11-12T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Job Openings and Labor Turnover Survey for October 2027",
+          "time": "2027-12-01T15:00:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Employment Situation for November 2027",
+          "time": "2027-12-03T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Consumer Price Index for November 2027",
+          "time": "2027-12-10T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
+        },
+        {
+          "source": "BLS",
+          "title": "Producer Price Index for November 2027",
+          "time": "2027-12-15T13:30:00Z",
+          "url": "https://www.bls.gov/schedule/2027/home.htm"
         }
       ]
     }
