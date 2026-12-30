@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import html
 import datetime as dt, json, re, sys, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -20,14 +21,14 @@ def parse(text, source, link):
             if ':' in line:
                 key, value=line.split(':',1); item[key]=value
         title=item.get('SUMMARY','').replace('\\,',',').replace('\\;',';').replace('\\n',' ')
-        if not re.search(r'consumer price index|employment situation|producer price index|gross domestic product|personal income and outlays',title,re.I): continue
+        if item.get('STATUS')=='CANCELLED' or not selected(title,source): continue
         if re.search(r'by state|by industry|county|regional',title,re.I): continue
         start=next(((k,v) for k,v in item.items() if k.split(';')[0]=='DTSTART'),None)
         if not start: continue
         key,value=start
         try:
             if value.endswith('Z'): date=dt.datetime.strptime(value,'%Y%m%dT%H%M%SZ').replace(tzinfo=dt.timezone.utc)
-            elif 'TZID=America/New_York' in key: date=dt.datetime.strptime(value,'%Y%m%dT%H%M%S').replace(tzinfo=ZoneInfo('America/New_York')).astimezone(dt.timezone.utc)
+            elif re.search(r'TZID="?(:?America/New_York|US/Eastern|Eastern Standard Time)"?$',key): date=dt.datetime.strptime(value,'%Y%m%dT%H%M%S').replace(tzinfo=ZoneInfo('America/New_York')).astimezone(dt.timezone.utc)
             else: continue
         except ValueError: continue
         if date > NOW and date < NOW+dt.timedelta(days=180):
@@ -71,30 +72,89 @@ def parse_fed(text):
     if not out: raise ValueError('No upcoming FOMC meetings could be validated')
     return out
 
-def main():
-    try: old=json.loads(DEST.read_text())
-    except (OSError,ValueError): old={'sources':{}}
-    sources=old.get('sources',{})
-    sources.pop('BLS',None)
-    success=0
-    for name,(url,link) in SOURCES.items():
-        try:
-            req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; TTNFinanceCalendar/1.0)'})
-            with urllib.request.urlopen(req,timeout=25) as res: text=res.read(3000000).decode('utf-8-sig')
-            events=parse(text,name,link)
-            if not events: raise ValueError('no matching upcoming events')
-            sources[name]={'checkedAt':NOW.isoformat().replace('+00:00','Z'),'events':events}
-            success+=1
-            print(name, len(events), 'events')
-        except Exception as exc: print(name,'unavailable:',str(exc),file=sys.stderr)
+ET = ZoneInfo('America/New_York')
+BLS = 'https://www.bls.gov/schedule'
+MONTH = NOW.astimezone(ET).date().replace(day=1)
+MONTHS = [MONTH, (MONTH+dt.timedelta(days=32)).replace(day=1)]
+MINUTES = 'FOMC Minutes'
+
+def fetch(url):
+    req=urllib.request.Request(url,headers={'User-Agent':'TTNFinanceCalendar/1.0'})
+    with urllib.request.urlopen(req,timeout=12) as res:
+        return res.read(3000000).decode('utf-8-sig')
+
+def plain(text):
+    return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', text)).split())
+
+def event(name, title, when, url):
+    return dict(source=name,title=title,time=when.astimezone(dt.timezone.utc).isoformat().replace('+00:00','Z'),url=url)
+
+def bls_page(text, url):
+    events=[]
+    for row in re.findall(r'<tr\b[^>]*>(.*?)</tr>',text,re.S|re.I):
+        m=re.search(r'([A-Za-z]+ \d{1,2}, \d{4} \d{1,2}:\d\d [AP]M) (.+)',plain(row),re.I)
+        if not m or not selected(m[2],'BLS'): continue
+        when=dt.datetime.strptime(m[1],'%B %d, %Y %I:%M %p').replace(tzinfo=ET)
+        if when>NOW: events.append(event('BLS',m[2],when,url))
+    return events
+
+def selected(title,source):
+    if source=='BLS':
+        return bool(re.match(r'^(?:the )?(?:consumer price index|employment situation|producer price index|job openings and labor turnover survey|JOLTS)\b',title,re.I)) and not re.search(r'\b(?:state|area|regional)\b',title,re.I)
+    return bool(re.search(r'gross domestic product|\bGDP\b|personal income and outlays',title,re.I))
+
+def bls_events():
+    url=BLS+'/news_release/bls.ics'
     try:
-        req=urllib.request.Request(FED_URL,headers={'User-Agent':'TTNFinanceCalendar/1.0'})
-        with urllib.request.urlopen(req,timeout=25) as res: text=res.read(3000000).decode('utf-8-sig')
-        events=parse_fed(text)
-        sources['Federal Reserve']={'checkedAt':NOW.isoformat().replace('+00:00','Z'),'events':events}
-        success+=1
-        print('Federal Reserve',len(events),'meetings')
-    except Exception as exc: print('Federal Reserve unavailable:',str(exc),file=sys.stderr)
+        items=parse(fetch(url),'BLS',BLS+'/')
+        if items: return items
+    except Exception as exc: print('BLS calendar:',exc)
+    items=[]
+    for month in MONTHS:
+        url=BLS+month.strftime('/%Y/%m_sched_list.htm')
+        try: items.extend(bls_page(fetch(url),url))
+        except Exception as exc: print(url,exc)
+    return items
+
+def minutes_page(text,month,url):
+    body=plain(text)
+    if not re.search(r'FOMC Meetings|Board Meetings|Statistical Releases',body,re.I):
+        raise ValueError('invalid Fed calendar')
+    result=[]
+    pattern=r'(\d{1,2}:\d{2})\s*([ap])\.?m\.?\s+FOMC Minutes\b(?:\s+Meeting of [A-Za-z]+\s+\d{1,2}\s*[-–]\s*(?:[A-Za-z]+\s+)?\d{1,2}(?:,? \d{4})?)?\s+(\d{1,2})\b'
+    for m in re.finditer(pattern,body,re.I):
+        time=dt.datetime.strptime(m[1]+' '+m[2].upper()+'M','%I:%M %p').time()
+        when=dt.datetime.combine(month.replace(day=int(m[3])),time,ET)
+        if when>NOW: result.append(event(MINUTES,'FOMC meeting minutes',when,url))
+    if 'fomc minutes' in body.lower() and not re.search(pattern,body,re.I):
+        raise ValueError('unrecognized minutes date')
+    return result
+
+def fed_minutes():
+    items=[]
+    for month in MONTHS:
+        url='https://www.federalreserve.gov/newsevents/'+month.strftime('%Y-%B.htm')
+        try: items.extend(minutes_page(fetch(url),month,url))
+        except Exception as exc:
+            if month==MONTH: raise
+            print('Next Fed calendar unavailable:',exc)
+    return items
+
+def main():
+    try: sources=json.loads(DEST.read_text())['sources']
+    except (OSError,ValueError): sources={}
+    success=0
+    for name,fn in [('BEA',lambda:parse(fetch(SOURCES['BEA'][0]),'BEA',SOURCES['BEA'][1])),
+                    ('Federal Reserve',lambda:parse_fed(fetch(FED_URL))),
+                    ('BLS',bls_events),(MINUTES,fed_minutes)]:
+        try:
+            items=fn()
+            if not items and name!=MINUTES: raise ValueError('no matching upcoming events')
+            items=sorted({(e['time'],e['title']):e for e in items}.values(),key=lambda e:e['time'])
+            sources[name]={'checkedAt':NOW.isoformat().replace('+00:00','Z'),'events':items}
+            success+=1
+            print(name,len(items),'events',[(e['title'],e['time']) for e in items[:4]])
+        except Exception as exc: print('::warning::',name,'unavailable:',str(exc),file=sys.stderr)
     if not success: raise SystemExit('All calendar sources failed; previous snapshot retained')
     DEST.parent.mkdir(parents=True,exist_ok=True)
     DEST.write_text(json.dumps({'sources':sources},indent=2)+'\n')
