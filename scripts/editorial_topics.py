@@ -1451,3 +1451,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['asml-sk-hynix-duv-scanners-2028'] = ['asml-q3-2026-ai-demand', 'sk-hynix-custom-ai-memory-global-strategy-december-2026', 'micron-shares-fall-record-q1-2027-memory-sales']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-etf-outflows-7-billion-december-30-2026')
 RELATED['bitcoin-etf-outflows-7-billion-december-30-2026'] = ['etf-creation-redemption-mechanism', 'crypto-bitcoin-etf-outflows-record-november-2026', 'bitcoin-etf-institutional-adoption']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Central banks and currencies', []).append('dollar-22-month-high-2026-currency-returns')
+RELATED['dollar-22-month-high-2026-currency-returns'] = ['dxy-dollar-index-explained', 'currency-intervention-explained', 'treasury-yields-fed-minutes-january-hike-december-30-2026']
+GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('tsmc-taiwan-shares-2026-year-end-gain')
+RELATED['tsmc-taiwan-shares-2026-year-end-gain'] = ['tsmc-november-2026-revenue-63-percent', 'tsmc-q3-2026-ai-chip-demand', 'asml-sk-hynix-duv-scanners-2028']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-51000-crypto-short-liquidations-december-31-2026')
+RELATED['bitcoin-51000-crypto-short-liquidations-december-31-2026'] = ['crypto-liquidation-leverage-explained', 'short-squeeze-mechanics-explained', 'bitcoin-etf-outflows-7-billion-december-30-2026']
