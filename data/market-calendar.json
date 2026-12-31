@@ -1,7 +1,7 @@
 {
   "sources": {
     "BEA": {
-      "checkedAt": "2026-12-30T19:41:38.415306Z",
+      "checkedAt": "2026-12-31T06:43:57.476035Z",
       "events": [
         {
           "title": "GDP (Advance Estimate), 4th Quarter and Year 2026",
@@ -78,7 +78,7 @@
       ]
     },
     "Federal Reserve": {
-      "checkedAt": "2026-12-30T19:41:38.415306Z",
+      "checkedAt": "2026-12-31T06:43:57.476035Z",
       "events": [
         {
           "title": "FOMC meeting",
@@ -147,7 +147,7 @@
       ]
     },
     "FOMC Minutes": {
-      "checkedAt": "2026-12-30T19:41:38.415306Z",
+      "checkedAt": "2026-12-31T06:43:57.476035Z",
       "events": []
     },
     "BLS": {
