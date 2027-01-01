@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T17:47:06.350955+00:00",
+  "generatedAt": "2027-01-01T22:56:40.302485+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 25
+      "count": 21
     },
     {
       "name": "MarketWatch",
@@ -34,6 +34,126 @@
     }
   ],
   "items": [
+    {
+      "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T21:43:54+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981454-abivax-too-much-is-priced-in-here-without-proving-standard-of-care-status?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T21:17:18+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "desc": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "image": null,
+      "pubDate": "2027-01-01T21:01:48+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "H.B. Fuller Company Is Being Underestimated",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T20:57:59+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "desc": "“After we married, we both started saving for retirement.”",
+      "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-73359758",
+      "pubDate": "2027-01-01T20:30:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Seagate: Storage Super Cycle Beneficiary - Hefty Growth Premium Baked-In",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981452-seagate-storage-super-cycle-beneficiary-hefty-growth-premium-baked-in?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T19:10:31+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Ameren: An Affordable Way To Play The Data Center Boom",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981451-ameren-an-affordable-way-to-play-the-data-center-boom?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T19:03:36+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
+      "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
+      "pubDate": "2027-01-01T19:00:49+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Quality Cash Flow Formula - A Promising Start",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981450-quality-cash-flow-formula-a-promising-start?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T18:51:15+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981446-year-ahead-2027-upgrading-spy-to-buy-lower-rates-and-3-top-picks?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T18:22:22+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981449-comex-update-silver-is-flashing-early-warning-signs-of-big-move-up?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-01T18:05:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "desc": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-09217129",
+      "pubDate": "2027-01-01T18:04:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "desc": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88187690",
+      "pubDate": "2027-01-01T18:00:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708",
+      "image": "https://content-media.investing.com/news/moved_LYNXMPEHAG18G_L.jpg",
+      "pubDate": "2027-01-01T17:54:10+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "desc": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-88436405",
+      "pubDate": "2027-01-01T17:45:00+00:00",
+      "source": "MarketWatch"
+    },
     {
       "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
       "desc": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
@@ -131,28 +251,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "desc": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-17085806",
-      "pubDate": "2027-01-01T15:35:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Rogers Communications: Selling A Portion Of Toronto Sports Empire A Big Catalyst",
       "desc": "",
       "link": "https://seekingalpha.com/article/4981182-rogers-communications-selling-a-portion-of-toronto-sports-empire-a-big-catalyst?source=feed_all_articles",
       "image": null,
       "pubDate": "2027-01-01T15:35:00+00:00",
       "source": "Seeking Alpha"
-    },
-    {
-      "title": "My brother took in our father — but now he’s evicting my two sisters from our family home. What can I do?",
-      "desc": "“He has given them until March 2027 to move out.”",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-64126630",
-      "pubDate": "2027-01-01T15:32:00+00:00",
-      "source": "MarketWatch"
     },
     {
       "title": "Thomson Reuters: AI Disruption Fears Cut The Stock In Half, But It's Still Expensive",
@@ -171,28 +275,12 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "desc": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-30559177",
-      "pubDate": "2027-01-01T14:51:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "American Express: Cheap Next To Mastercard But Not So Much Next To JPM",
       "desc": "",
       "link": "https://seekingalpha.com/article/4981442-american-express-cheap-next-to-mastercard-but-not-so-much-next-to-jpm?source=feed_all_articles",
       "image": null,
       "pubDate": "2027-01-01T14:50:09+00:00",
       "source": "Seeking Alpha"
-    },
-    {
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "desc": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-00756195",
-      "pubDate": "2027-01-01T14:48:00+00:00",
-      "source": "MarketWatch"
     },
     {
       "title": "Ameren: Profit From The AI Boom Without Picking A Winner",
@@ -299,70 +387,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "This Is How I Would Invest $100,000 In 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981335-this-is-how-i-would-invest-100000-in-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "My Biggest Contrarian Bets For 2027 - 4 Stocks I'd Buy",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981136-my-biggest-contrarian-bets-for-2027-4-stocks-id-buy?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Ares Capital Yields 10.7% And This Sell-Off Reminds Me Of 2022",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981431-ares-capital-yields-10_7-percent-this-sell-off-reminds-me-of-2022?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Materion: The Price Of Semiconductor Growth",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981434-materion-the-price-of-semiconductor-growth?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:28:16+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981433-microsoft-the-ai-payoff-is-starting-to-show-rating-upgrade?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:04:15+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "FAAA: Fidelity Now Offers AAA-Rated CLOs ETF",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981321-faaa-fidelity-now-offers-aaa-rated-clos-etf?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "VICI Properties: I Came; I Saw; I Doubled Down",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981416-vici-properties-i-came-i-saw-i-doubled-down?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Buy Preferreds/Fixed Income Now Or Wait? The Answer: Depends",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980681-buy-preferreds-fixed-income-now-or-wait-the-answer-depends?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:00:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "BYD posts weakest sales growth in six years as competition intensifies",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
@@ -387,28 +411,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "TotalEnergies to invest $166 mln more in Adani Green JV",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
-      "image": "https://content-media.investing.com/news/LYNXNPEC0Q1B5_M.jpg",
-      "pubDate": "2027-01-01T09:03:53+00:00",
-      "source": "Investing.com"
-    },
-    {
       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "desc": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
       "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
       "image": null,
       "pubDate": "2027-01-01T08:05:30+00:00",
       "source": "CNBC Markets"
-    },
-    {
-      "title": "Some loyal Gucci customers shun brand as company stands by CEO",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918",
-      "image": "https://content-media.investing.com/trkd-images/LYNXMPEMBU0SA_L.jpg",
-      "pubDate": "2027-01-01T08:00:28+00:00",
-      "source": "Investing.com"
     },
     {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
@@ -424,14 +432,6 @@
       "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "image": null,
       "pubDate": "2026-12-31T23:22:08+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-      "desc": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-      "image": null,
-      "pubDate": "2026-12-31T21:18:13+00:00",
       "source": "CNBC Markets"
     },
     {
@@ -560,38 +560,6 @@
       "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "image": null,
       "pubDate": "2026-12-30T23:13:14+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Prediction market traders are split on rate outlook for 2027",
-      "desc": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
-      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "image": null,
-      "pubDate": "2026-12-30T19:47:49+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "desc": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "image": null,
-      "pubDate": "2026-12-30T19:43:41+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Google says the Gemini hack was material. It hasn’t said why",
-      "desc": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "image": null,
-      "pubDate": "2026-12-30T18:24:15+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
-      "desc": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
-      "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
-      "image": null,
-      "pubDate": "2026-12-30T18:14:38+00:00",
       "source": "CNBC Markets"
     }
   ]
