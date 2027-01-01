@@ -1459,3 +1459,11 @@ GROUPS.setdefault('AI investment, infrastructure and productivity', []).append('
 RELATED['tsmc-taiwan-shares-2026-year-end-gain'] = ['tsmc-november-2026-revenue-63-percent', 'tsmc-q3-2026-ai-chip-demand', 'asml-sk-hynix-duv-scanners-2028']
 GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('bitcoin-51000-crypto-short-liquidations-december-31-2026')
 RELATED['bitcoin-51000-crypto-short-liquidations-december-31-2026'] = ['crypto-liquidation-leverage-explained', 'short-squeeze-mechanics-explained', 'bitcoin-etf-outflows-7-billion-december-30-2026']
+
+# Approved ZIP auto-publication
+GROUPS.setdefault('Stocks, earnings and portfolio construction', []).append('lloyds-uk-basel-capital-rules-2027')
+RELATED['lloyds-uk-basel-capital-rules-2027'] = ['lloyds-q3-2026-profit-deposit-competition', 'barclays-q3-2026-profit-share-buyback', 'hsbc-q3-2026-revenue-miss-wealth']
+GROUPS.setdefault('Technology policy, security and platforms', []).append('new-york-raise-act-ai-model-disclosures-2027')
+RELATED['new-york-raise-act-ai-model-disclosures-2027'] = ['ftc-openai-anthropic-safety-subpoenas-2026', 'openai-agent-monitoring-security-gaps-2026', 'australia-ai-safety-regulator-openai-agent-breach-november-10-2026']
+GROUPS.setdefault('Crypto, stablecoins and market structure', []).append('relay-restores-crypto-transfers-january-1-2027')
+RELATED['relay-restores-crypto-transfers-january-1-2027'] = ['initia-network-halt-security-incident-october-2026', 'coindcx-usdt-loss-old-wallet-sweep-failure-2026', 'etherfi-zeal-assets-wallet-migration-october-2026']

@@ -663,3 +663,6 @@ https://globtechco.github.io/ttn-finans/treasury-yields-fed-minutes-january-hike
 https://globtechco.github.io/ttn-finans/bitcoin-51000-crypto-short-liquidations-december-31-2026.html
 https://globtechco.github.io/ttn-finans/dollar-22-month-high-2026-currency-returns.html
 https://globtechco.github.io/ttn-finans/tsmc-taiwan-shares-2026-year-end-gain.html
+https://globtechco.github.io/ttn-finans/lloyds-uk-basel-capital-rules-2027.html
+https://globtechco.github.io/ttn-finans/new-york-raise-act-ai-model-disclosures-2027.html
+https://globtechco.github.io/ttn-finans/relay-restores-crypto-transfers-january-1-2027.html
