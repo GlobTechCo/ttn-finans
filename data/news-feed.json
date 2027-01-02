@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T22:56:40.302485+00:00",
+  "generatedAt": "2027-01-02T03:23:03.473110+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 21
+      "count": 18
     },
     {
       "name": "MarketWatch",
@@ -35,6 +35,46 @@
   ],
   "items": [
     {
+      "title": "Ares Commercial: Material Dividend Risk In 2027 (Rating Downgrade)",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981457-ares-commercial-material-dividend-risk-in-2027-rating-downgrade?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T03:17:54+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Eagle Materials Remains Compelling Heading Into Q3 Earnings",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981456-eagle-materials-remains-compelling-heading-into-q3-earnings?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T03:12:41+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "desc": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "image": "https://images.mktw.net/im-46905603",
+      "pubDate": "2027-01-02T02:26:00+00:00",
+      "source": "MarketWatch"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "desc": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "image": null,
+      "pubDate": "2027-01-02T01:47:44+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "image": "https://content-media.investing.com/news/LYNXMPEB5F0HP_M.jpg",
+      "pubDate": "2027-01-01T23:54:05+00:00",
+      "source": "Investing.com"
+    },
+    {
       "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
       "desc": "",
       "link": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
@@ -49,14 +89,6 @@
       "image": null,
       "pubDate": "2027-01-01T21:17:18+00:00",
       "source": "Seeking Alpha"
-    },
-    {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "desc": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
-      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "image": null,
-      "pubDate": "2027-01-01T21:01:48+00:00",
-      "source": "CNBC Markets"
     },
     {
       "title": "H.B. Fuller Company Is Being Underestimated",
@@ -243,14 +275,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "desc": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "image": "https://images.mktw.net/im-88436405",
-      "pubDate": "2027-01-01T15:45:00+00:00",
-      "source": "MarketWatch"
-    },
-    {
       "title": "Rogers Communications: Selling A Portion Of Toronto Sports Empire A Big Catalyst",
       "desc": "",
       "link": "https://seekingalpha.com/article/4981182-rogers-communications-selling-a-portion-of-toronto-sports-empire-a-big-catalyst?source=feed_all_articles",
@@ -371,22 +395,6 @@
       "source": "Seeking Alpha"
     },
     {
-      "title": "Sezzle: Continuous Improvements Are Driving Strong Growth",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981437-sezzle-stock-continuous-improvements-are-driving-strong-growth?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:50:41+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "The High-Yield Bloodbath Is Creating Some Bargains",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981436-high-yield-bloodbath-creating-some-bargains?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T13:44:12+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "BYD posts weakest sales growth in six years as competition intensifies",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
@@ -401,22 +409,6 @@
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEN0018R_L.jpg",
       "pubDate": "2027-01-01T11:30:21+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "NEW YEAR SALE: January’s AI stock picks are LIVE. Unlock them with 55% off",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/new-year-sale-januarys-ai-stock-picks-are-live-unlock-them-with-55-off-5109672",
-      "image": "https://content-media.investing.com/news/LYNXMPEM5F17R_1200_L.jpg",
-      "pubDate": "2027-01-01T11:00:16+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "desc": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "image": null,
-      "pubDate": "2027-01-01T08:05:30+00:00",
-      "source": "CNBC Markets"
     },
     {
       "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
@@ -544,22 +536,6 @@
       "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
       "image": null,
       "pubDate": "2026-12-31T03:26:20+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "China's factory activity contracts for a third straight month",
-      "desc": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "image": null,
-      "pubDate": "2026-12-31T02:42:53+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "desc": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "image": null,
-      "pubDate": "2026-12-30T23:13:14+00:00",
       "source": "CNBC Markets"
     }
   ]
