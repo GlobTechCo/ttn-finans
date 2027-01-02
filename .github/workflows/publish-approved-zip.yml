@@ -42,6 +42,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    outputs:
+      site_sha: ${{ steps.saved.outputs.site_sha }}
+      new_zip: ${{ steps.saved.outputs.new_zip }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -255,10 +258,17 @@ jobs:
       - name: Commit validated site
         if: steps.select.outputs.skip != 'true'
         id: saved
+        env:
+          META_MODE: ${{ vars.TTN_META_MODE }}
         run: |
           git config user.name "ttn-publication-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
+          if [[ "$META_MODE" == live && "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only --diff-filter=A "$GITHUB_SHA^" "$GITHUB_SHA" -- "*.zip" | grep -qiE "\.zip$"; then
+            echo "new_zip=true" >> "$GITHUB_OUTPUT"
+            python scripts/ttn_meta.py prepare
+            git add -A -- assets/social
+          fi
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
@@ -297,6 +307,7 @@ jobs:
             fi
           fi
           git push origin HEAD:main
+          echo "site_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           echo "changed=true" >> "$GITHUB_OUTPUT"
       - name: Request GitHub Pages branch rebuild
         if: steps.select.outputs.skip != 'true' && steps.saved.outputs.changed == 'true'
@@ -319,3 +330,30 @@ jobs:
             echo '### Repository'
             git log -1 --oneline
           } | tee -a "$GITHUB_STEP_SUMMARY"
+
+  distribute:
+    needs: publish
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.publish.outputs.new_zip == 'true' && needs.publish.outputs.site_sha != '' && vars.TTN_META_MODE == 'live'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.site_sha }}
+          fetch-depth: 2
+          persist-credentials: false
+      - run: python -m pip install lxml
+      - name: Verify live articles and publish to TTN Meta profiles
+        env:
+          SITE_SHA: ${{ needs.publish.outputs.site_sha }}
+          TTN_META_MODE: ${{ vars.TTN_META_MODE }}
+          GH_TOKEN: ${{ github.token }}
+          FACEBOOK_ID: ${{ vars.FACEBOOK_ID }}
+          INSTAGRAM_ID: ${{ vars.INSTAGRAM_ID }}
+          THREADS_ID: ${{ vars.THREADS_ID }}
+          FACEBOOK_TOKEN: ${{ secrets.FACEBOOK_TOKEN }}
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: python scripts/ttn_meta.py publish
