@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T03:23:03.473110+00:00",
+  "generatedAt": "2027-01-02T10:47:19.288934+00:00",
   "sources": [
     {
       "name": "CNBC Markets",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "MarketWatch",
@@ -35,20 +35,244 @@
   ],
   "items": [
     {
-      "title": "Ares Commercial: Material Dividend Risk In 2027 (Rating Downgrade)",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981457-ares-commercial-material-dividend-risk-in-2027-rating-downgrade?source=feed_all_articles",
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "desc": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "image": null,
-      "pubDate": "2027-01-02T03:17:54+00:00",
+      "pubDate": "2027-01-02T10:42:00+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Red Cat: What Steyr Motors Really Brings To The Table",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981502-red-cat-what-steyr-motors-really-brings-to-the-table?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T10:41:58+00:00",
       "source": "Seeking Alpha"
     },
     {
-      "title": "Eagle Materials Remains Compelling Heading Into Q3 Earnings",
+      "title": "Jaguar Mining: A Cheaper Stock With A Weaker Investment Case",
       "desc": "",
-      "link": "https://seekingalpha.com/article/4981456-eagle-materials-remains-compelling-heading-into-q3-earnings?source=feed_all_articles",
+      "link": "https://seekingalpha.com/article/4981500-jaguar-mining-a-cheaper-stock-with-a-weaker-investment-case?source=feed_all_articles",
       "image": null,
-      "pubDate": "2027-01-02T03:12:41+00:00",
+      "pubDate": "2027-01-02T10:37:45+00:00",
       "source": "Seeking Alpha"
+    },
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "desc": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "image": null,
+      "pubDate": "2027-01-02T10:35:50+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Hershey: Margin Recovery And Improving Growth Prospects Make It A Buy",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981499-hershey-margin-recovery-and-improving-growth-prospects-make-it-a-buy?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T10:32:51+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+      "desc": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+      "link": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "image": null,
+      "pubDate": "2027-01-02T10:28:23+00:00",
+      "source": "CNBC Markets"
+    },
+    {
+      "title": "Where I Believe Old Republic International Will Go In 2027E",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981497-where-i-believe-old-republic-international-will-go-in-2027e?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T10:18:06+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Simply Good Foods: Q1 Earnings Preview; Awaiting The Turnaround",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981496-simply-good-foods-q1-earnings-preview-awaiting-the-turnaround?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T10:15:32+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "KBWY: Ignoring Quality Will Come At A Cost",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981495-kbwy-ignoring-quality-will-come-at-a-cost?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T10:04:56+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "ORIC Pharmaceuticals: Still In The 'Potential' Stage",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981494-oric-pharmaceuticals-still-in-potential-stage?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T10:04:25+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Clipper Realty: This 12% REIT Remains A Sell",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981492-clipper-realty-this-12-percent-reit-remains-a-sell?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T09:51:19+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Fifth Third Bancorp: The Upside Is Real, But So Are The Risks",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981489-fifth-third-bancorp-the-upside-is-real-but-so-are-the-risks?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T09:00:02+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Eagle Materials: Tough Times Continue, But The Setup Improves",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981488-eagle-materials-tough-times-continue-setup-improves?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T08:45:51+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "UGL Drift History And Leveraged ETF Dashboard",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981486-ugl-drift-history-and-leveraged-etf-dashboard?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T08:27:49+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Fortinet: Most Of Another Firewall Boom Is Already Priced In",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981485-fortinet-most-of-another-firewall-boom-is-already-priced-in?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T08:20:53+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Starwood Property Trust: The Smaller Dividend Still Leaves Little Room For Losses",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981484-starwood-property-trust-the-smaller-dividend-still-leaves-little-room-for-losses?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T08:10:28+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Herc Holdings: A Busy Fleet Isn't Enough",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981483-herc-holdings-a-busy-fleet-isnt-enough?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:59:49+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Geely: Encouraging Developments For Chinese And European Businesses",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981481-geely-encouraging-developments-for-chinese-european-businesses?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:32:43+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "FCLD Vs. SKYY: Why Cloud Services Will Outperform In 2027",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981479-fcld-vs-skyy-why-cloud-services-will-outperform-in-2027?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:26:12+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "MINT: When Boring Delivers",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981478-mint-when-boring-delivers?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:12:41+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "LYTE After The GoPro Absurdity: 2 Reasons To Follow It And 1 Fear",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981477-lyte-after-the-gopro-absurdity-2-reasons-to-follow-it-and-1-fear?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:12:02+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "UTF: Buy The Holdings, But Sell The Investment Vehicle",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981476-utf-buy-the-holdings-but-sell-the-investment-vehicle?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:03:02+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "United Rentals: The Guidance Keeps Rising, The Free Cash Flow Doesn't",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981475-united-rentals-the-guidance-keeps-rising-the-free-cash-flow-doesnt?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T07:01:49+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Seagate: The Correction Ended The Party, But Left A Door Open",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981474-seagate-the-correction-ended-the-party-but-left-a-door-open?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T06:56:37+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Microsoft: Damned If It Spends, Damned If It Doesn't",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981473-microsoft-damned-if-it-spends-damned-if-it-does-not?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T06:23:00+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Broadcom Stock: AI Revenue Momentum To Drive Stock Higher",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981472-broadcom-stock-ai-revenue-momentum-to-drive-stock-higher?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T05:54:06+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "RQI: Your Mother Is Competing With Artificial Intelligence For A Place To Live",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981471-rqi-your-mother-is-competing-with-artificial-intelligence-for-a-place-to-live?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T05:42:40+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "RTX: Positioned To Profit From Defense Spending Boom",
+      "desc": "",
+      "link": "https://seekingalpha.com/article/4981470-rtx-positioned-to-profit-from-defense-spending-boom?source=feed_all_articles",
+      "image": null,
+      "pubDate": "2027-01-02T05:40:34+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+      "image": "https://content-media.investing.com/news/LYNXMPEB5F0HP_M.jpg",
+      "pubDate": "2027-01-02T05:24:17+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Domain experts: How industry experience can help you land your dream AI job",
+      "desc": "AI startups are hiring for industry know-how, not just engineering skills.",
+      "link": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+      "image": null,
+      "pubDate": "2027-01-02T05:01:01+00:00",
+      "source": "CNBC Markets"
     },
     {
       "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
@@ -59,46 +283,6 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Trump says the U.S. has launched airstrikes against Iran",
-      "desc": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "image": null,
-      "pubDate": "2027-01-02T01:47:44+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "JetBlue flight lands in Florida with nose gear up",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
-      "image": "https://content-media.investing.com/news/LYNXMPEB5F0HP_M.jpg",
-      "pubDate": "2027-01-01T23:54:05+00:00",
-      "source": "Investing.com"
-    },
-    {
-      "title": "Motorola Solutions: Up 49%, And I'm Holding, Not Buying",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981455-motorola-solutions-up-49-percent-and-im-holding-not-buying?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T21:43:54+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Abivax: Too Much Is Priced In Here, Without Proving Standard-Of-Care Status",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981454-abivax-too-much-is-priced-in-here-without-proving-standard-of-care-status?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T21:17:18+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "H.B. Fuller Company Is Being Underestimated",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981453-hb-fuller-company-is-being-underestimated?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T20:57:59+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "desc": "“After we married, we both started saving for retirement.”",
       "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
@@ -107,52 +291,12 @@
       "source": "MarketWatch"
     },
     {
-      "title": "Seagate: Storage Super Cycle Beneficiary - Hefty Growth Premium Baked-In",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981452-seagate-storage-super-cycle-beneficiary-hefty-growth-premium-baked-in?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T19:10:31+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Ameren: An Affordable Way To Play The Data Center Boom",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981451-ameren-an-affordable-way-to-play-the-data-center-boom?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T19:03:36+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714",
       "image": "https://content-media.investing.com/news/LYNXNPEB6R0AQ_M.jpg",
       "pubDate": "2027-01-01T19:00:49+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "Quality Cash Flow Formula - A Promising Start",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981450-quality-cash-flow-formula-a-promising-start?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T18:51:15+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981446-year-ahead-2027-upgrading-spy-to-buy-lower-rates-and-3-top-picks?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T18:22:22+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981449-comex-update-silver-is-flashing-early-warning-signs-of-big-move-up?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T18:05:00+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
@@ -203,14 +347,6 @@
       "source": "MarketWatch"
     },
     {
-      "title": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981448-cftc-cots-managed-money-short-silver-for-first-time-since-february-2024?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T17:20:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
       "desc": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
       "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
@@ -233,14 +369,6 @@
       "image": "https://content-media.investing.com/trkd-images/LYNXMPEN001EL_L.jpg",
       "pubDate": "2027-01-01T16:42:19+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "Memory Demand Still Points To A Strong 2027 For Chips",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981447-memory-demand-still-points-to-a-strong-2027-for-chips?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T16:41:38+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
@@ -275,86 +403,6 @@
       "source": "Investing.com"
     },
     {
-      "title": "Rogers Communications: Selling A Portion Of Toronto Sports Empire A Big Catalyst",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981182-rogers-communications-selling-a-portion-of-toronto-sports-empire-a-big-catalyst?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T15:35:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Thomson Reuters: AI Disruption Fears Cut The Stock In Half, But It's Still Expensive",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981445-thomson-reuters-ai-disruption-fears-cut-stock-in-half-but-its-still-expensive?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T15:14:10+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "My Top Three Software Stocks In 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981443-my-top-three-software-stocks-in-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:53:57+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "American Express: Cheap Next To Mastercard But Not So Much Next To JPM",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981442-american-express-cheap-next-to-mastercard-but-not-so-much-next-to-jpm?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:50:09+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Ameren: Profit From The AI Boom Without Picking A Winner",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981435-ameren-profit-from-the-ai-boom-without-picking-a-winner?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Silver, Gold And The Impermanence Of Things",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981444-silver-gold-impermanence-of-things?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:30:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Okta: Agentic AI Hype Has Outrun The Fundamentals, Reiterate Sell",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981441-okta-agentic-ai-hype-outrun-fundamentals-reiterate-sell?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:28:29+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "LKQ Corporation: Upside From Targeted Exits And Co-Piloted Transformation",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981440-lkq-corporation-upside-from-targeted-exits-and-co-piloted-transformation?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:23:16+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "The Fed Minutes Buried The Real Warning For High-Yield Investors",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981353-fed-minutes-buried-real-warning-for-high-yield-investors?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:15:00+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Bonterra Energy: The Strategy Continues",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981439-bonterra-energy-strategy-continues?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:13:56+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
@@ -363,36 +411,12 @@
       "source": "Investing.com"
     },
     {
-      "title": "Verizon: Inflation-Beating Dividend Yields As Convergence Takes Off",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981415-verizon-inflation-beating-dividend-yields-as-convergence-takes-off?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:09:42+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Block: Significant Earnings Upside In 2027",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4981438-block-significant-earnings-upside-in-2027?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:05:12+00:00",
-      "source": "Seeking Alpha"
-    },
-    {
       "title": "Thursday insider buys and sells: Energy, biotech, and more",
       "desc": "",
       "link": "https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
       "image": "https://content-media.investing.com/news/LYNXMPEA7J05G_M.jpg",
       "pubDate": "2027-01-01T14:01:26+00:00",
       "source": "Investing.com"
-    },
-    {
-      "title": "The 2027 Market: Sector Winners And Losers",
-      "desc": "",
-      "link": "https://seekingalpha.com/article/4980951-the-2027-market-sector-winners-and-losers?source=feed_all_articles",
-      "image": null,
-      "pubDate": "2027-01-01T14:00:00+00:00",
-      "source": "Seeking Alpha"
     },
     {
       "title": "BYD posts weakest sales growth in six years as competition intensifies",
@@ -520,22 +544,6 @@
       "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
       "image": null,
       "pubDate": "2026-12-31T12:27:24+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "desc": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "image": null,
-      "pubDate": "2026-12-31T06:00:01+00:00",
-      "source": "CNBC Markets"
-    },
-    {
-      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "desc": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "image": null,
-      "pubDate": "2026-12-31T03:26:20+00:00",
       "source": "CNBC Markets"
     }
   ]
